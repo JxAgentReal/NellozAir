@@ -1,0 +1,42 @@
+{
+  "matched-pose:A-B1": {
+    "mAP_delta": 0.26943024151804335,
+    "paired_subject_95pct": [
+      0.2346397236641551,
+      0.34340356589551635
+    ],
+    "resamples": 150
+  },
+  "matched-pose:B2-B1": {
+    "mAP_delta": -0.0710101174285118,
+    "paired_subject_95pct": [
+      -0.09274807232193556,
+      -0.049923868007177116
+    ],
+    "resamples": 150
+  },
+  "matched-pose:C3-B1": {
+    "mAP_delta": 0.016632659771505853,
+    "paired_subject_95pct": [
+      0.004846062371884777,
+      0.03345857765873639
+    ],
+    "resamples": 150
+  },
+  "matched-tiny:C1-B1": {
+    "mAP_delta": -0.06988911037114835,
+    "paired_subject_95pct": [
+      -0.11985953177486681,
+      -0.039886495955372595
+    ],
+    "resamples": 150
+  },
+  "matched-tiny:C2-B1": {
+    "mAP_delta": -0.04557936541158886,
+    "paired_subject_95pct": [
+      -0.0944507417843852,
+      0.006826605916209625
+    ],
+    "resamples": 150
+  }
+}

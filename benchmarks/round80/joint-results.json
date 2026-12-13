@@ -1,0 +1,4 @@
+{
+  "note": "Exploratory. Same test sets have already been inspected. No deployment.",
+  "formula": "log P + 0.55 log(0.1+0.9*Q/prior), prior=.5 for everyday, .5/13 for each gesture. Q is causal average at lags 0/250/500 ms with weights .5/.3/.2."
+}

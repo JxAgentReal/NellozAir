@@ -1,0 +1,134 @@
+{
+  "training_rounds": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "calibration_rounds": [
+    null,
+    null
+  ],
+  "test_rounds": [
+    null,
+    null
+  ],
+  "training_trials": 144,
+  "test_trials": 72,
+  "extended_raw_trials": 216,
+  "epochs": 24,
+  "rate": 0.003,
+  "threshold": 0.8,
+  "margin": 0.26,
+  "development": {
+    "rest": [
+      24,
+      24,
+      1
+    ],
+    "fist": [
+      24,
+      24,
+      0
+    ],
+    "open": [
+      24,
+      24,
+      0
+    ],
+    "other": [
+      0,
+      0,
+      0
+    ]
+  },
+  "held_out_by_round": {},
+  "held_out": {
+    "rest": [
+      24,
+      24,
+      0
+    ],
+    "fist": [
+      24,
+      24,
+      0
+    ],
+    "open": [
+      24,
+      24,
+      0
+    ],
+    "other": [
+      0,
+      0,
+      0
+    ]
+  },
+  "same_budget_no_pretraining": {
+    "rest": [
+      24,
+      24,
+      0
+    ],
+    "fist": [
+      16,
+      24,
+      1
+    ],
+    "open": [
+      24,
+      24,
+      0
+    ],
+    "other": [
+      0,
+      0,
+      0
+    ]
+  },
+  "held_out_original_windows": {
+    "rest": [
+      22,
+      24,
+      0
+    ],
+    "fist": [
+      11,
+      24,
+      0
+    ],
+    "open": [
+      22,
+      24,
+      0
+    ],
+    "other": [
+      0,
+      0,
+      0
+    ]
+  },
+  "previous_original_windows": {
+    "rest": [
+      23,
+      24,
+      0
+    ],
+    "fist": [
+      13,
+      24,
+      0
+    ],
+    "open": [
+      14,
+      24,
+      0
+    ],
+    "other": [
+      0,
+      0,
+      0
+    ]
+  }
+}

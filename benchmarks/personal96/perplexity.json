@@ -1,0 +1,630 @@
+{
+  "metric": "exp(mean(-ln(probability of the reference label)))",
+  "unit": "labeled EMG window, overlapping within each trial",
+  "probabilities": "13 gesture classes plus background, no renormalization, before trigger policy",
+  "exclusions": "unlabeled windows (-1)",
+  "splits": {
+    "transfer": {
+      "file": "transfer-scores.npz",
+      "sha256": null,
+      "trials": 775,
+      "excluded": 7651,
+      "windows": {
+        "gesture_only": 7008,
+        "gesture_session": 12238,
+        "background_in_gesture_session": 5230,
+        "daily": 2389,
+        "all_valid": 14627,
+        "point": 517,
+        "peace": 513,
+        "grip": 515,
+        "spread": 560,
+        "one": 515,
+        "two": 516,
+        "three": 513,
+        "little-tap": 541,
+        "ring-tap": 600,
+        "middle-snap": 508,
+        "wiggle": 496,
+        "curl-flow": 616,
+        "extend-flow": 598
+      },
+      "baseline": {
+        "gesture_only": {
+          "perplexity": 4.088707169479096,
+          "cross_entropy_nats": 1.4082288246041197,
+          "mean_target_probability": 0.530710834915849
+        },
+        "gesture_session": {
+          "perplexity": 2.3949963156336787,
+          "cross_entropy_nats": 0.8733816925041498,
+          "mean_target_probability": 0.6889819451123778
+        },
+        "background_in_gesture_session": {
+          "perplexity": 1.1696528419930041,
+          "cross_entropy_nats": 0.15670698853539444,
+          "mean_target_probability": 0.9010591803432138
+        },
+        "daily": {
+          "perplexity": 1.1834836657033396,
+          "cross_entropy_nats": 0.16846234818957637,
+          "mean_target_probability": 0.8656134274717305
+        },
+        "all_valid": {
+          "perplexity": 2.134534437977723,
+          "cross_entropy_nats": 0.7582485610645163,
+          "mean_target_probability": 0.7178308280929271
+        },
+        "point": {
+          "perplexity": 2.328390204086175,
+          "cross_entropy_nats": 0.8451771292627069,
+          "mean_target_probability": 0.7266763438312395
+        },
+        "peace": {
+          "perplexity": 2.3831166356340203,
+          "cross_entropy_nats": 0.868409141792541,
+          "mean_target_probability": 0.6264106115089677
+        },
+        "grip": {
+          "perplexity": 3.6689083843120804,
+          "cross_entropy_nats": 1.2998941748548103,
+          "mean_target_probability": 0.5959800265879625
+        },
+        "spread": {
+          "perplexity": 2.758768931699198,
+          "cross_entropy_nats": 1.0147845409845462,
+          "mean_target_probability": 0.7539037452246031
+        },
+        "one": {
+          "perplexity": 2.829807846852223,
+          "cross_entropy_nats": 1.040208810711139,
+          "mean_target_probability": 0.6248407065373937
+        },
+        "two": {
+          "perplexity": 4.493704152264727,
+          "cross_entropy_nats": 1.5026773398793407,
+          "mean_target_probability": 0.5717647292289008
+        },
+        "three": {
+          "perplexity": 4.951757577086193,
+          "cross_entropy_nats": 1.599742579637575,
+          "mean_target_probability": 0.4407140744988425
+        },
+        "little-tap": {
+          "perplexity": 5.30534432705537,
+          "cross_entropy_nats": 1.6687146760963676,
+          "mean_target_probability": 0.44872093053272755
+        },
+        "ring-tap": {
+          "perplexity": 5.936300477958729,
+          "cross_entropy_nats": 1.7810861241861622,
+          "mean_target_probability": 0.3447397216418396
+        },
+        "middle-snap": {
+          "perplexity": 2.3387646688601853,
+          "cross_entropy_nats": 0.8496228706806395,
+          "mean_target_probability": 0.7129952947433442
+        },
+        "wiggle": {
+          "perplexity": 2.4420925155724547,
+          "cross_entropy_nats": 0.8928552601356935,
+          "mean_target_probability": 0.7050189482158133
+        },
+        "curl-flow": {
+          "perplexity": 14.473643845478495,
+          "cross_entropy_nats": 2.6723293296383925,
+          "mean_target_probability": 0.17823083014078286
+        },
+        "extend-flow": {
+          "perplexity": 6.560626595157598,
+          "cross_entropy_nats": 1.8810861159489984,
+          "mean_target_probability": 0.29911783683172166
+        }
+      },
+      "candidate": {
+        "gesture_only": {
+          "perplexity": 3.0494928019621357,
+          "cross_entropy_nats": 1.114975282352223,
+          "mean_target_probability": 0.6377672023646404
+        },
+        "gesture_session": {
+          "perplexity": 2.0335948540536832,
+          "cross_entropy_nats": 0.7098050909884441,
+          "mean_target_probability": 0.7526250165517494
+        },
+        "background_in_gesture_session": {
+          "perplexity": 1.1816272673958543,
+          "cross_entropy_nats": 0.1668925286409562,
+          "mean_target_probability": 0.9065300952942463
+        },
+        "daily": {
+          "perplexity": 1.1082774255192849,
+          "cross_entropy_nats": 0.1028069410269149,
+          "mean_target_probability": 0.9168356646191574
+        },
+        "all_valid": {
+          "perplexity": 1.8416561372288855,
+          "cross_entropy_nats": 0.6106652413775812,
+          "mean_target_probability": 0.7794452283677771
+        },
+        "point": {
+          "perplexity": 1.8861374413255052,
+          "cross_entropy_nats": 0.6345310560658596,
+          "mean_target_probability": 0.8190901163808553
+        },
+        "peace": {
+          "perplexity": 1.8810603584121937,
+          "cross_entropy_nats": 0.6318356382741351,
+          "mean_target_probability": 0.7425488154756474
+        },
+        "grip": {
+          "perplexity": 2.4828582514251507,
+          "cross_entropy_nats": 0.909410417270674,
+          "mean_target_probability": 0.7410868337971042
+        },
+        "spread": {
+          "perplexity": 2.404827492125014,
+          "cross_entropy_nats": 0.8774781721389399,
+          "mean_target_probability": 0.7865899068009258
+        },
+        "one": {
+          "perplexity": 2.254325284120941,
+          "cross_entropy_nats": 0.8128507193672059,
+          "mean_target_probability": 0.7068800576405717
+        },
+        "two": {
+          "perplexity": 3.4136234252024753,
+          "cross_entropy_nats": 1.2277743151842768,
+          "mean_target_probability": 0.6483466328310956
+        },
+        "three": {
+          "perplexity": 3.6594867631185792,
+          "cross_entropy_nats": 1.2973229089241918,
+          "mean_target_probability": 0.549134898212802
+        },
+        "little-tap": {
+          "perplexity": 3.932180150478465,
+          "cross_entropy_nats": 1.3691940177354947,
+          "mean_target_probability": 0.6041488761292332
+        },
+        "ring-tap": {
+          "perplexity": 4.55881450160299,
+          "cross_entropy_nats": 1.5170626120075867,
+          "mean_target_probability": 0.48383085041391855
+        },
+        "middle-snap": {
+          "perplexity": 1.8441276876156458,
+          "cross_entropy_nats": 0.6120063676479548,
+          "mean_target_probability": 0.8150675324887054
+        },
+        "wiggle": {
+          "perplexity": 2.2132567825829312,
+          "cross_entropy_nats": 0.7944650880397064,
+          "mean_target_probability": 0.7382607510635066
+        },
+        "curl-flow": {
+          "perplexity": 7.906761319885654,
+          "cross_entropy_nats": 2.0677182567075065,
+          "mean_target_probability": 0.324770050421917
+        },
+        "extend-flow": {
+          "perplexity": 4.174314448647429,
+          "cross_entropy_nats": 1.4289501409030962,
+          "mean_target_probability": 0.443471600526133
+        }
+      }
+    },
+    "current": {
+      "file": "current-scores.npz",
+      "sha256": null,
+      "trials": 31,
+      "excluded": 285,
+      "windows": {
+        "gesture_only": 280,
+        "gesture_session": 961,
+        "background_in_gesture_session": 681,
+        "daily": 0,
+        "all_valid": 961,
+        "point": 18,
+        "peace": 18,
+        "grip": 27,
+        "spread": 18,
+        "one": 27,
+        "two": 27,
+        "three": 18,
+        "little-tap": 18,
+        "ring-tap": 27,
+        "middle-snap": 28,
+        "wiggle": 18,
+        "curl-flow": 18,
+        "extend-flow": 18
+      },
+      "baseline": {
+        "gesture_only": {
+          "perplexity": 1.6098664650950871,
+          "cross_entropy_nats": 0.4761512346218536,
+          "mean_target_probability": 0.7145474259912823
+        },
+        "gesture_session": {
+          "perplexity": 1.2312451669082651,
+          "cross_entropy_nats": 0.20802598814276407,
+          "mean_target_probability": 0.8689621416290946
+        },
+        "background_in_gesture_session": {
+          "perplexity": 1.1027241254311506,
+          "cross_entropy_nats": 0.09778359605150842,
+          "mean_target_probability": 0.932451305180618
+        },
+        "daily": null,
+        "all_valid": {
+          "perplexity": 1.2312451669082651,
+          "cross_entropy_nats": 0.20802598814276407,
+          "mean_target_probability": 0.8689621416290946
+        },
+        "point": {
+          "perplexity": 2.2621043938882703,
+          "cross_entropy_nats": 0.8162955277732371,
+          "mean_target_probability": 0.548185368171957
+        },
+        "peace": {
+          "perplexity": 1.4663203084226895,
+          "cross_entropy_nats": 0.3827560710193468,
+          "mean_target_probability": 0.7007967724697073
+        },
+        "grip": {
+          "perplexity": 1.0671094138813395,
+          "cross_entropy_nats": 0.06495351053131597,
+          "mean_target_probability": 0.9380721120637332
+        },
+        "spread": {
+          "perplexity": 1.1072086363614657,
+          "cross_entropy_nats": 0.10184210603280652,
+          "mean_target_probability": 0.9083962026609781
+        },
+        "one": {
+          "perplexity": 1.1364365761294237,
+          "cross_entropy_nats": 0.1278975564438808,
+          "mean_target_probability": 0.8840403258612964
+        },
+        "two": {
+          "perplexity": 1.42717937774342,
+          "cross_entropy_nats": 0.35570003328813454,
+          "mean_target_probability": 0.7222646875845654
+        },
+        "three": {
+          "perplexity": 1.3312680391884613,
+          "cross_entropy_nats": 0.2861319009478924,
+          "mean_target_probability": 0.7602523594274772
+        },
+        "little-tap": {
+          "perplexity": 2.6370099228014943,
+          "cross_entropy_nats": 0.9696456702770371,
+          "mean_target_probability": 0.4321563704192022
+        },
+        "ring-tap": {
+          "perplexity": 1.6663034319936063,
+          "cross_entropy_nats": 0.5106076592096064,
+          "mean_target_probability": 0.6566791371392932
+        },
+        "middle-snap": {
+          "perplexity": 1.5960313477391186,
+          "cross_entropy_nats": 0.467520140275277,
+          "mean_target_probability": 0.8047298904275333
+        },
+        "wiggle": {
+          "perplexity": 1.0669555216570863,
+          "cross_entropy_nats": 0.06480928603096707,
+          "mean_target_probability": 0.9376770374702311
+        },
+        "curl-flow": {
+          "perplexity": 3.5294805986938527,
+          "cross_entropy_nats": 1.2611507209389625,
+          "mean_target_probability": 0.3766399514028548
+        },
+        "extend-flow": {
+          "perplexity": 3.3473668078155914,
+          "cross_entropy_nats": 1.2081740092376367,
+          "mean_target_probability": 0.39769167431470853
+        }
+      },
+      "candidate": {
+        "gesture_only": {
+          "perplexity": 1.3215303756056005,
+          "cross_entropy_nats": 0.27879044050034796,
+          "mean_target_probability": 0.831540070507853
+        },
+        "gesture_session": {
+          "perplexity": 1.1517193981968366,
+          "cross_entropy_nats": 0.14125595464963656,
+          "mean_target_probability": 0.9104719189159036
+        },
+        "background_in_gesture_session": {
+          "perplexity": 1.0883984103297466,
+          "cross_entropy_nats": 0.08470726736887421,
+          "mean_target_probability": 0.9429255423435896
+        },
+        "daily": null,
+        "all_valid": {
+          "perplexity": 1.1517193981968366,
+          "cross_entropy_nats": 0.14125595464963656,
+          "mean_target_probability": 0.9104719189159036
+        },
+        "point": {
+          "perplexity": 1.599407580327194,
+          "cross_entropy_nats": 0.46963329838622314,
+          "mean_target_probability": 0.7639995862422315
+        },
+        "peace": {
+          "perplexity": 1.1772381663027522,
+          "cross_entropy_nats": 0.16317115810778374,
+          "mean_target_probability": 0.8571519577720462
+        },
+        "grip": {
+          "perplexity": 1.0199082739685859,
+          "cross_entropy_nats": 0.019712695770682662,
+          "mean_target_probability": 0.980637831252012
+        },
+        "spread": {
+          "perplexity": 1.0772939486012914,
+          "cross_entropy_nats": 0.07445229371230609,
+          "mean_target_probability": 0.9324713447470554
+        },
+        "one": {
+          "perplexity": 1.0593100576183656,
+          "cross_entropy_nats": 0.05761780716446454,
+          "mean_target_probability": 0.9467037278830304
+        },
+        "two": {
+          "perplexity": 1.255959973720613,
+          "cross_entropy_nats": 0.22790019948137286,
+          "mean_target_probability": 0.817680512808336
+        },
+        "three": {
+          "perplexity": 1.0999847937177154,
+          "cross_entropy_nats": 0.09529635581578794,
+          "mean_target_probability": 0.9104340868619563
+        },
+        "little-tap": {
+          "perplexity": 2.055472714397664,
+          "cross_entropy_nats": 0.7205058528321093,
+          "mean_target_probability": 0.6114264023545052
+        },
+        "ring-tap": {
+          "perplexity": 1.4107288257165176,
+          "cross_entropy_nats": 0.34410646851578236,
+          "mean_target_probability": 0.7944562115623737
+        },
+        "middle-snap": {
+          "perplexity": 1.3501661649884347,
+          "cross_entropy_nats": 0.3002276700525976,
+          "mean_target_probability": 0.9000600997031334
+        },
+        "wiggle": {
+          "perplexity": 1.0509905055081983,
+          "cross_entropy_nats": 0.0497330580844548,
+          "mean_target_probability": 0.9526081947579856
+        },
+        "curl-flow": {
+          "perplexity": 2.026117823809824,
+          "cross_entropy_nats": 0.7061215600139957,
+          "mean_target_probability": 0.5923132459508837
+        },
+        "extend-flow": {
+          "perplexity": 1.8529890392127943,
+          "cross_entropy_nats": 0.6168000321280348,
+          "mean_target_probability": 0.6053520310831029
+        }
+      }
+    },
+    "nodaily": {
+      "file": "nodaily-scores.npz",
+      "sha256": null,
+      "trials": 31,
+      "excluded": 285,
+      "windows": {
+        "gesture_only": 280,
+        "gesture_session": 961,
+        "background_in_gesture_session": 681,
+        "daily": 2389,
+        "all_valid": 3350,
+        "point": 18,
+        "peace": 18,
+        "grip": 27,
+        "spread": 18,
+        "one": 27,
+        "two": 27,
+        "three": 18,
+        "little-tap": 18,
+        "ring-tap": 27,
+        "middle-snap": 28,
+        "wiggle": 18,
+        "curl-flow": 18,
+        "extend-flow": 18
+      },
+      "baseline": {
+        "gesture_only": {
+          "perplexity": 1.5732095063620268,
+          "cross_entropy_nats": 0.4531178042486072,
+          "mean_target_probability": 0.7282309111651145
+        },
+        "gesture_session": {
+          "perplexity": 1.228079972767046,
+          "cross_entropy_nats": 0.2054519520075808,
+          "mean_target_probability": 0.8721673522176371
+        },
+        "background_in_gesture_session": {
+          "perplexity": 1.1091807121707562,
+          "cross_entropy_nats": 0.10362164565297374,
+          "mean_target_probability": 0.9313482677752088
+        },
+        "daily": {
+          "perplexity": 1.2722132016823282,
+          "cross_entropy_nats": 0.24075806225818977,
+          "mean_target_probability": 0.8188429977136593
+        },
+        "all_valid": {
+          "perplexity": 1.2593931163343555,
+          "cross_entropy_nats": 0.23062995122808969,
+          "mean_target_probability": 0.834139924483308
+        },
+        "point": {
+          "perplexity": 2.1423480927743133,
+          "cross_entropy_nats": 0.7619024671205126,
+          "mean_target_probability": 0.5687744567131756
+        },
+        "peace": {
+          "perplexity": 1.4125251147999103,
+          "cross_entropy_nats": 0.34537896426970677,
+          "mean_target_probability": 0.7237299675270759
+        },
+        "grip": {
+          "perplexity": 1.0651539483258192,
+          "cross_entropy_nats": 0.06311934113330382,
+          "mean_target_probability": 0.9396439293541017
+        },
+        "spread": {
+          "perplexity": 1.0947940450735347,
+          "cross_entropy_nats": 0.09056625888710827,
+          "mean_target_probability": 0.9168179712210472
+        },
+        "one": {
+          "perplexity": 1.127770373359457,
+          "cross_entropy_nats": 0.12024256263594663,
+          "mean_target_probability": 0.8911760522838919
+        },
+        "two": {
+          "perplexity": 1.4060285729781232,
+          "cross_entropy_nats": 0.34076911535703264,
+          "mean_target_probability": 0.7350811433139968
+        },
+        "three": {
+          "perplexity": 1.3040755245300952,
+          "cross_entropy_nats": 0.2654943794117316,
+          "mean_target_probability": 0.7743500428537078
+        },
+        "little-tap": {
+          "perplexity": 2.4873185511019638,
+          "cross_entropy_nats": 0.9112052431094297,
+          "mean_target_probability": 0.4566757158469989
+        },
+        "ring-tap": {
+          "perplexity": 1.6151051460136014,
+          "cross_entropy_nats": 0.47940006044609823,
+          "mean_target_probability": 0.6753407380747274
+        },
+        "middle-snap": {
+          "perplexity": 1.610435989693241,
+          "cross_entropy_nats": 0.47650494338808747,
+          "mean_target_probability": 0.8141350727400835
+        },
+        "wiggle": {
+          "perplexity": 1.0581335095420004,
+          "cross_entropy_nats": 0.05650651596814122,
+          "mean_target_probability": 0.9454837299650948
+        },
+        "curl-flow": {
+          "perplexity": 3.3779139800646347,
+          "cross_entropy_nats": 1.2172583533084556,
+          "mean_target_probability": 0.398609350025972
+        },
+        "extend-flow": {
+          "perplexity": 3.169774544749713,
+          "cross_entropy_nats": 1.1536604638298744,
+          "mean_target_probability": 0.415300031835169
+        }
+      },
+      "candidate": {
+        "gesture_only": {
+          "perplexity": 1.319252805684667,
+          "cross_entropy_nats": 0.2770655200284335,
+          "mean_target_probability": 0.8350223387102456
+        },
+        "gesture_session": {
+          "perplexity": 1.1532344575678461,
+          "cross_entropy_nats": 0.1425705662939563,
+          "mean_target_probability": 0.9111698172179195
+        },
+        "background_in_gesture_session": {
+          "perplexity": 1.0911930219178831,
+          "cross_entropy_nats": 0.0872716132166382,
+          "mean_target_probability": 0.9424786189538208
+        },
+        "daily": {
+          "perplexity": 1.1877587044218478,
+          "cross_entropy_nats": 0.17206808955464975,
+          "mean_target_probability": 0.8728466144885856
+        },
+        "all_valid": {
+          "perplexity": 1.177750499524735,
+          "cross_entropy_nats": 0.1636062627327016,
+          "mean_target_probability": 0.8838402257790006
+        },
+        "point": {
+          "perplexity": 1.576514570313156,
+          "cross_entropy_nats": 0.4552164421506636,
+          "mean_target_probability": 0.7569347951868474
+        },
+        "peace": {
+          "perplexity": 1.178077740175201,
+          "cross_entropy_nats": 0.1638840764094852,
+          "mean_target_probability": 0.8568904433534551
+        },
+        "grip": {
+          "perplexity": 1.0187652008299068,
+          "cross_entropy_nats": 0.018591306521648726,
+          "mean_target_probability": 0.9816594032459178
+        },
+        "spread": {
+          "perplexity": 1.0764273590698057,
+          "cross_entropy_nats": 0.07364755674363127,
+          "mean_target_probability": 0.9329174393923887
+        },
+        "one": {
+          "perplexity": 1.062848392870115,
+          "cross_entropy_nats": 0.06095246724112292,
+          "mean_target_probability": 0.9441768256629557
+        },
+        "two": {
+          "perplexity": 1.2561544307047006,
+          "cross_entropy_nats": 0.22805501487045976,
+          "mean_target_probability": 0.8172472310618234
+        },
+        "three": {
+          "perplexity": 1.084796552804061,
+          "cross_entropy_nats": 0.0813924604740751,
+          "mean_target_probability": 0.9227496117378179
+        },
+        "little-tap": {
+          "perplexity": 1.96700844883306,
+          "cross_entropy_nats": 0.6765138346864924,
+          "mean_target_probability": 0.6138385232981007
+        },
+        "ring-tap": {
+          "perplexity": 1.4313481645040924,
+          "cross_entropy_nats": 0.35861677252154034,
+          "mean_target_probability": 0.7902406449521224
+        },
+        "middle-snap": {
+          "perplexity": 1.36608685302676,
+          "cross_entropy_nats": 0.31195034113815323,
+          "mean_target_probability": 0.9047529926846144
+        },
+        "wiggle": {
+          "perplexity": 1.0616355814900125,
+          "cross_entropy_nats": 0.059810720326116944,
+          "mean_target_probability": 0.9439732126644598
+        },
+        "curl-flow": {
+          "perplexity": 2.0941250520737156,
+          "cross_entropy_nats": 0.7391358298981338,
+          "mean_target_probability": 0.6207076668641053
+        },
+        "extend-flow": {
+          "perplexity": 1.778424287823871,
+          "cross_entropy_nats": 0.5757277406955272,
+          "mean_target_probability": 0.6338449858796832
+        }
+      }
+    }
+  }
+}

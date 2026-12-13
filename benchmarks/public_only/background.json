@@ -1,0 +1,14 @@
+{
+  "persons": {
+    "uci": 36,
+    "pinch": 22,
+    "roshambo": 10,
+    "uji": 22
+  },
+  "weak_negatives": 8696,
+  "epn_trial_count": 137700,
+  "test_users": 306,
+  "balanced_accuracy": 0.9481960784313725,
+  "auc": 0.9912925250971848,
+  "note": "EPN trial-peak rest vs motion. Other devices are auxiliary weak negatives only."
+}

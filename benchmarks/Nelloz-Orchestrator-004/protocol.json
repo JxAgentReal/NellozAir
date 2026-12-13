@@ -1,0 +1,35 @@
+{
+  "task": "NELLOZ_004_scale",
+  "version": 1,
+  "intent": "96% pooled macro AP and AP >= 0.96 for every one of 13 classes on continuous valid frames. Independent physical transfer is a separate requirement.",
+  "seed": 413207,
+  "input": "Frozen causal vemg2pose, 8 even electrodes from emg2pose expanded to 16, past 7x20 predicted angles. Plus estimated curls, recent spectral envelopes for those 8 observed channels and rolling moments up to 2.048 and 12.288 s. No true angles, stage IDs, recording position or event boundaries as features.",
+  "reference": "S0 Task003 gesture-head.npz. Also compare original causal-gesture-head and 12000 snapshot on identical records.",
+  "sampling": "Snapshot in source_manifest.json. Train retain all frames positive for indices 7..10, 35% of other positives, 10.5% of remaining frames selected with fixed RNG. No validation/test sampling for final metrics. First 320 validation recordings in fixed name-hash order for learning curves only.",
+  "target": "Stage-restricted kinematic proxies on valid 64 ms bins. Not independent annotations. Replay within recordings, no known gesture boundaries. Skipped tracking failures inherited from source cache.",
+  "selection": "Choose checkpoint within each scale by macro AP on validation subset. Select scale and optional equal probability averages on all validation records only. Evaluate all predefined scales on historical subjects after model selection. No test selection.",
+  "metrics": "Group equal scores before computing pooled precision increments at positive frames. Mean over 13 classes, including weak classes. Calibrate per-class max frame F0.5 on validation, compare extra original thresholds. Use production HOLD_FRAMES and tolerate 2 frames for one-to-one event matches per recording. FP/h counts unmatched event starts per hour of retained frames.",
+  "method": "Feedforward heads, normalized fixed causal windows plus angle differences. LayerNorm, GELU, dropout. AdamW, cosine decay, shuffled 49152-row blocks. Same training rows, seed and schedule per scale.",
+  "batch": 1536,
+  "epochs": 3,
+  "peak_lr": 0.0016,
+  "widths": {
+    "S": [
+      160,
+      112
+    ],
+    "M": [
+      256,
+      256,
+      160
+    ],
+    "L": [
+      448,
+      384,
+      256,
+      128
+    ]
+  },
+  "threshold": 0.96,
+  "allow_extra_validation_experiments": "After the three sizes, try additional methods only on validation if justified by learning curves. Lock selection before any test comparison."
+}

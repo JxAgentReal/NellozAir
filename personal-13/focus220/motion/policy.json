@@ -1,0 +1,19 @@
+{
+  "posterior": {
+    "mix": 0.2,
+    "bg": -1.25,
+    "temp": 1.25
+  },
+  "confirm": {
+    "augment": 0.0,
+    "intent_mix": 0.0,
+    "gate": 0.3,
+    "min_conf": 0.3
+  },
+  "conservative": {
+    "augment": 0.0,
+    "intent_mix": 0.0,
+    "gate": 0.35,
+    "min_conf": 0.0
+  }
+}

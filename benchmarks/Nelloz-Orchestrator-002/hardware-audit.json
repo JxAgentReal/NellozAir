@@ -1,0 +1,124 @@
+{
+  "bridge_supported": {
+    "channels": 8,
+    "rate_hz": 2048,
+    "batch_samples": 16,
+    "adc_bits": 16,
+    "encoding": "unsigned little endian, interleaved by sample then channel",
+    "payload_bytes": 256
+  },
+  "source": null,
+  "historical_recordings": [
+    {
+      "source": null,
+      "batches": 18857,
+      "packet_layout_counts": {
+        "(16, 8)": 18857
+      },
+      "observed_adc_min": 0,
+      "observed_adc_max": 65535,
+      "sequence_gaps_missing_batches": 0,
+      "resets_or_nonmonotonic_packets": 0,
+      "malformed_rows": 0,
+      "band_clock_consecutive_samples": 18856,
+      "interval_us_median": 7813.0,
+      "measured_hz": 2047.8689363880712,
+      "interval_us_p95": 7813.0
+    },
+    {
+      "source": null,
+      "batches": 1446,
+      "packet_layout_counts": {
+        "(16, 8)": 1446
+      },
+      "observed_adc_min": 32007,
+      "observed_adc_max": 33521,
+      "sequence_gaps_missing_batches": 0,
+      "resets_or_nonmonotonic_packets": 1,
+      "malformed_rows": 0,
+      "band_clock_consecutive_samples": 1444,
+      "interval_us_median": 7813.0,
+      "measured_hz": 2047.8689363880712,
+      "interval_us_p95": 7813.0
+    },
+    {
+      "source": null,
+      "batches": 2667,
+      "packet_layout_counts": {
+        "(16, 8)": 2667
+      },
+      "observed_adc_min": 0,
+      "observed_adc_max": 65535,
+      "sequence_gaps_missing_batches": 0,
+      "resets_or_nonmonotonic_packets": 0,
+      "malformed_rows": 0,
+      "band_clock_consecutive_samples": 2666,
+      "interval_us_median": 7813.0,
+      "measured_hz": 2047.8689363880712,
+      "interval_us_p95": 7813.0
+    },
+    {
+      "source": null,
+      "batches": 0,
+      "state": "empty capture"
+    },
+    {
+      "source": null,
+      "batches": 0,
+      "state": "empty capture"
+    },
+    {
+      "source": null,
+      "batches": 264,
+      "packet_layout_counts": {
+        "(16, 8)": 264
+      },
+      "observed_adc_min": 0,
+      "observed_adc_max": 65535,
+      "sequence_gaps_missing_batches": 0,
+      "resets_or_nonmonotonic_packets": 0,
+      "malformed_rows": 0,
+      "band_clock_consecutive_samples": 263,
+      "interval_us_median": 7812.0,
+      "measured_hz": 2048.1310803891447,
+      "interval_us_p95": 7813.0
+    },
+    {
+      "source": null,
+      "batches": 204,
+      "packet_layout_counts": {
+        "(16, 8)": 204
+      },
+      "observed_adc_min": 32572,
+      "observed_adc_max": 32914,
+      "sequence_gaps_missing_batches": 0,
+      "resets_or_nonmonotonic_packets": 0,
+      "malformed_rows": 0,
+      "band_clock_consecutive_samples": 203,
+      "interval_us_median": 7812.0,
+      "measured_hz": 2048.1310803891447,
+      "interval_us_p95": 7813.0
+    },
+    {
+      "source": null,
+      "batches": 43995,
+      "packet_layout_counts": {
+        "(16, 8)": 43995
+      },
+      "observed_adc_min": 0,
+      "observed_adc_max": 65535,
+      "sequence_gaps_missing_batches": 0,
+      "resets_or_nonmonotonic_packets": 1,
+      "malformed_rows": 0,
+      "band_clock_consecutive_samples": 43993,
+      "interval_us_median": 7813.0,
+      "measured_hz": 2047.8689363880712,
+      "interval_us_p95": 7813.0
+    }
+  ],
+  "capability_16_channel": null,
+  "volts_per_adc_count": null,
+  "spatial_mapping_to_research": null,
+  "historical_hardware_trials": null,
+  "fresh_live_probe": false
+}

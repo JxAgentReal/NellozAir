@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-visual">
+  <title>Nelloz Flow · Handy-Training</title>
+  <link rel="stylesheet" href="/flow.css">
+  <script src="/shared.js" defer></script>
+  <script src="/phone.js" defer></script>
+</head>
+<body class="phone">
+<main class="phone-shell">
+  <header class="phone-top">
+    <div><p class="brand">Nelloz Neural</p><h1>Flow</h1></div>
+    <span class="indicator" id="phone-status" role="status">Verbinde Handy …</span>
+  </header>
+  <section id="phone-training" hidden>
+    <div class="selectors">
+      <label>Eingabe<select id="phone-mode"><option value="swipe">Wischen</option><option value="type">Tippen</option><option value="short">Kürzel wischen</option><option value="lex-de">Deutsch · neue Sätze</option><option value="lex-en">English · new sentences</option><option value="lex-de-short">Deutsch · kurze Sätze</option><option value="lex-en-short">English · short codes</option><option value="lex-de-words">Deutsch · Wortschatz</option><option value="lex-en-words">English · vocabulary</option></select></label>
+      <label>Runde<select id="phone-role"><option value="train">Training</option><option value="test">Prüfung</option></select></label>
+    </div>
+    <div class="signal phone-cue">
+      <p class="signal-line" id="phone-progress">Satz wird geladen</p>
+      <p class="phone-sentence" id="phone-sentence"></p>
+      <p class="signal-word" id="phone-word">Bereit</p>
+      <p class="signal-note" id="phone-note"></p>
+    </div>
+    <div class="keyboard-wrap">
+      <div id="phone-keys" class="keyboard" aria-label="QWERTZ-Trainingstastatur"></div>
+      <canvas id="phone-trace" aria-hidden="true"></canvas>
+    </div>
+    <div class="actions phone-actions">
+      <button id="phone-band" type="button">Band verbinden</button>
+      <button id="phone-clear" type="button" class="quiet-button">Wort neu beginnen</button>
+      <button id="phone-write-toggle" type="button" class="quiet-button">Text vervollständigen</button>
+    </div>
+  </section>
+  <section id="phone-write" class="panel" hidden>
+    <h2>Text</h2>
+    <label class="sr" for="phone-text">Dein Text</label>
+    <textarea id="phone-text" maxlength="1000" placeholder="Dein Text"></textarea>
+    <div class="suggestions" id="phone-suggestions"></div>
+    <div class="actions">
+      <button id="phone-write-back" type="button">Zum Training</button>
+      <button id="phone-remember" type="button" class="quiet-button">Text merken</button>
+    </div>
+  </section>
+  <div class="phone-feedback">
+    <a id="phone-source" target="_blank" rel="noopener noreferrer" hidden></a>
+    <p class="notice" id="phone-alert" role="status" hidden></p>
+  </div>
+</main>
+</body>
+</html>

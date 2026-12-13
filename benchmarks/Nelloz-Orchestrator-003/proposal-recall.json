@@ -1,0 +1,12 @@
+{
+  "S3": {
+    "proxy_events": 1338,
+    "events_with_proposal": 1007,
+    "misses_from_no_proposal": 331
+  },
+  "S4": {
+    "proxy_events": 1338,
+    "events_with_proposal": 1122,
+    "misses_from_no_proposal": 216
+  }
+}

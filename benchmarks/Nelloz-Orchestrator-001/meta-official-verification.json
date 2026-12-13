@@ -1,0 +1,22 @@
+[
+  {
+    "official_archive_member": "emg2pose_model_checkpoints/regression_vemg2pose.ckpt",
+    "official_sha256": "748b1d1ef0ce1985f6fc07225d97eebfb370243429af803b4997d28ecce2424e",
+    "safetensors_sha256": "95370f617756916c17b3c0d3d3f2f6fefd40f0f7c5236051cec4048ae92e64fd",
+    "official_source": "https://fb-ctrl-oss.s3.amazonaws.com/emg2pose/emg2pose_model_checkpoints.tar.gz",
+    "official_tensor_count": 68,
+    "safetensors_tensor_count": 68,
+    "byte_identical_tensors": 68,
+    "all_converted_tensors_match": true
+  },
+  {
+    "official_archive_member": "emg2pose_model_checkpoints/regression_neuropose.ckpt",
+    "official_sha256": "aa744e1878ace0665859f8bd072f3e451fefaa2ed12d537f51828d216118e3f4",
+    "safetensors_sha256": "0aa6cf7599158f20a1cd63b7820d8e60b4369b3e9d8c17ff3b18ca2bb4a3ce7d",
+    "official_source": "https://fb-ctrl-oss.s3.amazonaws.com/emg2pose/emg2pose_model_checkpoints.tar.gz",
+    "official_tensor_count": 149,
+    "safetensors_tensor_count": 149,
+    "byte_identical_tensors": 149,
+    "all_converted_tensors_match": true
+  }
+]

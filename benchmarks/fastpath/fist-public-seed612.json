@@ -1,0 +1,97 @@
+{
+  "training_windows": 117575,
+  "seed": 612,
+  "epoch": 26,
+  "validation": {
+    "epn": {
+      "people": 16,
+      "recording_groups": 16,
+      "metrics": {
+        "rest": [
+          981,
+          1047
+        ],
+        "fist": [
+          477,
+          997
+        ],
+        "open": [
+          364,
+          1000
+        ],
+        "other": [
+          1651,
+          3009
+        ]
+      }
+    },
+    "grab": {
+      "people": 9,
+      "recording_groups": 18,
+      "metrics": {
+        "rest": [
+          277,
+          288
+        ],
+        "fist": [
+          181,
+          576
+        ],
+        "open": [
+          384,
+          576
+        ],
+        "other": [
+          574,
+          1440
+        ]
+      }
+    }
+  },
+  "test": {
+    "epn": {
+      "people": 128,
+      "recording_groups": 128,
+      "metrics": {
+        "rest": [
+          7800,
+          8376
+        ],
+        "fist": [
+          4331,
+          7926
+        ],
+        "open": [
+          3385,
+          8055
+        ],
+        "other": [
+          12175,
+          24076
+        ]
+      }
+    },
+    "grab": {
+      "people": 8,
+      "recording_groups": 16,
+      "metrics": {
+        "rest": [
+          233,
+          256
+        ],
+        "fist": [
+          119,
+          512
+        ],
+        "open": [
+          396,
+          512
+        ],
+        "other": [
+          344,
+          1280
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "policy": {
+    "source": "mined",
+    "min_intent": 0.25,
+    "votes": 1,
+    "context_limit": 0.65,
+    "dynamic": 0,
+    "static": 0
+  },
+  "replayed_ticks": 1246,
+  "parity": true,
+  "compute_ms": {
+    "median": 21.52409999689553,
+    "p95": 50.70540000451729,
+    "p99": 109.97490500303657,
+    "max": 312.12310001137666
+  },
+  "gap_resets": 4
+}

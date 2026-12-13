@@ -1,0 +1,13 @@
+{
+  "paired_heldout_users": 306,
+  "mean_accuracy": [
+    0.8663035584604213,
+    0.8990704429920117
+  ],
+  "difference": 0.03276688453159041,
+  "bootstrap_by_test_person_95": [
+    0.029284313725490195,
+    0.036376270878721854
+  ],
+  "note": "Six fixed draws, intervals conditional on trained models. Trial boundaries supplied. No raw consumer wrist data used."
+}

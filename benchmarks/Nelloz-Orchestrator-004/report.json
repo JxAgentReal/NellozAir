@@ -1,0 +1,622 @@
+{
+  "task": "NELLOZ_004_scale",
+  "status": "target_not_met",
+  "goal": 0.96,
+  "all_classes_at_goal": false,
+  "classes_at_goal": 0,
+  "physical_13_class_mAP": null,
+  "selected_on_validation": "L",
+  "reference_on_validation": "12k",
+  "model_file": null,
+  "improvement_absolute": 0.06206449607906131,
+  "remaining_to_macro_target": 0.667921366743079,
+  "checks": {
+    "subject_overlap": 0,
+    "repeated_filenames": 0,
+    "prefix_checks": 72,
+    "heads_checked": [
+      "S",
+      "M",
+      "L"
+    ],
+    "max_prefix_score_difference": 2.086162567138672e-07,
+    "ap_tie_tests": 50,
+    "event_parity_recordings": 40,
+    "reference_hashes_unchanged": true,
+    "caveats": "Checks on cached trailing features. They do not certify packet timing, tracking-gap selection or continuous raw-sensor availability."
+  },
+  "uncertainty": {
+    "estimate": 0.06206449607906131,
+    "jackknife_se": 0.0043135351925360855,
+    "approximate_normal_95": [
+      0.05360996710169058,
+      0.07051902505643204
+    ],
+    "leave_one_out": [
+      0.061466998511450294,
+      0.06000713608628644,
+      0.06394653743030482,
+      0.060811585260636014,
+      0.0631765784012677,
+      0.062283022153914236,
+      0.060736557068672314,
+      0.06234136913623298,
+      0.06324157207511216,
+      0.0625696421195503,
+      0.06136026083269969,
+      0.06159148643438861,
+      0.061946087235410424,
+      0.06325204964390724,
+      0.06129128721121427,
+      0.061800179016582385,
+      0.06123387764549648,
+      0.06339147725458569
+    ]
+  },
+  "experiments": {
+    "S0": {
+      "parameters": 37533,
+      "validation_mAP": 0.22825313283892898,
+      "test_mAP": 0.2128916171558501,
+      "historical_pilot_mAP": 0.3111938778189438,
+      "TP": 13420,
+      "FP": 21572,
+      "FN": 35991,
+      "precision": 0.38351623228166437,
+      "recall": 0.27159944141992676,
+      "F1": 0.31799817542030495,
+      "false_activations_per_hour": 676.9169061730158,
+      "held_onset_delta_median_ms": 0.0,
+      "held_onset_delta_p95_ms": 1088.0
+    },
+    "causal": {
+      "parameters": 37533,
+      "validation_mAP": 0.2321791549252959,
+      "test_mAP": 0.21612744204290524,
+      "historical_pilot_mAP": 0.3038291070329939,
+      "TP": 13787,
+      "FP": 22508,
+      "FN": 35624,
+      "precision": 0.3798594847775176,
+      "recall": 0.279026937321649,
+      "F1": 0.32172776701747835,
+      "false_activations_per_hour": 706.288045806705,
+      "held_onset_delta_median_ms": 0.0,
+      "held_onset_delta_p95_ms": 1024.0
+    },
+    "12k": {
+      "parameters": 37533,
+      "validation_mAP": 0.2564555038707379,
+      "test_mAP": 0.2300141371778597,
+      "historical_pilot_mAP": 0.2685024914899955,
+      "TP": 11245,
+      "FP": 17979,
+      "FN": 38166,
+      "precision": 0.3847864768683274,
+      "recall": 0.2275809030377851,
+      "F1": 0.2860049596235773,
+      "false_activations_per_hour": 564.1706404637795,
+      "held_onset_delta_median_ms": 64.0,
+      "held_onset_delta_p95_ms": 1152.0
+    },
+    "S": {
+      "parameters": 67885,
+      "validation_mAP": 0.30193546257904297,
+      "test_mAP": 0.2829726973169943,
+      "historical_pilot_mAP": 0.3305111013395846,
+      "TP": 12192,
+      "FP": 16831,
+      "FN": 37219,
+      "precision": 0.4200806257106433,
+      "recall": 0.24674667584141183,
+      "F1": 0.31088558533289135,
+      "false_activations_per_hour": 528.1470632207505,
+      "held_onset_delta_median_ms": 0.0,
+      "held_onset_delta_p95_ms": 960.0
+    },
+    "M": {
+      "parameters": 186893,
+      "validation_mAP": 0.3085092351618232,
+      "test_mAP": 0.2923234327658214,
+      "historical_pilot_mAP": 0.3401121582883721,
+      "TP": 12536,
+      "FP": 16657,
+      "FN": 36875,
+      "precision": 0.4294180111670606,
+      "recall": 0.25370868834874827,
+      "F1": 0.31896595593099586,
+      "false_activations_per_hour": 522.6870436734621,
+      "held_onset_delta_median_ms": 0.0,
+      "held_onset_delta_p95_ms": 960.0
+    },
+    "L": {
+      "parameters": 441933,
+      "validation_mAP": 0.31221560163320305,
+      "test_mAP": 0.292078633256921,
+      "historical_pilot_mAP": 0.34177343534033205,
+      "TP": 11974,
+      "FP": 15565,
+      "FN": 37437,
+      "precision": 0.4348015541595555,
+      "recall": 0.2423347027989719,
+      "F1": 0.31121507472384663,
+      "false_activations_per_hour": 488.42071410082474,
+      "held_onset_delta_median_ms": 0.0,
+      "held_onset_delta_p95_ms": 1024.0
+    },
+    "SML": {
+      "parameters": 696711,
+      "validation_mAP": 0.31131342533227613,
+      "test_mAP": 0.2923148574346555,
+      "historical_pilot_mAP": 0.3394305513203231,
+      "TP": 12365,
+      "FP": 16166,
+      "FN": 37046,
+      "precision": 0.43338824436577755,
+      "recall": 0.2502479205035316,
+      "F1": 0.3172872135690642,
+      "false_activations_per_hour": 507.2797471348495,
+      "held_onset_delta_median_ms": 0.0,
+      "held_onset_delta_p95_ms": 1024.0
+    },
+    "ML": {
+      "parameters": 628826,
+      "validation_mAP": 0.31221337088636036,
+      "test_mAP": 0.2938708684307639,
+      "historical_pilot_mAP": 0.34217167915272967,
+      "TP": 12225,
+      "FP": 15825,
+      "FN": 37186,
+      "precision": 0.4358288770053476,
+      "recall": 0.2474145433203133,
+      "F1": 0.3156427105252966,
+      "false_activations_per_hour": 496.57936399907175,
+      "held_onset_delta_median_ms": 0.0,
+      "held_onset_delta_p95_ms": 960.0
+    },
+    "SML-stable": {
+      "parameters": 696711,
+      "validation_mAP": 0.31031627249253535,
+      "test_mAP": 0.29061947982775826,
+      "historical_pilot_mAP": 0.33485275736770126,
+      "TP": 12168,
+      "FP": 15890,
+      "FN": 37243,
+      "precision": 0.43367310570960155,
+      "recall": 0.2462609540385744,
+      "F1": 0.31413855864926615,
+      "false_activations_per_hour": 498.6190264736335,
+      "held_onset_delta_median_ms": 64.0,
+      "held_onset_delta_p95_ms": 960.0
+    }
+  },
+  "per_class": {
+    "point": {
+      "AP": 0.3703923051098572,
+      "baseline_AP": 0.3092778578259653,
+      "positive_frames": 41992,
+      "TP": 325,
+      "FP": 544,
+      "FN": 1309,
+      "precision": 0.3739930955120829,
+      "recall": 0.1988984088127295,
+      "F1": 0.2596883739512585,
+      "false_activations_per_hour": 17.070405940947552
+    },
+    "peace": {
+      "AP": 0.3496351337013945,
+      "baseline_AP": 0.18320831304738613,
+      "positive_frames": 30037,
+      "TP": 91,
+      "FP": 295,
+      "FN": 770,
+      "precision": 0.23575129533678757,
+      "recall": 0.10569105691056911,
+      "F1": 0.14595028067361668,
+      "false_activations_per_hour": 9.25692969224178
+    },
+    "grip": {
+      "AP": 0.6876798158656016,
+      "baseline_AP": 0.661374230673434,
+      "positive_frames": 470145,
+      "TP": 4463,
+      "FP": 2983,
+      "FN": 10812,
+      "precision": 0.599382218640881,
+      "recall": 0.29217675941080196,
+      "F1": 0.3928524272699265,
+      "false_activations_per_hour": 93.60481787104146
+    },
+    "spread": {
+      "AP": 0.46603239564895726,
+      "baseline_AP": 0.4084832162401966,
+      "positive_frames": 271646,
+      "TP": 5136,
+      "FP": 6972,
+      "FN": 13244,
+      "precision": 0.4241823587710605,
+      "recall": 0.2794341675734494,
+      "F1": 0.3369194437155602,
+      "false_activations_per_hour": 218.77733496376166
+    },
+    "one": {
+      "AP": 0.1747658366087615,
+      "baseline_AP": 0.10196681814240313,
+      "positive_frames": 29617,
+      "TP": 219,
+      "FP": 780,
+      "FN": 1720,
+      "precision": 0.21921921921921922,
+      "recall": 0.11294481691593605,
+      "F1": 0.14908100748808714,
+      "false_activations_per_hour": 24.475949694740976
+    },
+    "two": {
+      "AP": 0.04176629017505949,
+      "baseline_AP": 0.015334806293520173,
+      "positive_frames": 3623,
+      "TP": 19,
+      "FP": 153,
+      "FN": 281,
+      "precision": 0.11046511627906977,
+      "recall": 0.06333333333333334,
+      "F1": 0.08050847457627118,
+      "false_activations_per_hour": 4.801051670891499
+    },
+    "three": {
+      "AP": 0.1024085918233462,
+      "baseline_AP": 0.053074372301895635,
+      "positive_frames": 19750,
+      "TP": 186,
+      "FP": 646,
+      "FN": 1069,
+      "precision": 0.22355769230769232,
+      "recall": 0.14820717131474104,
+      "F1": 0.17824628653569718,
+      "false_activations_per_hour": 20.27110705487522
+    },
+    "little-tap": {
+      "AP": 0.06518698184324777,
+      "baseline_AP": 0.026212943337918834,
+      "positive_frames": 265,
+      "TP": 47,
+      "FP": 195,
+      "FN": 172,
+      "precision": 0.19421487603305784,
+      "recall": 0.2146118721461187,
+      "F1": 0.2039045553145336,
+      "false_activations_per_hour": 6.118987423685244
+    },
+    "ring-tap": {
+      "AP": 0.05927250943465934,
+      "baseline_AP": 0.028697146176894773,
+      "positive_frames": 837,
+      "TP": 132,
+      "FP": 527,
+      "FN": 522,
+      "precision": 0.20030349013657056,
+      "recall": 0.2018348623853211,
+      "F1": 0.20106626047220105,
+      "false_activations_per_hour": 16.536955755292944
+    },
+    "middle-snap": {
+      "AP": 0.1466904405891159,
+      "baseline_AP": 0.09168401370654103,
+      "positive_frames": 1746,
+      "TP": 341,
+      "FP": 470,
+      "FN": 815,
+      "precision": 0.4204685573366215,
+      "recall": 0.29498269896193774,
+      "F1": 0.3467208947635994,
+      "false_activations_per_hour": 14.748328662215718
+    },
+    "wiggle": {
+      "AP": 0.2696918649457291,
+      "baseline_AP": 0.1411565568134423,
+      "positive_frames": 44989,
+      "TP": 743,
+      "FP": 1268,
+      "FN": 3750,
+      "precision": 0.36946792640477377,
+      "recall": 0.1653683507678611,
+      "F1": 0.22847478474784746,
+      "false_activations_per_hour": 39.78910796529687
+    },
+    "curl-flow": {
+      "AP": 0.5494285320672478,
+      "baseline_AP": 0.5030319614835906,
+      "positive_frames": 60833,
+      "TP": 217,
+      "FP": 470,
+      "FN": 1887,
+      "precision": 0.3158660844250364,
+      "recall": 0.10313688212927756,
+      "F1": 0.15549982085274094,
+      "false_activations_per_hour": 14.748328662215718
+    },
+    "extend-flow": {
+      "AP": 0.5140715345269953,
+      "baseline_AP": 0.46668154726898786,
+      "positive_frames": 55807,
+      "TP": 55,
+      "FP": 262,
+      "FN": 1086,
+      "precision": 0.17350157728706625,
+      "recall": 0.04820333041191937,
+      "F1": 0.07544581618655692,
+      "false_activations_per_hour": 8.221408743618124
+    }
+  },
+  "stream_test": {
+    "name": "L",
+    "sha256": null,
+    "validation_rows": 6859,
+    "absolute_max_error": 5.066394805908203e-07,
+    "one_thread_ms": {
+      "p50": 0.2545,
+      "p95": 0.32330999999999993,
+      "p99": 0.8272279999999999
+    },
+    "scope": "Single-frame processing of cached spectra, causal feature statistics and selected classifier. Excludes radio, packet processing, signal filters, frozen pose encoder, 64 ms bin collection, holds and OS. First 40 frames excluded from timing."
+  },
+  "selected_band_subset": {
+    "cue_core_AP": {
+      "grip": 0.5412457677410375,
+      "spread": 0.3668584391620697
+    },
+    "unprompted_onsets": {
+      "point": 1,
+      "peace": 0,
+      "one": 0,
+      "two": 0,
+      "three": 0,
+      "little-tap": 0,
+      "ring-tap": 0,
+      "middle-snap": 0,
+      "wiggle": 0
+    },
+    "cues_with_other_onsets": 1
+  },
+  "personal_probe": {
+    "parent": "L",
+    "protocol_sha256": null,
+    "probe_sha256": null,
+    "class_order": [
+      "rest",
+      "fist",
+      "open"
+    ],
+    "min_session_gap_ms": 5866,
+    "cross_validation": {
+      "scored_frames": 1918,
+      "cues": 144,
+      "accuracy": 0.8023983315954119,
+      "confusion_matrix": [
+        [
+          566,
+          45,
+          28
+        ],
+        [
+          47,
+          532,
+          62
+        ],
+        [
+          45,
+          152,
+          441
+        ]
+      ],
+      "AP": {
+        "fist": 0.7329364815326378,
+        "open": 0.8319793231226777
+      },
+      "macro_AP_two_postures": 0.7824579023276578
+    },
+    "cv_rounds": {
+      "0": {
+        "scored_frames": 477,
+        "cues": 36,
+        "accuracy": 0.6142557651991615,
+        "confusion_matrix": [
+          [
+            133,
+            25,
+            1
+          ],
+          [
+            24,
+            130,
+            6
+          ],
+          [
+            24,
+            104,
+            30
+          ]
+        ],
+        "AP": {
+          "fist": 0.7050203525903529,
+          "open": 0.6241340211196461
+        },
+        "macro_AP_two_postures": 0.6645771868549994
+      },
+      "1": {
+        "scored_frames": 479,
+        "cues": 36,
+        "accuracy": 0.9039665970772442,
+        "confusion_matrix": [
+          [
+            147,
+            5,
+            7
+          ],
+          [
+            4,
+            156,
+            0
+          ],
+          [
+            15,
+            15,
+            130
+          ]
+        ],
+        "AP": {
+          "fist": 0.8458345742765225,
+          "open": 0.918908413951808
+        },
+        "macro_AP_two_postures": 0.8823714941141653
+      },
+      "2": {
+        "scored_frames": 480,
+        "cues": 36,
+        "accuracy": 0.9083333333333333,
+        "confusion_matrix": [
+          [
+            148,
+            10,
+            3
+          ],
+          [
+            2,
+            136,
+            22
+          ],
+          [
+            6,
+            1,
+            152
+          ]
+        ],
+        "AP": {
+          "fist": 0.9648661214632342,
+          "open": 0.9676641074493506
+        },
+        "macro_AP_two_postures": 0.9662651144562924
+      },
+      "3": {
+        "scored_frames": 482,
+        "cues": 36,
+        "accuracy": 0.7821576763485477,
+        "confusion_matrix": [
+          [
+            138,
+            5,
+            17
+          ],
+          [
+            17,
+            110,
+            34
+          ],
+          [
+            0,
+            32,
+            129
+          ]
+        ],
+        "AP": {
+          "fist": 0.742422912144748,
+          "open": 0.9162024869584834
+        },
+        "macro_AP_two_postures": 0.8293126995516157
+      }
+    },
+    "historical_test": {
+      "scored_frames": 956,
+      "cues": 72,
+      "accuracy": 0.8169456066945606,
+      "confusion_matrix": [
+        [
+          286,
+          20,
+          12
+        ],
+        [
+          53,
+          253,
+          15
+        ],
+        [
+          9,
+          66,
+          242
+        ]
+      ],
+      "AP": {
+        "fist": 0.8313420846943181,
+        "open": 0.9399319762290697
+      },
+      "macro_AP_two_postures": 0.8856370304616938
+    },
+    "test_rounds": {
+      "0": {
+        "scored_frames": 477,
+        "cues": 36,
+        "accuracy": 0.7987421383647799,
+        "confusion_matrix": [
+          [
+            139,
+            8,
+            12
+          ],
+          [
+            35,
+            112,
+            13
+          ],
+          [
+            3,
+            25,
+            130
+          ]
+        ],
+        "AP": {
+          "fist": 0.76089428086183,
+          "open": 0.9472032497056814
+        },
+        "macro_AP_two_postures": 0.8540487652837556
+      },
+      "1": {
+        "scored_frames": 479,
+        "cues": 36,
+        "accuracy": 0.8350730688935282,
+        "confusion_matrix": [
+          [
+            147,
+            12,
+            0
+          ],
+          [
+            18,
+            141,
+            2
+          ],
+          [
+            6,
+            41,
+            112
+          ]
+        ],
+        "AP": {
+          "fist": 0.8923861759193205,
+          "open": 0.960197222179596
+        },
+        "macro_AP_two_postures": 0.9262916990494583
+      }
+    },
+    "physical_13_class_mAP": null,
+    "scope": "Prompt-core proxy for two postures and rest in old same-person beat exercises. Not event spotting, not independent everyday use. No hyperparameter search."
+  },
+  "budget_details": "test_budgets.json",
+  "limitations": [
+    "Historical, partially cached emg2pose archive. Proxy targets and tracking-valid bins only.",
+    "Historical teacher and prior test exposure. Validation-only selection in this run.",
+    "Different training pool and features from the older heads. S, M and L have matched data budgets.",
+    "Personal replay includes rest, fist and opening only. No independent physical events for the 13 gestures."
+  ],
+  "production_files_modified": false
+}

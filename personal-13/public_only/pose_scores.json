@@ -1,0 +1,101 @@
+{
+  "val_users": 14,
+  "test_users": 19,
+  "classes": {
+    "point": {
+      "threshold": 0.3864116072654724,
+      "AP": 0.2768762969779039,
+      "F1": 0.3481200052404035,
+      "positives": 15509,
+      "positive_people": 19
+    },
+    "peace": {
+      "threshold": 0.5151609182357788,
+      "AP": 0.21162311253809696,
+      "F1": 0.29026065125895295,
+      "positives": 11037,
+      "positive_people": 19
+    },
+    "grip": {
+      "threshold": 0.4894096255302429,
+      "AP": 0.7005883593625808,
+      "F1": 0.6553930402858982,
+      "positives": 162464,
+      "positive_people": 19
+    },
+    "spread": {
+      "threshold": 0.3108924925327301,
+      "AP": 0.5049225058236653,
+      "F1": 0.5277966129388025,
+      "positives": 96172,
+      "positive_people": 19
+    },
+    "one": {
+      "threshold": 0.3862465023994446,
+      "AP": 0.09455799422805376,
+      "F1": 0.16218430034129694,
+      "positives": 12228,
+      "positive_people": 19
+    },
+    "two": {
+      "threshold": 0.36744624376296997,
+      "AP": 0.021457220471173773,
+      "F1": 0.04461738002594034,
+      "positives": 1899,
+      "positive_people": 19
+    },
+    "three": {
+      "threshold": 0.3620333969593048,
+      "AP": 0.06917108982713172,
+      "F1": 0.14172639451542537,
+      "positives": 7700,
+      "positive_people": 18
+    },
+    "little-tap": {
+      "threshold": 0.6190675497055054,
+      "AP": 0.26830658527274875,
+      "F1": 0.37117903930131,
+      "positives": 226,
+      "positive_people": 14
+    },
+    "ring-tap": {
+      "threshold": 0.7953426241874695,
+      "AP": 0.11791064656321942,
+      "F1": 0.23014383989993747,
+      "positives": 674,
+      "positive_people": 18
+    },
+    "middle-snap": {
+      "threshold": 0.6995376348495483,
+      "AP": 0.19991949807130513,
+      "F1": 0.30475257226849584,
+      "positives": 1411,
+      "positive_people": 19
+    },
+    "wiggle": {
+      "threshold": 0.46275749802589417,
+      "AP": 0.22563100691449367,
+      "F1": 0.30264058010671774,
+      "positives": 27241,
+      "positive_people": 19
+    },
+    "curl-flow": {
+      "threshold": 0.5997646450996399,
+      "AP": 0.5502538583150827,
+      "F1": 0.5303560531526708,
+      "positives": 39670,
+      "positive_people": 19
+    },
+    "extend-flow": {
+      "threshold": 0.6372067928314209,
+      "AP": 0.5507376710599434,
+      "F1": 0.5300822468463227,
+      "positives": 38705,
+      "positive_people": 19
+    }
+  },
+  "test_windows": 513724,
+  "macroAP": 0.2916889111865692,
+  "macroF1": 0.3414809781678596,
+  "limitations": "Sampled motion windows with pose-derived stage-gated proxies. No direct physical labels. Public checkpoint and historical test set. No test threshold selection."
+}

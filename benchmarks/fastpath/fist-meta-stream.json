@@ -1,0 +1,46 @@
+{
+  "total": {
+    "rest": [
+      24,
+      24,
+      0
+    ],
+    "fist": [
+      24,
+      24,
+      1
+    ],
+    "open": [
+      24,
+      24,
+      0
+    ],
+    "other": [
+      0,
+      0,
+      0
+    ]
+  },
+  "rounds": {},
+  "processing_ms": {
+    "p50": 0.157,
+    "p95": 0.324,
+    "p99": 0.516
+  },
+  "cue_to_pose_ms": {
+    "p50": 544.5,
+    "p95": 946.2,
+    "p99": 1098.66
+  },
+  "processing_count": 1719,
+  "clipboard_simulation_correct_and_wrong": {
+    "copied": [
+      24,
+      0
+    ],
+    "pasted": [
+      24,
+      0
+    ]
+  }
+}

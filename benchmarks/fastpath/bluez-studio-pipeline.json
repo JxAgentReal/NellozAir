@@ -1,0 +1,102 @@
+{
+  "units": "ms",
+  "events_by_type": {
+    "orientation": 1200
+  },
+  "packets_with_emitted_events": 1200,
+  "native_results": {},
+  "recording_errors": {},
+  "omitted_events": 0,
+  "omitted_unattributed_calls": 0,
+  "clock": {
+    "probes": 21,
+    "anchors": 3,
+    "cross_clock_uncertainty": {
+      "count": 1200,
+      "median": 0.3635425,
+      "p95": 0.631778,
+      "p99": 0.631778,
+      "max": 0.631778
+    },
+    "pipe_samples_outside_bound": 0
+  },
+  "stages": {
+    "authenticated_decryption": {
+      "count": 1200,
+      "median": 0.010367,
+      "p95": 0.039971,
+      "p99": 0.125726,
+      "max": 0.896226
+    },
+    "bridge_emit_to_windows_line": {
+      "count": 1200,
+      "median": 0.592696,
+      "p95": 0.988201,
+      "p99": 1.119517,
+      "max": 1.468416
+    },
+    "bridge_json_serialization": {
+      "count": 1200,
+      "median": 0.001647,
+      "p95": 0.010966,
+      "p99": 0.015998,
+      "max": 0.042075
+    },
+    "bridge_payload_conversion": {
+      "count": 1200,
+      "median": 0.0001695,
+      "p95": 0.000673,
+      "p99": 0.00152,
+      "max": 0.055248
+    },
+    "crypto_and_record_assembly": {
+      "count": 1200,
+      "median": 0.0127545,
+      "p95": 0.049401,
+      "p99": 0.147383,
+      "max": 0.908772
+    },
+    "decoded_to_bridge_emit": {
+      "count": 1200,
+      "median": 0.0041315,
+      "p95": 0.023717,
+      "p99": 0.038758,
+      "max": 1.500453
+    },
+    "frame_and_event_decode": {
+      "count": 1200,
+      "median": 0.0133335,
+      "p95": 0.07052,
+      "p99": 0.139957,
+      "max": 24.392131
+    },
+    "l2cap_worker_to_bridge": {
+      "count": 1200,
+      "median": 0.2299905,
+      "p95": 0.566613,
+      "p99": 0.994103,
+      "max": 28.47722
+    },
+    "windows_event_handler": {
+      "count": 1200,
+      "median": 0.0218,
+      "p95": 0.0736,
+      "p99": 0.1199,
+      "max": 0.402
+    },
+    "windows_json_decode": {
+      "count": 1200,
+      "median": 0.0145,
+      "p95": 0.063,
+      "p99": 0.088,
+      "max": 0.2027
+    },
+    "windows_queue": {
+      "count": 1200,
+      "median": 0.1208,
+      "p95": 0.2401,
+      "p99": 0.3522,
+      "max": 1.466
+    }
+  }
+}

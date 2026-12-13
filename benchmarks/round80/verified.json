@@ -1,0 +1,6 @@
+{
+  "method": "32 consecutive causal steps vs batched posterior for same untrained check stream",
+  "stream": null,
+  "steps": 32,
+  "error": 2.2537527399890678e-14
+}

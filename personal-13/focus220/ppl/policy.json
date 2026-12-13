@@ -1,0 +1,26 @@
+{
+  "main": {
+    "lag": 0.25,
+    "temperature": 1.25,
+    "bg": -1.0,
+    "past": 0,
+    "span": 0,
+    "gate": 0.55
+  },
+  "instant": {
+    "lag": 0.25,
+    "temperature": 1.25,
+    "bg": -1.0,
+    "past": 0,
+    "span": 0,
+    "gate": 0.35
+  },
+  "previous_calibration": {
+    "lag": 0.5,
+    "bg": -0.35,
+    "temperature": 1.15,
+    "past": 0,
+    "span": 0,
+    "gate": 0.55
+  }
+}

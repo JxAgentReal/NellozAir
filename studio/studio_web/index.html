@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nelloz Neural · Trainingsstudio</title>
+<link rel="stylesheet" href="/ui.css">
+<link rel="stylesheet" href="/gestures.css">
+<script src="/ui.js?rev=8" defer></script>
+<script src="/fist.js?rev=9" defer></script>
+<script src="/gestures.js?rev=240" defer></script>
+</head>
+<body>
+<main>
+<header>
+  <p class="brand">Nelloz Neural</p>
+  <h1>Trainingsstudio</h1>
+  <p class="lead">Ruhe und vier Daumen-Finger-Paare</p>
+  <p id="model-status" class="status" role="status">Kein Modell aktiv</p>
+</header>
+<nav aria-label="Studiobereich">
+  <button type="button" id="gestures-tab" data-tab="gestures" aria-pressed="false">Gesten</button>
+  <button type="button" data-tab="train" aria-pressed="true">Aufnahme / Training</button>
+  <button type="button" id="beat-tab" data-tab="beat" aria-pressed="false">Faust und Öffnen</button>
+  <button type="button" data-tab="test" aria-pressed="false">Test</button>
+  <button type="button" data-tab="practice" aria-pressed="false">Übung</button>
+</nav>
+<p id="feedback" role="status" class="feedback" hidden></p>
+
+<section id="gestures" hidden aria-label="Geführtes Gestentraining">
+  <div class="g-top">
+    <div class="g-roles" role="group" aria-label="Aufnahmeart">
+      <button id="g-train" aria-pressed="true">13 Gesten</button>
+      <button id="g-custom" aria-pressed="false">Freies Training</button>
+      <button id="g-band" aria-pressed="false">Bandgesten</button>
+      <button id="g-scroll" aria-pressed="false">Scrollen</button>
+      <button id="g-shortcuts" aria-pressed="false">Kürzel</button>
+      <button id="g-check" aria-pressed="false">Prüfung</button>
+      <button id="g-blind67" aria-pressed="false">Blindtest · 5 Runden</button>
+    </div>
+    <span id="g-signal" role="status" data-state="wait">Bandsignal wird geprüft …</span>
+  </div>
+  <details id="g-config" hidden>
+    <summary>Trainingsplan bearbeiten</summary>
+    <form id="g-plan">
+      <p>Wiederholungen je Geste · 0 überspringt die Geste. Nur bestätigte Aufnahmen zählen.</p>
+      <div id="g-choices"></div>
+      <div class="g-options">
+        <button type="button" id="g-none">Alle auf 0</button>
+        <button type="button" id="g-five">Je 5</button>
+        <label>Pause vor jeder Geste (Sekunden) <input id="g-gap" type="number" min="0.8" max="30" step="0.1" required value="1.1"></label>
+        <button type="submit" class="primary">Neuen Plan übernehmen</button>
+      </div>
+      <p id="g-preview"></p>
+      <fieldset id="g-custom-daily" class="g-custom-daily">
+        <legend>Alltagsaufnahme im freien Training</legend>
+        <label>Dauer in Minuten <input id="g-daily-minutes" type="number" min="1" max="120" step="1" value="5"></label>
+        <button type="button" id="g-daily-start">Alltag aufnehmen</button>
+        <small>Normale Bewegung ohne absichtliche Gesten. Die Aufnahme wird in 15-Sekunden-Abschnitten gespeichert.</small>
+      </fieldset>
+      <small>Mindestens 0,8 s Vorlauf für die Messung. Die Geste selbst dauert 1,8 s. Für den Bandempfang kommen mindestens 0,32 s hinzu. Ein neuer Plan setzt nur den Planzähler zurück. Gespeicherte Daten bleiben erhalten.</small>
+    </form>
+  </details>
+  <div class="g-grid">
+    <div class="g-work">
+      <div id="g-stage" data-phase="idle">
+        <div class="g-stage-head"><span id="g-round">Dein Gestentraining</span><span id="g-index">Rechte Hand</span></div>
+        <div class="g-instrument">
+          <div class="g-description" aria-live="polite" aria-atomic="true">
+            <p id="g-phase">Vorbereitung</p>
+            <h2 id="g-title">Hand lockern</h2>
+            <p id="g-hint">Trage das Band rechts. Lass die Hand bis zum hohen Ton locker.</p>
+          </div>
+          <svg id="g-hand" viewBox="0 0 202 220" aria-hidden="true">
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path class="palm" d="M66 183 Q47 165 47 125 L47 105 Q47 91 61 91 L159 91 Q173 91 173 105 L173 135 Q173 166 151 185 L151 206 L67 206 Z"/>
+              <g id="g-digits"></g>
+              <path id="g-thumb" d="M74 164 Q51 144 25 110"/>
+              <path class="g-line" d="M78 169 Q80 147 99 135 M87 187 L133 187"/>
+            </g>
+          </svg>
+        </div>
+        <div class="g-stage-foot"><span id="g-next">Hoch zum Starten, tief zum Lockern</span><span id="g-time"></span></div>
+        <progress id="g-timer" max="1000" value="0" aria-label="Zeit im aktuellen Schritt"></progress>
+      </div>
+      <p class="g-note" id="g-note" role="status"></p>
+      <p id="g-feedback" hidden aria-live="polite"></p>
+      <div class="g-buttons">
+        <button id="g-start" class="primary" disabled>Runde starten</button>
+          <button id="g-speed" type="button" aria-pressed="true">Tempo · Schnell</button>
+          <button id="g-miss" type="button" hidden>Verpasst · X</button>
+        <button id="g-sound">Töne testen</button>
+        <button id="g-stop" hidden>Runde anhalten</button>
+        <button id="g-refresh" hidden>Stand neu laden</button>
+        <button id="g-windows" type="button">Zur Windows-Steuerung</button>
+      </div>
+      <div id="g-review" hidden>
+        <h3>Was hat geklappt?</h3>
+        <p>Entferne den Haken bei unsauberen oder verpassten Bewegungen. Sie kommen wieder dran.</p>
+        <div id="g-confirm"></div>
+        <div class="g-buttons">
+          <button class="primary" id="g-save">Auswahl speichern</button>
+          <button id="g-discard">Runde verwerfen</button>
+        </div>
+      </div>
+      <details id="g-help">
+        <summary>Ablauf und Zeitmarken</summary>
+        <p>Lege den rechten Unterarm bequem ab. Du siehst jede Bewegung vorab. Erst beim hohen Ton ausführen, beim tiefen Ton lockern. Kurze Gesten nur einmal machen.</p>
+        <p>Nach je 20 Runden folgen einmal fünf Minuten Alltag. Tippe, räume auf oder bewege dich in Bluetooth-Reichweite. Lass das Studio geöffnet und den Laptop wach. Esc pausiert, vollständige 15-Sekunden-Abschnitte bleiben gespeichert.</p>
+        <p>Optional kannst du mit der linken Hand die Leertaste beim tatsächlichen Beginn drücken und am Ende loslassen. Die Markierungen werden getrennt von den Tönen gespeichert. Ohne Markierung zählt die Aufnahme als bestätigte Übung.</p>
+        <p>Variiere die Armhaltung zwischen den Runden. Für die spätere Prüfung das Band neu anlegen und eine eigene Bandsitzung verwenden. Die Daten bleiben lokal. Das Studio nimmt auf und verändert das aktive Modell nicht.</p>
+      </details>
+    </div>
+    <aside id="g-list-panel" aria-label="Fortschritt pro Geste">
+      <div class="g-list-head"><h3>Deine Gesten</h3><span id="g-total"></span></div>
+      <div id="g-list"></div>
+      <p id="g-daily"></p>
+    </aside>
+  </div>
+</section>
+
+<section id="train" aria-label="Aufnahme und Training">
+    <section class="panel">
+      <div id="auto-training" hidden>
+        <h2>Live-Training</h2>
+        <p id="auto-progress" role="status">Die Gesten erscheinen nacheinander. Das Studio trainiert und speichert das Modell automatisch.</p>
+        <div class="actions">
+          <button id="auto-start" class="primary" disabled>Live-Training starten</button>
+        </div>
+      </div>
+      <p id="band-status" class="status" role="status" hidden></p>
+      <div id="band-controls" class="actions" hidden>
+        <button id="band-start">Band erneut verbinden</button>
+        <button id="band-stop" disabled>Band trennen</button>
+      </div>
+      <div class="cue" id="guide-cue">
+        <p class="cue-meta" id="guide-step">Bereit</p>
+        <h3 id="guide-title">Rechte Hand locker ablegen</h3>
+        <p id="guide-text">Heute mit einer bequemen Haltung beginnen. Zwischen Sitzungen neu anlegen und die Haltung leicht variieren.</p>
+        <span id="guide-count" class="count" aria-hidden="true">–</span>
+        <p class="sr-only" role="status" id="guide-announcement"></p>
+      </div>
+      <div class="actions">
+        <button id="resume" hidden>Weiter</button>
+        <button id="retry" hidden>Versuch wiederholen</button>
+        <button id="stop" hidden>Abbrechen</button>
+      </div>
+      <p id="session-id" class="subtle" hidden></p>
+    </section>
+
+    <details id="manual-training" class="panel">
+      <summary>Einzelaufnahmen und Dateien</summary>
+      <p id="capture-hint">Rohdatenexport separat starten. Diese Anleitung setzt Zeitmarken auf der Uhr dieses Rechners.</p>
+      <div class="form-row">
+        <label>Sitzungsrolle
+          <select id="role">
+            <option value="train">Training</option>
+            <option value="validation">Validierung</option>
+            <option value="test">Neuer Test</option>
+          </select>
+        </label>
+        <label>Wiederholungen je Geste
+          <select id="reps"><option>6</option><option selected>8</option><option>12</option></select>
+        </label>
+        <label id="capture-source-row" hidden>Aufnahmequelle
+          <select id="capture-source">
+            <option value="live">Meta Neural Band · 2.048 Hz</option>
+            <option value="external">Separater Rohdatenexport</option>
+          </select>
+        </label>
+      </div>
+      <div class="actions">
+        <button id="start">Einzelaufnahme starten</button>
+        <button id="plan" disabled>Aufnahmeplan speichern</button>
+        <button id="save-session" hidden>Sitzung erneut speichern</button>
+      </div>
+      <hr>
+      <label>Aufnahmesitzungen (.json)
+        <input id="sessions" type="file" accept=".json,application/json" multiple>
+      </label>
+      <ul id="session-list" class="sessions" aria-label="Importierte Trainings- und Validierungssitzungen"></ul>
+      <div class="actions">
+        <button id="fit" class="primary" disabled>Baseline trainieren</button>
+        <button id="clear-sessions" disabled>Sitzungen entfernen</button>
+      </div>
+      <hr>
+      <label>Gespeichertes Nelloz-Modell (.json)
+        <input id="model-file" type="file" accept=".json,application/json">
+      </label>
+      <div class="actions">
+        <button id="save-model" disabled>Modell speichern</button>
+        <button id="demo">Synthetische Demo laden</button>
+      </div>
+    </details>
+  <section class="panel" id="validation-report" hidden aria-label="Validierungsergebnis"></section>
+</section>
+
+<section id="beat" hidden aria-label="Faust und Öffnen">
+<section class="panel beat-panel">
+<h2>Faust und Öffnen</h2>
+<label>Trainingsart <select id="fist-mode">
+  <option value="beat">Haltungen im Takt</option>
+  <option value="transition">Langsame und schnelle Übergänge</option>
+  <option value="negative">Verwechslungsbewegungen</option>
+  <option value="test">Getrennter Alltagstest</option>
+  <option value="writing-train">Handschrift einlernen</option>
+  <option value="writing-check">Handschrift prüfen</option>
+  <option value="hand-train">Neue Handgesten aufnehmen</option>
+  <option value="hand-check">Neue Handgesten getrennt prüfen</option>
+</select></label>
+<p id="fist-instruction">40 BPM. Auf den Klick bewegen, bis zum nächsten Klick halten.</p>
+<label id="writing-targets" hidden>Buchstaben <input id="writing-letters" value="isabelomrn" maxlength="13"></label>
+<label id="hand-targets" hidden>Handgeste <select id="hand-gesture"></select></label>
+<p id="hand-steps" hidden></p>
+<p id="fist-live" role="status">Bandsignal wird geprüft.</p>
+<button id="fist-start" class="primary">Training starten</button>
+<button id="fist-stop" disabled>Abbrechen</button>
+<div class="beat-cue"><p id="fist-phase" role="status">Bereit</p><h3 id="fist-cue" aria-live="polite">Hand locker lassen</h3></div>
+<p id="fist-result" role="status"></p>
+<div id="hand-review" hidden>
+  <p>Hast du die angezeigte Geste vollständig und in der richtigen Reihenfolge ausgeführt?</p>
+  <button type="button" class="primary" id="hand-accept">Ja, speichern</button>
+  <button type="button" id="hand-repeat">Versuch wiederholen</button>
+</div>
+</section>
+</section>
+
+<section id="test" hidden aria-label="Test">
+  <section class="panel">
+    <h2>Neue Sitzung testen</h2>
+    <p>Eine separat aufgenommene Testsitzung mit dem gleichen Messprofil wählen. Testdaten verändern das Modell nicht. Nach Änderungen eine neue Testsitzung verwenden.</p>
+    <label>Neue Testsitzung (.json)
+      <input id="test-file" type="file" accept=".json,application/json">
+    </label>
+    <div class="actions">
+      <button id="run-test" class="primary" disabled>Testsitzung auswerten</button>
+      <button id="demo-test" hidden>Synthetische Testsitzung auswerten</button>
+    </div>
+  </section>
+  <section class="panel" id="test-report" hidden aria-label="Testergebnis"></section>
+</section>
+
+<section id="practice" hidden aria-label="Übung">
+  <section class="panel">
+    <h2>Bewegung üben</h2>
+    <p>Wähle eine Geste, starte den Countdown und führe die Bewegung mit rechts aus. Bei laufender Bandaufnahme prüft dein Bandmodell das Messfenster direkt. Du kannst auch ein Messfenster als Datei wählen.</p>
+    <label>Übungsgeste
+      <select id="target">
+        <option value="rest">Ruhe</option>
+        <option value="index">Daumen–Zeigefinger</option>
+        <option value="middle">Daumen–Mittelfinger</option>
+        <option value="ring">Daumen–Ringfinger</option>
+        <option value="little">Daumen–Kleinfinger</option>
+      </select>
+    </label>
+    <div class="cue">
+      <p class="cue-meta" id="practice-phase">Bereit</p>
+      <h3 id="practice-title">Rechte Hand locker ablegen</h3>
+      <p id="practice-text" role="status"></p>
+      <span id="practice-count" class="count" aria-hidden="true">–</span>
+    </div>
+    <div class="actions">
+      <button id="practice-start">Countdown starten</button>
+      <button id="practice-stop" hidden>Abbrechen</button>
+    </div>
+    <label>Übungsfenster (.json)
+      <input id="window-file" type="file" accept=".json,application/json">
+    </label>
+    <div class="actions">
+      <button id="run-practice" class="primary" disabled>Erkennung prüfen</button>
+      <button id="demo-practice" hidden>Synthetisches Fenster prüfen</button>
+    </div>
+    <p id="practice-result" class="status" role="status" hidden></p>
+  </section>
+</section>
+<footer>Offline · Dateien bleiben auf diesem Rechner</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "w": 0,
+    "lag": 0,
+    "bg": 0,
+    "wiggle": 0.8
+  },
+  "candidate": {
+    "w": 0.35,
+    "lag": 0.5,
+    "bg": 0,
+    "wiggle": 0.8
+  },
+  "instant": {
+    "w": 1.0,
+    "lag": 0,
+    "bg": 0,
+    "wiggle": 0.8
+  },
+  "temporal": {
+    "w": 1.0,
+    "lag": 1,
+    "bg": 0,
+    "wiggle": 0.8
+  },
+  "ensemble": {
+    "w": 0.65,
+    "lag": 0.5,
+    "bg": 0,
+    "wiggle": 0.8
+  }
+}

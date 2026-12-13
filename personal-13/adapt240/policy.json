@@ -1,0 +1,8 @@
+{
+  "lag": 0.25,
+  "motion": 0.2,
+  "temperature": 1.0,
+  "teacher": 0.0,
+  "bg": 0.25,
+  "base": 0.65
+}

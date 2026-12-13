@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nelloz Neural Flow</title>
+  <link rel="stylesheet" href="/flow.css">
+  <script src="/shared.js" defer></script>
+  <script src="/desk.js" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header class="masthead">
+    <div><p class="brand">Nelloz Neural</p><h1>Flow</h1></div>
+    <div class="mast-right">
+      <a href="http://127.0.0.1:53275/?modus=beat" target="_blank" rel="noopener">Beat-Studio ↗</a>
+      <span class="indicator" id="band-status" role="status">Bandstatus wird geprüft</span>
+      <button id="band-start" type="button">Band verbinden</button>
+    </div>
+  </header>
+  <p class="notice" role="status" id="status" hidden></p>
+  <div class="deck">
+    <section class="pair panel">
+      <div>
+        <h2>Training am Handy</h2>
+        <p>Scanne den Code im selben WLAN. Auf dem Handy erscheinen deutsche Sätze zum Tippen oder Wischen.</p>
+        <div class="actions">
+          <button id="pair-copy" type="button">Handy-Link kopieren</button>
+          <button id="pair-renew" type="button" class="quiet-button">Neuer Code</button>
+        </div>
+        <p class="secondary" id="pair-state">Handy-Verbindung wird vorbereitet</p>
+      </div>
+      <img id="pair-qr" width="172" height="172" alt="QR-Code zur Verbindung mit dem Handy" hidden>
+      <input id="pair-link" class="pair-link" aria-label="Kopierbarer Handy-Link" readonly hidden>
+    </section>
+    <section class="panel ledger">
+      <h2>Dein Modell</h2>
+      <dl class="stats">
+        <div><dt>Aufnahmen mit H-Start</dt><dd id="train-count">0</dd></div>
+        <div><dt>Verschiedene Wörter</dt><dd id="vocab-count">0</dd></div>
+        <div><dt>Prüfaufnahmen</dt><dd id="test-count">0</dd></div>
+      </dl>
+      <p class="secondary" id="model-state">Trainiert automatisch ab 12 Aufnahmen und drei verschiedenen Wörtern.</p>
+      <div class="actions">
+        <button id="train-now" type="button" disabled>Modell trainieren</button>
+        <button id="test-now" type="button" class="quiet-button" disabled>Prüfaufnahmen auswerten</button>
+      </div>
+      <ul class="metrics" id="metrics" hidden></ul>
+    </section>
+    <section class="panel air" id="lufttraining">
+      <h2>Training ohne Handy</h2>
+      <p class="secondary">Beim Signal die Wortbewegung einmal in der Luft ausführen.</p>
+      <div class="selectors">
+        <label>Eingabe<select id="air-mode"><option value="air">Wortbewegung</option><option value="air-short">Kürzelbewegung</option></select></label>
+        <label>Runde<select id="air-role"><option value="train">Training</option><option value="test">Prüfung</option></select></label>
+      </div>
+      <div class="signal" id="air-cue" data-phase="idle">
+        <p id="air-line" class="signal-line">Der nächste Satz wird geladen.</p>
+        <a id="air-source" class="signal-note" target="_blank" rel="noopener noreferrer" hidden></a>
+        <p id="air-word" class="signal-word">Bereit</p>
+        <p id="air-note" class="signal-note">Band verbinden, dann Wort aufnehmen.</p>
+      </div>
+      <div class="actions">
+        <button type="button" class="primary" id="air-record" disabled>Wort aufnehmen</button>
+        <button type="button" id="air-stop" hidden>Abbrechen</button>
+      </div>
+    </section>
+    <section class="panel write" id="schreiben">
+      <h2>Frei schreiben</h2>
+      <p class="secondary">Erkenne Wortbewegungen live oder schreibe im Textfeld. Vorschläge verwenden deinen Satzkontext.</p>
+      <label class="sr" for="compose">Dein Text</label>
+      <textarea id="compose" maxlength="1000" rows="4" placeholder="Dein Text"></textarea>
+      <div class="suggestions" id="suggestions" aria-label="Wortvorschläge"></div>
+      <div class="actions">
+        <button type="button" id="listen-start" class="primary" disabled>Live-Erkennung starten</button>
+        <button type="button" id="listen-stop" hidden>Live-Erkennung stoppen</button>
+        <button type="button" id="remember-text" class="quiet-button">Text fürs Vervollständigen merken</button>
+      </div>
+      <p class="secondary" id="listen-state" role="status">Live-Erkennung nutzt dein persönliches Modell.</p>
+      <div id="predictions" class="predictions" aria-label="Erkannte Wortkandidaten"></div>
+    </section>
+  </div>
+  <footer>
+    <span>sEMG-Aufnahmen und Modell bleiben auf diesem PC.</span>
+    <button id="pair-disconnect" type="button" class="quiet-button" hidden>Handys trennen</button>
+  </footer>
+</main>
+</body>
+</html>

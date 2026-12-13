@@ -1,0 +1,16 @@
+{
+  "activity_mix": [
+    0.35,
+    0.25,
+    0.35,
+    0.05
+  ],
+  "neutral": 0.5,
+  "boost": 1.2,
+  "classic": 0.0,
+  "threshold": 0.7,
+  "votes": 4,
+  "independent": 0.25,
+  "risk": 0.25,
+  "evidence": 0.35
+}

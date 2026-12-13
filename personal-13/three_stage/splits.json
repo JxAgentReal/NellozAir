@@ -1,0 +1,11 @@
+{
+  "dev": {
+    "sha256": "9c449919e92d2e608b9c81217124e28f5e8ba55b10c67da3a649c356377fefa6"
+  },
+  "transfer": {
+    "sha256": "db62b69e8ab125d26f45263e6e3337940be77e8dafe594d6d22add8b78a6e5a9"
+  },
+  "current": {
+    "sha256": "0c1140270b1b3e6dfb4f79cd85f8059563795d19c71f4a3886bdc10ecabf532d"
+  }
+}

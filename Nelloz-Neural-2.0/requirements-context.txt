@@ -1,0 +1,6 @@
+-r requirements.txt
+numpy==2.5.5
+scikit-learn==1.10.0
+psutil==7.2.2
+pyarrow==24.0.0
+winrt-Windows.Media.Control==4!10.0.28000.2957; sys_platform == "win32"

@@ -1,0 +1,59 @@
+#!/bin/sh
+set -eu
+
+case "${1:---help}" in
+    -h|--help)
+        printf '%s\n' 'NellozAir – Terminal' \
+            '  ./nellozair doctor [--seconds=14] [--address=AA:BB:CC:DD:EE:FF] [--writing] [--emg]' \
+            '  Native Banddiagnose für Linux mit BlueZ und Bun. Windows: nellozair.cmd.'
+        exit 0
+        ;;
+    doctor)
+        shift
+        ;;
+    *)
+        printf '%s\n' 'Unbekannter Befehl. Verwende ./nellozair --help.' >&2
+        exit 2
+        ;;
+esac
+
+if [ "$(uname -s)" != Linux ] || command -v getprop >/dev/null 2>&1; then
+    printf '%s\n' 'Die native Banddiagnose benötigt Desktop-Linux mit BlueZ.' >&2
+    exit 1
+fi
+
+export PATH="${HOME}/.bun/bin:$PATH"
+for dependency in bun busctl; do
+    if ! command -v "$dependency" >/dev/null 2>&1; then
+        printf 'Voraussetzung fehlt: %s\n' "$dependency" >&2
+        exit 1
+    fi
+done
+
+if ! busctl --system --timeout=2s status org.bluez >/dev/null 2>&1; then
+    printf '%s\n' 'BlueZ ist über den Systembus nicht erreichbar. Starte den Bluetooth-Dienst.' >&2
+    exit 1
+fi
+
+duration=--seconds=14
+for option in "$@"; do
+    case "$option" in
+        --seconds=*) duration=$option ;;
+        --address=*|--name=*|--writing|--emg|--direct) ;;
+        *)
+            printf 'Unbekannte Diagnoseoption: %s\n' "$option" >&2
+            exit 2
+            ;;
+    esac
+done
+seconds=${duration#*=}
+case "$seconds" in
+    ''|*[!0-9]*) printf '%s\n' '--seconds erwartet eine ganze Zahl von 3 bis 60.' >&2; exit 2 ;;
+esac
+if [ "${#seconds}" -gt 2 ] || [ "$seconds" -lt 3 ] || [ "$seconds" -gt 60 ]; then
+    printf '%s\n' '--seconds erwartet eine ganze Zahl von 3 bis 60.' >&2
+    exit 2
+fi
+
+root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec bun "$root/bridge/nelloz-band.ts" "$@" "$duration"

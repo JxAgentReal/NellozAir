@@ -1,0 +1,13 @@
+{
+  "task": "Nelloz personal recording check 005",
+  "source": "Confirmed 13-gesture studio rounds only. Exclude discarded and drafts. No separate check sessions used. Right wrist. Frozen snapshot of first 10 completed rounds.",
+  "eligibility": "Each logical round includes exactly one confirmed cue per gesture plus 15 s everyday. All retries are grouped by original round. Exclude the full unconfirmed intervals from scoring and fitting. Check packets, sample counts, session identity and non-overlap.",
+  "outer_folds": "Leave one complete round out. Additionally fit on rounds 1..8 and evaluate on 9..10 in chronological order. Within-session only.",
+  "reference": "Previously locked Nelloz L plus the same frozen causal vemg2pose and previously fixed band scale and rotation.",
+  "personal": "A. 160-dimensional ridge probe on the L hidden state and envelope as in task 004. B. Multiscale causal spectral features with fixed RBF classifier via kernel ridge on a fixed training subsample. Evaluate separately, never choose on held-out labels.",
+  "training": "Use only 250..1100 ms after gesture cues as proxy positives. Use inter-cue and negative activity as background. For fitting the personalized models, ignore rest of prompted 0..1800 ms. No clock, cue, position, template length or future samples in continuous inference.",
+  "frame_mAP": "All eligible trailing 64 ms bins incl. ordinary activity, positives 250..1100 ms after each cue, pooled tie-grouped average precision for 13 classes. Proxy only. Report stricter scoring outside the positive core as background. Different targets and population from emg2pose.",
+  "event": "One event per confirmed prompt, one-to-one same-class detection onsets between cue and cue+1800 ms. L uses existing thresholds and hold frames. Personal models use fixed score rule, trailing smoothing, no-action gate and cooldown. Count false onsets including wrong gestures. Also report everyday false onsets separately.",
+  "presegmented": "Diagnostic only. Mean class score during 250..1100 ms after cue, top 1 out of 13 with no rejection. Also evaluate a dedicated spectral template baseline trained on equal-length cue windows. No classification metric is continuous recognition.",
+  "data_policy": "No writes to source data, production or prior models. No tuning on the new studio evaluation data."
+}

@@ -1,0 +1,33 @@
+{
+  "goals": {
+    "point": 30,
+    "peace": 30,
+    "grip": 30,
+    "spread": 30,
+    "one": 30,
+    "two": 30,
+    "three": 30,
+    "little-tap": 30,
+    "ring-tap": 30,
+    "middle-snap": 30,
+    "wiggle": 30,
+    "curl-flow": 30,
+    "extend-flow": 30
+  },
+  "base": {
+    "point": 7,
+    "peace": 7,
+    "grip": 7,
+    "spread": 12,
+    "one": 7,
+    "two": 7,
+    "three": 7,
+    "little-tap": 11,
+    "ring-tap": 16,
+    "middle-snap": 6,
+    "wiggle": 5,
+    "curl-flow": 18,
+    "extend-flow": 16
+  },
+  "pause": 800
+}

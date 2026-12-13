@@ -1,0 +1,2963 @@
+{
+  "(0, 2)": {
+    "TP": 1,
+    "FP": 189,
+    "daily_FP": 126,
+    "events": [
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "spread",
+        "hit": false,
+        "t": 21875.963419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 21880.251419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": false,
+        "t": 21881.979419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": false,
+        "t": 21884.283419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": false,
+        "t": 21886.011419000002
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": false,
+        "t": 21889.787419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "one",
+        "hit": false,
+        "t": 21891.515419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "spread",
+        "hit": false,
+        "t": 21894.395419
+      },
+      {
+        "stream": "375933bcbed645c498532b2fcbf21dfd.json",
+        "label": "point",
+        "hit": false,
+        "t": 10151.481914
+      },
+      {
+        "stream": "375933bcbed645c498532b2fcbf21dfd.json",
+        "label": "point",
+        "hit": false,
+        "t": 10153.209914000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "point",
+        "hit": false,
+        "t": 10230.497539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10234.401539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10236.129539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10239.137539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10240.865539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 10244.961539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10246.945539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10248.993539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10250.721539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10253.537539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "three",
+        "hit": false,
+        "t": 10255.265539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10256.993539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10258.721539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10260.513539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10262.625539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 10265.505539000002
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10267.233539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10268.961539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10273.569539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10275.425539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10288.865539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10290.593539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 10292.961539
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10161.138164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10162.866164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "two",
+        "hit": false,
+        "t": 10164.594164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10166.322164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10168.050164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 10170.354164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "one",
+        "hit": false,
+        "t": 10172.274164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10175.218164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10176.946164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10179.570164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10181.362164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "two",
+        "hit": false,
+        "t": 10183.090164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10184.818164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "point",
+        "hit": false,
+        "t": 10186.546164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10188.274164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10190.130164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10191.922164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10193.650164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10195.890164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10198.002164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10202.610164000002
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10204.338164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10206.066164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10207.794164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 10211.698164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10214.514164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10216.370164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": true,
+        "t": 10221.170164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "extend-flow",
+        "hit": false,
+        "t": 10222.898164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "point",
+        "hit": false,
+        "t": 10224.626164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10226.354164
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30217.703702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30220.135702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30221.863702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30223.591701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30225.959702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30227.751701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30229.479701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30231.847702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30233.575702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30235.879702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30237.607701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30239.335701999997
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30241.063702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30242.791702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30244.519701999998
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30246.503701999998
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30248.423702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30250.471702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30252.199701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30253.927701999997
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30256.039702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30259.367702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30261.095702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30263.591701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30265.383702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30267.111702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30268.839701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30274.791702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30277.351702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30279.399702
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30281.127701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30282.855701999997
+      },
+      {
+        "stream": "daily",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 30286.567701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30288.295702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30290.023702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30291.751701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30293.543702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30295.271702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30296.999701999997
+      },
+      {
+        "stream": "daily",
+        "label": "extend-flow",
+        "hit": false,
+        "t": 30298.727702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30300.455702
+      },
+      {
+        "stream": "daily",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 30304.487702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30306.983701999998
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30308.839701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30310.567701999997
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30314.599702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30316.327702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30318.055701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30320.999701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30322.727702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30324.455702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30326.631702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30328.359701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30330.087701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30332.839701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30334.887702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30336.615702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30338.919702
+      },
+      {
+        "stream": "daily",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 30340.647702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30342.375701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30344.103701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30346.599702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30348.327702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30350.951702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30352.679701999998
+      },
+      {
+        "stream": "daily",
+        "label": "one",
+        "hit": false,
+        "t": 30354.791702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30357.031702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30358.759702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30361.703702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30365.095702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30367.399702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30369.511702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30371.239702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30372.967701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30375.015701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30376.743702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30378.535701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30380.263702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30382.695701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30385.063702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30386.791702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30388.519701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30390.247701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30391.975702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30393.703702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30395.431701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30397.351702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30399.271702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30401.127701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30402.855701999997
+      },
+      {
+        "stream": "daily",
+        "label": "one",
+        "hit": false,
+        "t": 30404.583702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30406.439702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30408.615702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30410.343702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30415.655702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30417.383702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30421.095702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30422.823701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30434.407701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30436.135702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30438.951702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30441.639701999997
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30443.367702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30445.095702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30447.847702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30451.687702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30453.415702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30462.119702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30463.975702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30466.407701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30470.887702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30472.743702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30474.471702
+      },
+      {
+        "stream": "daily",
+        "label": "peace",
+        "hit": false,
+        "t": 30477.927701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30479.975702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30481.703702
+      },
+      {
+        "stream": "daily",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 30492.967701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30494.695701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30497.191702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30498.983701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30500.711701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30506.791702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30508.519701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30510.887702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30512.743702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30514.471702
+      }
+    ],
+    "FN": 30
+  },
+  "(0.5, 2)": {
+    "TP": 4,
+    "FP": 170,
+    "daily_FP": 119,
+    "events": [
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "spread",
+        "hit": false,
+        "t": 21876.027419000002
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 21880.251419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "spread",
+        "hit": false,
+        "t": 21884.667419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": false,
+        "t": 21889.979419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": false,
+        "t": 21892.091419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": true,
+        "t": 21894.907419
+      },
+      {
+        "stream": "375933bcbed645c498532b2fcbf21dfd.json",
+        "label": "point",
+        "hit": false,
+        "t": 10152.121914000001
+      },
+      {
+        "stream": "375933bcbed645c498532b2fcbf21dfd.json",
+        "label": "point",
+        "hit": false,
+        "t": 10153.849914
+      },
+      {
+        "stream": "375933bcbed645c498532b2fcbf21dfd.json",
+        "label": "point",
+        "hit": false,
+        "t": 10155.577914000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "point",
+        "hit": false,
+        "t": 10231.201539000002
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10234.465539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10237.473539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10239.521539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10244.321539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10248.993539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "three",
+        "hit": false,
+        "t": 10253.985539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10255.713539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10258.721539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10260.513539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": true,
+        "t": 10263.841539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10267.553539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10270.049539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10272.545539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10274.529539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10277.793539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10279.905539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10282.721539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10284.577539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10287.137539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10288.865539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10290.593539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10292.833539000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "two",
+        "hit": false,
+        "t": 10165.298164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10167.026164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 10170.354164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10175.346164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10180.914164000002
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10183.346164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10185.522164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "point",
+        "hit": false,
+        "t": 10187.250164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10188.978164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10190.834164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10193.266164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10195.698164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "one",
+        "hit": false,
+        "t": 10197.426164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": true,
+        "t": 10200.498164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10202.226164000002
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10203.954164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10205.810164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10207.538164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "curl-flow",
+        "hit": false,
+        "t": 10211.698164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10216.114164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": true,
+        "t": 10221.170164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "extend-flow",
+        "hit": false,
+        "t": 10222.898164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10226.738164
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30217.703702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30220.135702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30221.863702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30223.655702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30225.959702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30230.503701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30232.231701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30236.839701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30238.567701999997
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30240.295702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30242.471702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30245.543702
+      },
+      {
+        "stream": "daily",
+        "label": "extend-flow",
+        "hit": false,
+        "t": 30247.399702
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30249.127701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30251.751701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30253.479701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30255.463701999997
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30259.367702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30261.095702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30262.823701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30265.383702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30272.807702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30274.855701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30278.823701999998
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30280.935702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30284.455702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30286.247701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30288.167702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30289.895701999998
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30291.687702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30294.119702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30296.423702
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30298.151702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30299.879702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30301.607701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30303.655702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30305.575702
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30307.815702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30310.311702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30312.231701999997
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30314.791702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30316.647702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30318.503701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30320.999701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30322.727702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30324.455702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30326.759702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30328.487702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30330.215701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30331.943701999997
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30333.735701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30335.591701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30338.983701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30343.015701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30347.431701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30349.223702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30350.951702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30352.871701999997
+      },
+      {
+        "stream": "daily",
+        "label": "one",
+        "hit": false,
+        "t": 30354.791702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30357.223702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30359.335701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30361.831702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30363.559702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30365.735701999998
+      },
+      {
+        "stream": "daily",
+        "label": "one",
+        "hit": false,
+        "t": 30367.975702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30369.703702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30371.559702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30373.543702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30375.271702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30377.767701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30380.263702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30383.335701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30385.063702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30386.791702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30388.583702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30390.503701999998
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30392.231701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30394.023702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30395.751701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30397.479701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30399.591701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30401.511702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30403.559702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30405.287701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30407.015701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30408.743702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30410.471702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30413.607701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30415.335701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30417.703702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30419.431701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30421.159701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30423.015701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30424.743702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30426.471702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30429.095702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30431.079702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30433.383702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30435.303701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30437.927701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30440.423702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30442.343702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30444.071701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30466.407701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30471.079702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30472.807702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30474.663701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30481.895701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30491.815702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30493.543702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30495.783701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30497.575702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30500.263702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30503.079702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30506.407701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30509.287701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30511.079702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30512.807702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30514.791702
+      }
+    ],
+    "FN": 27
+  },
+  "(0.65, 3)": {
+    "TP": 2,
+    "FP": 109,
+    "daily_FP": 79,
+    "events": [
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "spread",
+        "hit": false,
+        "t": 21876.155419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "grip",
+        "hit": false,
+        "t": 21880.635419000002
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "spread",
+        "hit": false,
+        "t": 21884.859419
+      },
+      {
+        "stream": "163f7196a4df46a19baf99055c2a5a18.json",
+        "label": "three",
+        "hit": false,
+        "t": 21890.299419
+      },
+      {
+        "stream": "375933bcbed645c498532b2fcbf21dfd.json",
+        "label": "point",
+        "hit": false,
+        "t": 10152.185914000002
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "point",
+        "hit": false,
+        "t": 10231.265539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10234.529539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10237.601539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10240.097539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10244.513539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10249.377539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": true,
+        "t": 10263.969539000002
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10270.177539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10274.657539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10278.113539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10280.097539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10283.041539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10284.833539000001
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10287.265539
+      },
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "wiggle",
+        "hit": false,
+        "t": 10290.081539
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10167.026164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10170.546164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "point",
+        "hit": true,
+        "t": 10176.754164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "point",
+        "hit": false,
+        "t": 10185.842164000002
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "point",
+        "hit": false,
+        "t": 10187.570164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10189.490164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10191.218164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "grip",
+        "hit": false,
+        "t": 10195.954164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10202.226164000002
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10206.642164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10208.370164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10226.930164000001
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30220.199701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30221.927701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30231.143701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30237.287701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30239.399702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30241.703702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30243.687702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30245.735701999998
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30248.807702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30252.583702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30256.295702
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30259.687702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30262.119702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30265.447701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30272.871701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30279.527702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30284.519701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30286.439702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30288.231701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30292.391701999997
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30294.503701999998
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30296.679701999998
+      },
+      {
+        "stream": "daily",
+        "label": "point",
+        "hit": false,
+        "t": 30299.431701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30301.927701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30303.975702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30310.375701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30312.743702
+      },
+      {
+        "stream": "daily",
+        "label": "two",
+        "hit": false,
+        "t": 30315.175701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30316.967701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30318.695701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30322.407701999997
+      },
+      {
+        "stream": "daily",
+        "label": "extend-flow",
+        "hit": false,
+        "t": 30325.351702
+      },
+      {
+        "stream": "daily",
+        "label": "extend-flow",
+        "hit": false,
+        "t": 30327.399702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30329.959702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30332.391701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30336.679701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30339.111702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30343.399702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30347.751701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30351.719702
+      },
+      {
+        "stream": "daily",
+        "label": "three",
+        "hit": false,
+        "t": 30355.495702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30361.959702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30363.943701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30369.575702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30371.815702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30375.527702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30378.663701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30380.711701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30383.591701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30385.511702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30388.839701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30390.567701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30392.615702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30395.367702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30399.719702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30403.687702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30407.079702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30409.127701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30410.983701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30414.759702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30419.431701999998
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30421.159701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30423.271702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30426.535701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30433.703702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30435.495702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30440.487702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30442.471702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30471.207702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30472.935702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30474.791702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30482.087701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30493.159701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30497.255702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30499.047702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30503.143701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30507.111702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30512.423702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30514.983701999998
+      }
+    ],
+    "FN": 29
+  },
+  "(0.8, 4)": {
+    "TP": 1,
+    "FP": 11,
+    "daily_FP": 7,
+    "events": [
+      {
+        "stream": "40d954647ba14298bf951d7024fd71bb.json",
+        "label": "spread",
+        "hit": true,
+        "t": 10264.097539
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "point",
+        "hit": false,
+        "t": 10187.506164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10189.618164000001
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10202.290164
+      },
+      {
+        "stream": "b8178c841c894492ab42685df77ef212.json",
+        "label": "spread",
+        "hit": false,
+        "t": 10207.410164
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30289.575702
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30304.039702
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30347.943701999997
+      },
+      {
+        "stream": "daily",
+        "label": "grip",
+        "hit": false,
+        "t": 30421.287701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30426.663701999998
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30472.871701999997
+      },
+      {
+        "stream": "daily",
+        "label": "spread",
+        "hit": false,
+        "t": 30474.855701999997
+      }
+    ],
+    "FN": 30
+  },
+  "(0.9, 5)": {
+    "TP": 0,
+    "FP": 0,
+    "daily_FP": 0,
+    "events": [],
+    "FN": 31
+  }
+}

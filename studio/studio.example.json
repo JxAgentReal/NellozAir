@@ -1,0 +1,6 @@
+{
+  "port": 54000,
+  "fastpath_launcher": "start_fastpath_capture.py",
+  "semg_dir": "../local",
+  "training_data": "../local/training"
+}

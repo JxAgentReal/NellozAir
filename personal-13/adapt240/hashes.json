@@ -1,0 +1,9 @@
+{
+  "full-head551.npz": "278743c11afdbf1163192d27fab5f0f8b30f847da357c46b62c0ca60d1f5eb3b",
+  "full-head552.npz": "16ce12f56484910b5b7de4b185febace9c2e9ac149833e8d51d3ac8e6973430d",
+  "full-head553.npz": "b3540ff00364fcc6fdaa2620d7eff6b5b6bf4075050c622e6cdb46904dbbdb22",
+  "motion/full-head.npz": "73a968af9df533ceec18252be96d5c445cbb4a235e136b70bea21d104c5bcef7",
+  "policy.json": "1de65f20d6c6e4e7a153d10f5dae755b4588b718241926eb313f7b71c08f040e",
+  "worker240.py": "adfd4f801a51127722013190b2665002b0dfc047b4cfe03290f7f7d16aa2e6af",
+  "../command230/checksums.json": "c978078ccfa97382a8bc34676e2c87399a4370ef0b7487b7b538c48846010da8"
+}

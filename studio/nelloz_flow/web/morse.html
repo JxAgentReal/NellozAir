@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nelloz Neural Morse</title>
+  <link rel="stylesheet" href="/flow.css">
+  <script src="/shared.js" defer></script>
+  <script src="/morse.js" defer></script>
+</head>
+<body>
+<main class="shell morse-shell">
+  <header class="masthead">
+    <div><p class="brand">Nelloz Neural</p><h1>Morse</h1></div>
+    <div class="mast-right">
+      <a href="/pocket">Pocket</a>
+      <a href="/flow">Wischstudio</a>
+      <span class="indicator" id="morse-band-status" role="status">Bandstatus wird geprüft</span>
+      <button id="morse-band" type="button">Band verbinden</button>
+    </div>
+  </header>
+  <p class="notice" role="status" id="morse-notice" hidden></p>
+  <section class="panel">
+    <div class="morse-legend" aria-label="Fingerbelegung">
+      <div><strong>•</strong> Daumen + Zeigefinger</div>
+      <div><strong>−</strong> Daumen + Mittelfinger</div>
+    </div>
+    <div class="selectors morse-selectors">
+      <label>Eingabe<select id="morse-scheme">
+        <option value="fast">Nelloz Buchstabencode</option>
+        <option value="letters">Internationales Morse</option>
+      </select></label>
+      <label>Übung<select id="morse-material">
+        <option value="de-alphabet">Einzelbuchstaben</option>
+        <option value="de-sentences">Deutsche Sätze</option>
+        <option value="de-words">Deutsche Wörter</option>
+        <option value="en-sentences">Englische Sätze</option>
+        <option value="en-words">Englische Wörter</option>
+      </select></label>
+    </div>
+    <p class="secondary" id="morse-scheme-note">Jeder Buchstabe hat eine eigene Folge. Der Code erkennt ihr Ende automatisch.</p>
+    <details class="morse-reference" id="morse-reference">
+      <summary>Buchstabentabelle</summary>
+      <dl id="morse-alphabet" class="morse-alphabet"></dl>
+    </details>
+    <div class="actions">
+      <button type="button" class="primary" id="morse-learn" disabled>Finger einlernen</button>
+      <button type="button" id="morse-verify" disabled>Finger prüfen</button>
+      <button type="button" class="primary" id="morse-practise" disabled>Buchstaben üben</button>
+      <button type="button" id="morse-write" disabled>Frei schreiben</button>
+      <button type="button" id="morse-missed" hidden disabled>Kontakt blieb unerkannt</button>
+      <button type="button" id="morse-stop" hidden>Stopp</button>
+    </div>
+    <div class="signal" id="morse-cue">
+      <p class="signal-line" id="morse-condition" role="status">Zum Start die Finger einlernen.</p>
+      <p class="signal-note" id="morse-contact" hidden></p>
+      <p class="phone-sentence" id="morse-sentence" hidden></p>
+      <p class="signal-word" id="morse-word">Bereit</p>
+      <div class="morse-groups" id="morse-groups" hidden></div>
+      <p class="signal-note" id="morse-feedback"></p>
+      <a class="signal-note" id="morse-source" target="_blank" rel="noopener noreferrer" hidden></a>
+    </div>
+    <div class="write" id="morse-output" hidden>
+      <label class="sr" for="morse-text">Erkannter Text</label>
+      <textarea id="morse-text" rows="3" readonly placeholder="Erkannter Text"></textarea>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "checkpoint_sha256": "33c44fb4db05b9673227400b1fcf89e4dee03e0bfaf1573772fc760a6c2287f6",
+  "revision": "bc14906a46f74e77d44a14062e696bbb4bf72ae5",
+  "parameters": 3570452,
+  "upstream_git": "d4484feccf62eeec666380cb55b5d5b1d517cd71",
+  "forward": "Original eval architecture with equivalent eval-only timm MLP replacement."
+}

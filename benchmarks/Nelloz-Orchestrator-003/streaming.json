@@ -1,0 +1,25 @@
+{
+  "training_support": {
+    "point": 50,
+    "peace": 16,
+    "grip": 436,
+    "spread": 248,
+    "one": 75,
+    "two": 21,
+    "three": 21,
+    "little-tap": 1,
+    "ring-tap": 35,
+    "middle-snap": 43,
+    "wiggle": 45,
+    "curl-flow": 0,
+    "extend-flow": 14
+  },
+  "duration_bins": [
+    4,
+    7,
+    10
+  ],
+  "reference_sha256": null,
+  "combined_template_compute_seconds": 29.538990300003206,
+  "anchors": 85437
+}

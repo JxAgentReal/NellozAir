@@ -1,0 +1,48 @@
+{
+  "task": "NELLOZ_ORCHESTRATOR_002",
+  "historical_test": true,
+  "seed": 2027,
+  "sample_rate_hz": 2000,
+  "canonical_stride_samples": 128,
+  "context_samples": 896,
+  "head_selection": "Validation-only macro frame AP, matched training schedule.",
+  "event_matching": "Same gesture hold and one-to-one tolerance of 128 ms as Task 001. Gaps contribute neither duration nor predictions.",
+  "operating_targets_false_events_per_hour": [
+    0,
+    60,
+    300,
+    1000,
+    2500
+  ],
+  "feature_scaling": "Training-only per-channel RMS for raw inputs and per-feature standardization for pose/latent inputs.",
+  "budget": {
+    "epochs": 10,
+    "updates_per_epoch": 24,
+    "batch_size": 256,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001
+  },
+  "channel_geometry": {
+    "I0": "All 16 physical NEMAR channels in recorded order.",
+    "I1": "Even electrodes; preserve their original slots and zero the eight missing odd electrodes in the frozen 16-input checkpoint.",
+    "I2": "Even electrodes; restore odd channels by circular neighbor interpolation as in Task 001.",
+    "I3": "Causal TCN with a genuinely eight-channel input path; joint angles and gesture labels from the same clips."
+  },
+  "stride_rule": "Train and score at the same labeled 64-ms anchors. Evaluate faster cached-score scheduling separately where label granularity rules out a calibrated recognizer comparison.",
+  "prototypes": {
+    "novel": [
+      "peace",
+      "ring-tap",
+      "middle-snap"
+    ],
+    "k": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "support_and_query": "Validation-person support, historical-test-person query; common labeled event centres; same eligible classes and draw indices for every method.",
+    "personal_adaptation": "Requires distinct sessions per person and independent annotations."
+  }
+}

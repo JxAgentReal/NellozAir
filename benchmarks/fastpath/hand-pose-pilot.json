@@ -1,0 +1,337 @@
+{
+  "splits": {
+    "validation": {
+      "people": 32
+    },
+    "test": {
+      "people": 33
+    },
+    "original_test": {
+      "people": 31
+    }
+  },
+  "training_windows": 168622,
+  "epoch": 20,
+  "same_test_previous_macro_ap": 0.11417615384615386,
+  "same_test_new_macro_ap": 0.12985400000000002,
+  "all_test_new_macro_ap": 0.136136,
+  "all_test_angle_mae_0_to_1": 0.24758930504322052,
+  "same_test_previous": {
+    "point": {
+      "average_precision": 0.082291,
+      "recall_at_0.5_percent_false_positive_rate": 0.051471,
+      "hit": 65,
+      "positive": 816,
+      "false": 289,
+      "threshold": 0.5030188203907018
+    },
+    "peace": {
+      "average_precision": 0.123352,
+      "recall_at_0.5_percent_false_positive_rate": 0.057281,
+      "hit": 237,
+      "positive": 1449,
+      "false": 1013,
+      "threshold": 0.35571783489545195
+    },
+    "grip": {
+      "average_precision": 0.365424,
+      "recall_at_0.5_percent_false_positive_rate": 0.019106,
+      "hit": 3354,
+      "positive": 9369,
+      "false": 4969,
+      "threshold": 0.5503467063713073
+    },
+    "spread": {
+      "average_precision": 0.274112,
+      "recall_at_0.5_percent_false_positive_rate": 0.024085,
+      "hit": 1406,
+      "positive": 5439,
+      "false": 2584,
+      "threshold": 0.45947163453181583
+    },
+    "one": {
+      "average_precision": 0.124506,
+      "recall_at_0.5_percent_false_positive_rate": 0.033413,
+      "hit": 281,
+      "positive": 2514,
+      "false": 1087,
+      "threshold": 0.3465607899093628
+    },
+    "two": {
+      "average_precision": 0.026036,
+      "recall_at_0.5_percent_false_positive_rate": 0.035461,
+      "hit": 102,
+      "positive": 282,
+      "false": 4270,
+      "threshold": 0.07129458583772179
+    },
+    "three": {
+      "average_precision": 0.015586,
+      "recall_at_0.5_percent_false_positive_rate": 0.009259,
+      "hit": 4,
+      "positive": 432,
+      "false": 184,
+      "threshold": 0.36937397354841156
+    },
+    "little-tap": {
+      "average_precision": 0.01384,
+      "recall_at_0.5_percent_false_positive_rate": 0.093023,
+      "hit": 14,
+      "positive": 43,
+      "false": 641,
+      "threshold": 0.06600713022947403
+    },
+    "ring-tap": {
+      "average_precision": 0.004413,
+      "recall_at_0.5_percent_false_positive_rate": 0.0,
+      "hit": 5,
+      "positive": 37,
+      "false": 823,
+      "threshold": 0.11230754232525833
+    },
+    "middle-snap": {
+      "average_precision": 0.007489,
+      "recall_at_0.5_percent_false_positive_rate": 0.069444,
+      "hit": 6,
+      "positive": 72,
+      "false": 524,
+      "threshold": 0.3573235445022588
+    },
+    "wiggle": {
+      "average_precision": 0.065839,
+      "recall_at_0.5_percent_false_positive_rate": 0.00607,
+      "hit": 555,
+      "positive": 2471,
+      "false": 7460,
+      "threshold": 0.2598723680035273
+    },
+    "curl-flow": {
+      "average_precision": 0.179447,
+      "recall_at_0.5_percent_false_positive_rate": 0.086262,
+      "hit": 209,
+      "positive": 1565,
+      "false": 416,
+      "threshold": 0.6147689868227644
+    },
+    "extend-flow": {
+      "average_precision": 0.201955,
+      "recall_at_0.5_percent_false_positive_rate": 0.104342,
+      "hit": 353,
+      "positive": 1428,
+      "false": 877,
+      "threshold": 0.5485187100140254
+    }
+  },
+  "same_test_new": {
+    "point": {
+      "average_precision": 0.06479,
+      "recall_at_0.5_percent_false_positive_rate": 0.045343,
+      "hit": 63,
+      "positive": 816,
+      "false": 484,
+      "threshold": 0.7146362224960329
+    },
+    "peace": {
+      "average_precision": 0.155403,
+      "recall_at_0.5_percent_false_positive_rate": 0.066943,
+      "hit": 175,
+      "positive": 1449,
+      "false": 515,
+      "threshold": 0.6906512575817118
+    },
+    "grip": {
+      "average_precision": 0.389772,
+      "recall_at_0.5_percent_false_positive_rate": 0.027004,
+      "hit": 3086,
+      "positive": 9369,
+      "false": 4121,
+      "threshold": 0.4316509594766299
+    },
+    "spread": {
+      "average_precision": 0.250902,
+      "recall_at_0.5_percent_false_positive_rate": 0.01765,
+      "hit": 1306,
+      "positive": 5439,
+      "false": 2830,
+      "threshold": 0.314289352235794
+    },
+    "one": {
+      "average_precision": 0.169142,
+      "recall_at_0.5_percent_false_positive_rate": 0.045744,
+      "hit": 639,
+      "positive": 2514,
+      "false": 2245,
+      "threshold": 0.490493764770031
+    },
+    "two": {
+      "average_precision": 0.011919,
+      "recall_at_0.5_percent_false_positive_rate": 0.003546,
+      "hit": 7,
+      "positive": 282,
+      "false": 454,
+      "threshold": 0.309892685646216
+    },
+    "three": {
+      "average_precision": 0.027,
+      "recall_at_0.5_percent_false_positive_rate": 0.030093,
+      "hit": 41,
+      "positive": 432,
+      "false": 709,
+      "threshold": 0.4200564628887177
+    },
+    "little-tap": {
+      "average_precision": 0.010135,
+      "recall_at_0.5_percent_false_positive_rate": 0.116279,
+      "hit": 2,
+      "positive": 43,
+      "false": 60,
+      "threshold": 0.6197294913530347
+    },
+    "ring-tap": {
+      "average_precision": 0.005721,
+      "recall_at_0.5_percent_false_positive_rate": 0.081081,
+      "hit": 1,
+      "positive": 37,
+      "false": 73,
+      "threshold": 0.7559221242666242
+    },
+    "middle-snap": {
+      "average_precision": 0.026124,
+      "recall_at_0.5_percent_false_positive_rate": 0.111111,
+      "hit": 6,
+      "positive": 72,
+      "false": 91,
+      "threshold": 0.8298082671165459
+    },
+    "wiggle": {
+      "average_precision": 0.086047,
+      "recall_at_0.5_percent_false_positive_rate": 0.006475,
+      "hit": 509,
+      "positive": 2471,
+      "false": 5157,
+      "threshold": 0.2550774601713816
+    },
+    "curl-flow": {
+      "average_precision": 0.280548,
+      "recall_at_0.5_percent_false_positive_rate": 0.151438,
+      "hit": 342,
+      "positive": 1565,
+      "false": 412,
+      "threshold": 0.5682752706209814
+    },
+    "extend-flow": {
+      "average_precision": 0.210599,
+      "recall_at_0.5_percent_false_positive_rate": 0.093137,
+      "hit": 296,
+      "positive": 1428,
+      "false": 594,
+      "threshold": 0.5400764703432719
+    }
+  },
+  "all_test_new": {
+    "point": {
+      "average_precision": 0.067507,
+      "recall_at_0.5_percent_false_positive_rate": 0.050577,
+      "hit": 122,
+      "positive": 1127,
+      "false": 908,
+      "threshold": 0.7146362224960329
+    },
+    "peace": {
+      "average_precision": 0.128307,
+      "recall_at_0.5_percent_false_positive_rate": 0.065823,
+      "hit": 180,
+      "positive": 1580,
+      "false": 657,
+      "threshold": 0.6906512575817118
+    },
+    "grip": {
+      "average_precision": 0.442682,
+      "recall_at_0.5_percent_false_positive_rate": 0.025581,
+      "hit": 5214,
+      "positive": 16340,
+      "false": 5584,
+      "threshold": 0.4316509594766299
+    },
+    "spread": {
+      "average_precision": 0.250824,
+      "recall_at_0.5_percent_false_positive_rate": 0.023803,
+      "hit": 1889,
+      "positive": 6932,
+      "false": 4272,
+      "threshold": 0.314289352235794
+    },
+    "one": {
+      "average_precision": 0.142182,
+      "recall_at_0.5_percent_false_positive_rate": 0.049351,
+      "hit": 741,
+      "positive": 3080,
+      "false": 3468,
+      "threshold": 0.490493764770031
+    },
+    "two": {
+      "average_precision": 0.016733,
+      "recall_at_0.5_percent_false_positive_rate": 0.017857,
+      "hit": 19,
+      "positive": 448,
+      "false": 640,
+      "threshold": 0.309892685646216
+    },
+    "three": {
+      "average_precision": 0.030709,
+      "recall_at_0.5_percent_false_positive_rate": 0.042125,
+      "hit": 57,
+      "positive": 546,
+      "false": 953,
+      "threshold": 0.4200564628887177
+    },
+    "little-tap": {
+      "average_precision": 0.007383,
+      "recall_at_0.5_percent_false_positive_rate": 0.1,
+      "hit": 2,
+      "positive": 60,
+      "false": 77,
+      "threshold": 0.6197294913530347
+    },
+    "ring-tap": {
+      "average_precision": 0.011004,
+      "recall_at_0.5_percent_false_positive_rate": 0.170213,
+      "hit": 3,
+      "positive": 47,
+      "false": 88,
+      "threshold": 0.7559221242666242
+    },
+    "middle-snap": {
+      "average_precision": 0.024976,
+      "recall_at_0.5_percent_false_positive_rate": 0.159292,
+      "hit": 13,
+      "positive": 113,
+      "false": 160,
+      "threshold": 0.8298082671165459
+    },
+    "wiggle": {
+      "average_precision": 0.086294,
+      "recall_at_0.5_percent_false_positive_rate": 0.007183,
+      "hit": 737,
+      "positive": 3341,
+      "false": 7117,
+      "threshold": 0.2550774601713816
+    },
+    "curl-flow": {
+      "average_precision": 0.3091,
+      "recall_at_0.5_percent_false_positive_rate": 0.146778,
+      "hit": 573,
+      "positive": 2514,
+      "false": 604,
+      "threshold": 0.5682752706209814
+    },
+    "extend-flow": {
+      "average_precision": 0.252067,
+      "recall_at_0.5_percent_false_positive_rate": 0.106303,
+      "hit": 544,
+      "positive": 2380,
+      "false": 874,
+      "threshold": 0.5400764703432719
+    }
+  }
+}

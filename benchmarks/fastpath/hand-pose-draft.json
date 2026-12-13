@@ -1,0 +1,173 @@
+{
+  "splits": {
+    "validation": {
+      "people": 7
+    },
+    "test": {
+      "people": 11
+    }
+  },
+  "chosen_epoch": 2,
+  "train_windows": 68760,
+  "validation": {
+    "point": {
+      "hit": 0,
+      "positive": 139,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "peace": {
+      "hit": 0,
+      "positive": 255,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "grip": {
+      "hit": 7,
+      "positive": 1964,
+      "false": 1,
+      "threshold": 0.74
+    },
+    "spread": {
+      "hit": 0,
+      "positive": 405,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "one": {
+      "hit": 0,
+      "positive": 257,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "two": {
+      "hit": 0,
+      "positive": 42,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "three": {
+      "hit": 0,
+      "positive": 21,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "little-tap": {
+      "hit": 0,
+      "positive": 0,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "ring-tap": {
+      "hit": 0,
+      "positive": 8,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "middle-snap": {
+      "hit": 0,
+      "positive": 4,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "wiggle": {
+      "hit": 0,
+      "positive": 817,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "curl-flow": {
+      "hit": 0,
+      "positive": 340,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "extend-flow": {
+      "hit": 0,
+      "positive": 282,
+      "false": 0,
+      "threshold": 1.01
+    }
+  },
+  "held_out": {
+    "point": {
+      "hit": 0,
+      "positive": 259,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "peace": {
+      "hit": 0,
+      "positive": 24,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "grip": {
+      "hit": 0,
+      "positive": 1881,
+      "false": 0,
+      "threshold": 0.74
+    },
+    "spread": {
+      "hit": 0,
+      "positive": 1205,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "one": {
+      "hit": 0,
+      "positive": 454,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "two": {
+      "hit": 0,
+      "positive": 22,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "three": {
+      "hit": 0,
+      "positive": 23,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "little-tap": {
+      "hit": 0,
+      "positive": 0,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "ring-tap": {
+      "hit": 0,
+      "positive": 0,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "middle-snap": {
+      "hit": 0,
+      "positive": 7,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "wiggle": {
+      "hit": 0,
+      "positive": 640,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "curl-flow": {
+      "hit": 0,
+      "positive": 344,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "extend-flow": {
+      "hit": 0,
+      "positive": 305,
+      "false": 0,
+      "threshold": 1.01
+    }
+  },
+  "labels": "mocap-derived proxies"
+}

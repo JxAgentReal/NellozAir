@@ -1,0 +1,14 @@
+{
+  "refit": {
+    "weight": 0.35,
+    "bg": 0,
+    "temperature": 1.0,
+    "intent": 0.35
+  },
+  "calibrated": {
+    "weight": 1.0,
+    "temperature": 1.15,
+    "bg": -0.35,
+    "intent": 0.55
+  }
+}

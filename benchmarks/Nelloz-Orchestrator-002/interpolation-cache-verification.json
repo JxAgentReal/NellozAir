@@ -1,0 +1,26 @@
+[
+  {
+    "role": "train",
+    "record": "CountingUpDownFingerWigglingSpreading--sub-118",
+    "windows": 1033,
+    "same_after_float16_fraction": 0.9978910247545291,
+    "max_abs_error_rad": 0.0009214878082275391,
+    "MAE_rad": 6.010966535541229e-05
+  },
+  {
+    "role": "validation",
+    "record": "FingerWigglingSpreading--sub-52",
+    "windows": 861,
+    "same_after_float16_fraction": 0.9986062717770035,
+    "max_abs_error_rad": 0.00048792362213134766,
+    "MAE_rad": 6.275990745052695e-05
+  },
+  {
+    "role": "test",
+    "record": "FingerWigglingSpreading--sub-102",
+    "windows": 870,
+    "same_after_float16_fraction": 0.9980706075533662,
+    "max_abs_error_rad": 0.00047707557678222656,
+    "MAE_rad": 4.245088712195866e-05
+  }
+]

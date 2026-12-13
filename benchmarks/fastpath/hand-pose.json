@@ -1,0 +1,253 @@
+{
+  "splits": {
+    "validation": {
+      "people": 29
+    },
+    "test": {
+      "people": 31
+    }
+  },
+  "chosen_epoch": 26,
+  "train_windows": 287550,
+  "validation": {
+    "point": {
+      "hit": 0,
+      "positive": 1040,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "peace": {
+      "hit": 0,
+      "positive": 1316,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "grip": {
+      "hit": 0,
+      "positive": 12514,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "spread": {
+      "hit": 11,
+      "positive": 6732,
+      "false": 3,
+      "threshold": 0.8
+    },
+    "one": {
+      "hit": 0,
+      "positive": 1676,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "two": {
+      "hit": 0,
+      "positive": 188,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "three": {
+      "hit": 0,
+      "positive": 388,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "little-tap": {
+      "hit": 0,
+      "positive": 53,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "ring-tap": {
+      "hit": 0,
+      "positive": 166,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "middle-snap": {
+      "hit": 0,
+      "positive": 75,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "wiggle": {
+      "hit": 0,
+      "positive": 3873,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "curl-flow": {
+      "hit": 0,
+      "positive": 2130,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "extend-flow": {
+      "hit": 0,
+      "positive": 2019,
+      "false": 0,
+      "threshold": 1.01
+    }
+  },
+  "held_out": {
+    "point": {
+      "hit": 0,
+      "positive": 826,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "peace": {
+      "hit": 0,
+      "positive": 1476,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "grip": {
+      "hit": 0,
+      "positive": 9694,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "spread": {
+      "hit": 17,
+      "positive": 5518,
+      "false": 23,
+      "threshold": 0.8
+    },
+    "one": {
+      "hit": 0,
+      "positive": 2560,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "two": {
+      "hit": 0,
+      "positive": 282,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "three": {
+      "hit": 0,
+      "positive": 439,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "little-tap": {
+      "hit": 0,
+      "positive": 43,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "ring-tap": {
+      "hit": 0,
+      "positive": 37,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "middle-snap": {
+      "hit": 0,
+      "positive": 74,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "wiggle": {
+      "hit": 0,
+      "positive": 2568,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "curl-flow": {
+      "hit": 0,
+      "positive": 1625,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "extend-flow": {
+      "hit": 0,
+      "positive": 1469,
+      "false": 0,
+      "threshold": 1.01
+    }
+  },
+  "practice": {
+    "point": {
+      "hit": 78,
+      "positive": 826,
+      "false": 355,
+      "threshold": 0.48
+    },
+    "peace": {
+      "hit": 116,
+      "positive": 1476,
+      "false": 319,
+      "threshold": 0.43
+    },
+    "grip": {
+      "hit": 3753,
+      "positive": 9694,
+      "false": 5628,
+      "threshold": 0.54
+    },
+    "spread": {
+      "hit": 1268,
+      "positive": 5518,
+      "false": 2183,
+      "threshold": 0.48
+    },
+    "one": {
+      "hit": 114,
+      "positive": 2560,
+      "false": 295,
+      "threshold": 0.43
+    },
+    "two": {
+      "hit": 0,
+      "positive": 282,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "three": {
+      "hit": 1,
+      "positive": 439,
+      "false": 58,
+      "threshold": 0.43
+    },
+    "little-tap": {
+      "hit": 0,
+      "positive": 43,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "ring-tap": {
+      "hit": 0,
+      "positive": 37,
+      "false": 0,
+      "threshold": 1.01
+    },
+    "middle-snap": {
+      "hit": 0,
+      "positive": 74,
+      "false": 4,
+      "threshold": 0.99
+    },
+    "wiggle": {
+      "hit": 11,
+      "positive": 2568,
+      "false": 148,
+      "threshold": 0.43
+    },
+    "curl-flow": {
+      "hit": 216,
+      "positive": 1625,
+      "false": 391,
+      "threshold": 0.62
+    },
+    "extend-flow": {
+      "hit": 372,
+      "positive": 1469,
+      "false": 964,
+      "threshold": 0.54
+    }
+  },
+  "labels": "mocap-derived proxies"
+}

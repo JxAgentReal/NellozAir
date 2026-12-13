@@ -1,0 +1,47 @@
+{
+  "head": "ozdemir",
+  "classes": [
+    "rest",
+    "grip",
+    "other"
+  ],
+  "people": 40,
+  "test_people": 8,
+  "examples": 80000,
+  "test_examples": 16000,
+  "counts": [
+    8000,
+    8000,
+    64000
+  ],
+  "unit": "presegmented window",
+  "test": {
+    "train_people": 32,
+    "train_n": 64000,
+    "accuracy": 0.7801875,
+    "user_accuracy": 0.7801875,
+    "macro_F1": 0.6538477823023717,
+    "class_F1": [
+      0.6633705932932072,
+      0.4397795854106534,
+      0.8583931682032544
+    ],
+    "confusion": [
+      [
+        1543,
+        13,
+        44
+      ],
+      [
+        171,
+        838,
+        591
+      ],
+      [
+        1338,
+        1360,
+        10102
+      ]
+    ]
+  }
+}

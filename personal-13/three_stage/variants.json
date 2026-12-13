@@ -1,0 +1,87 @@
+{
+  "baseline": {
+    "source": "own",
+    "min_intent": 0,
+    "votes": 1
+  },
+  "temporal_only": {
+    "source": "own",
+    "min_intent": 0,
+    "votes": 2
+  },
+  "intent_only": {
+    "source": "mined",
+    "min_intent": 0.35,
+    "votes": 1
+  },
+  "simple": {
+    "source": "mined",
+    "min_intent": 0.35,
+    "votes": 2
+  },
+  "primary": {
+    "source": "mined",
+    "min_intent": 0.35,
+    "votes": 2,
+    "context_limit": 0.8,
+    "dynamic": 0,
+    "static": 0
+  },
+  "public": {
+    "source": "public_env",
+    "min_intent": 0.35,
+    "votes": 2,
+    "context_limit": 0.8,
+    "dynamic": 0,
+    "static": 0
+  },
+  "local_env": {
+    "source": "local_env",
+    "min_intent": 0.35,
+    "votes": 2,
+    "context_limit": 0.8,
+    "dynamic": 0,
+    "static": 0
+  },
+  "conservative": {
+    "source": "mined",
+    "min_intent": 0.35,
+    "votes": 2,
+    "context_limit": 0.85,
+    "dynamic": 0.75,
+    "static": 0.25
+  },
+  "strict": {
+    "source": "mined",
+    "min_intent": 0.35,
+    "votes": 2,
+    "context_limit": 0.85,
+    "dynamic": 1,
+    "static": 0.75
+  },
+  "adaptive": {
+    "source": "mined",
+    "min_intent": 0.25,
+    "votes": 2,
+    "adaptive": true,
+    "context_limit": 0.65,
+    "dynamic": 0,
+    "static": 0
+  },
+  "rapid": {
+    "source": "mined",
+    "min_intent": 0.25,
+    "votes": 1,
+    "context_limit": 0.65,
+    "dynamic": 0,
+    "static": 0
+  },
+  "targeted": {
+    "source": "mined",
+    "min_intent": 0.25,
+    "votes": 1,
+    "context_limit": 0.8,
+    "dynamic": 0,
+    "static": 0
+  }
+}

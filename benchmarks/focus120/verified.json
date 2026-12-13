@@ -1,0 +1,20 @@
+{
+  "windows": 1246,
+  "parity": true,
+  "compute_ms_p50_p95_p99": [
+    14.207350002834573,
+    30.446949989709537,
+    33.67804500885539
+  ],
+  "hashes": {
+    "head551.npz": null,
+    "head552.npz": null,
+    "head553.npz": null,
+    "lock.json": null,
+    "splits.json": null,
+    "manifest.json": null,
+    "mined.joblib": null,
+    "context.joblib": null,
+    "full100.joblib": null
+  }
+}

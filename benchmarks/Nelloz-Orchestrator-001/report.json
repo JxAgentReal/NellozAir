@@ -1,0 +1,7939 @@
+{
+  "task": "NELLOZ_ORCHESTRATOR_001",
+  "status": "partial",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.3",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "cuda": false,
+    "sensor_simulation": "Even electrodes 0,2,...,14 retained at 2000 Hz; each missing odd electrode interpolated from adjacent even channels with circular wrap. No physical 8-electrode transfer validation.",
+    "sample_rate_hz": 2000,
+    "frame_ms": 64,
+    "head_input_frames": 7
+  },
+  "dataset_audit": {
+    "sessions": {
+      "upstream_metadata_rows": 25253,
+      "official_unique_sessions": 751,
+      "cross_subject_split_session_overlap": {
+        "train/validation": 0,
+        "train/test": 0,
+        "validation/test": 0
+      },
+      "causal_recording_caches": 753,
+      "audit_scope": "All local causal-window caches for labels; raw byte checksum for the selected pilot."
+    },
+    "duplicates": {
+      "official_repeated_filename": 0,
+      "pilot_raw_sha256_groups": [],
+      "pilot_raw_files_hashed": 117,
+      "near_duplicate_signal_search": null,
+      "pilot_payload_sha256_groups": [],
+      "signal_signature_evidence": null,
+      "identical_quantized_cross_fold_groups": 0
+    },
+    "pretraining_overlap": {
+      "meta_test_subjects_in_official_training": 0,
+      "pilot_test_subjects_in_historical_test": 17,
+      "tinymyo_subject_identity_crosswalk": null,
+      "tinymyo_config_includes_emg2pose_test": true,
+      "tinymyo_exact_checkpoint_window_exposure": null,
+      "tinymyo_config_evidence": [
+        null,
+        null
+      ]
+    },
+    "class_distribution": {
+      "validation": {
+        "point": {
+          "positive_frames": 1034,
+          "events_after_hold": 45
+        },
+        "peace": {
+          "positive_frames": 727,
+          "events_after_hold": 15
+        },
+        "grip": {
+          "positive_frames": 8739,
+          "events_after_hold": 416
+        },
+        "spread": {
+          "positive_frames": 4677,
+          "events_after_hold": 444
+        },
+        "one": {
+          "positive_frames": 829,
+          "events_after_hold": 63
+        },
+        "two": {
+          "positive_frames": 89,
+          "events_after_hold": 4
+        },
+        "three": {
+          "positive_frames": 227,
+          "events_after_hold": 18
+        },
+        "little-tap": {
+          "positive_frames": 34,
+          "events_after_hold": 28
+        },
+        "ring-tap": {
+          "positive_frames": 63,
+          "events_after_hold": 47
+        },
+        "middle-snap": {
+          "positive_frames": 38,
+          "events_after_hold": 28
+        },
+        "wiggle": {
+          "positive_frames": 2346,
+          "events_after_hold": 267
+        },
+        "curl-flow": {
+          "positive_frames": 2050,
+          "events_after_hold": 67
+        },
+        "extend-flow": {
+          "positive_frames": 2094,
+          "events_after_hold": 55
+        }
+      },
+      "test": {
+        "point": {
+          "positive_frames": 1209,
+          "events_after_hold": 55
+        },
+        "peace": {
+          "positive_frames": 1858,
+          "events_after_hold": 56
+        },
+        "grip": {
+          "positive_frames": 17026,
+          "events_after_hold": 788
+        },
+        "spread": {
+          "positive_frames": 7507,
+          "events_after_hold": 604
+        },
+        "one": {
+          "positive_frames": 2361,
+          "events_after_hold": 168
+        },
+        "two": {
+          "positive_frames": 245,
+          "events_after_hold": 23
+        },
+        "three": {
+          "positive_frames": 535,
+          "events_after_hold": 36
+        },
+        "little-tap": {
+          "positive_frames": 50,
+          "events_after_hold": 37
+        },
+        "ring-tap": {
+          "positive_frames": 85,
+          "events_after_hold": 67
+        },
+        "middle-snap": {
+          "positive_frames": 169,
+          "events_after_hold": 107
+        },
+        "wiggle": {
+          "positive_frames": 2836,
+          "events_after_hold": 361
+        },
+        "curl-flow": {
+          "positive_frames": 2678,
+          "events_after_hold": 116
+        },
+        "extend-flow": {
+          "positive_frames": 2544,
+          "events_after_hold": 84
+        }
+      }
+    },
+    "label_overlap_matrix": [
+      [
+        13852,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        1,
+        25,
+        768,
+        698,
+        74
+      ],
+      [
+        0,
+        15950,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        1,
+        32,
+        447,
+        17,
+        194
+      ],
+      [
+        0,
+        0,
+        172076,
+        0,
+        0,
+        0,
+        0,
+        30,
+        8,
+        601,
+        11989,
+        20292,
+        4530
+      ],
+      [
+        0,
+        0,
+        0,
+        68509,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        6303,
+        0,
+        4947
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        22057,
+        0,
+        0,
+        0,
+        40,
+        6,
+        327,
+        479,
+        205
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2245,
+        0,
+        0,
+        0,
+        9,
+        75,
+        15,
+        33
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3771,
+        0,
+        0,
+        7,
+        425,
+        1,
+        218
+      ],
+      [
+        11,
+        6,
+        30,
+        0,
+        0,
+        0,
+        0,
+        365,
+        9,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        1,
+        1,
+        8,
+        0,
+        40,
+        0,
+        0,
+        9,
+        964,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        25,
+        32,
+        601,
+        2,
+        6,
+        9,
+        7,
+        0,
+        0,
+        1888,
+        0,
+        0,
+        41
+      ],
+      [
+        768,
+        447,
+        11989,
+        6303,
+        327,
+        75,
+        425,
+        0,
+        0,
+        0,
+        37254,
+        6108,
+        5889
+      ],
+      [
+        698,
+        17,
+        20292,
+        0,
+        479,
+        15,
+        1,
+        8,
+        10,
+        0,
+        6108,
+        30341,
+        0
+      ],
+      [
+        74,
+        194,
+        4530,
+        4947,
+        205,
+        33,
+        218,
+        0,
+        0,
+        41,
+        5889,
+        0,
+        28862
+      ]
+    ],
+    "overlap_order": [
+      "point",
+      "peace",
+      "grip",
+      "spread",
+      "one",
+      "two",
+      "three",
+      "little-tap",
+      "ring-tap",
+      "middle-snap",
+      "wiggle",
+      "curl-flow",
+      "extend-flow"
+    ],
+    "pair_overlap": {
+      "point/one": {
+        "intersection": 0,
+        "union": 35909,
+        "timing": {
+          "point_near_one_events": 3544,
+          "point_near_one_within_128ms": 3,
+          "one_near_point_events": 3296,
+          "one_near_point_within_128ms": 3
+        }
+      },
+      "peace/two": {
+        "intersection": 0,
+        "union": 18195,
+        "timing": {
+          "peace_near_two_events": 2649,
+          "peace_near_two_within_128ms": 0,
+          "two_near_peace_events": 701,
+          "two_near_peace_within_128ms": 0
+        }
+      }
+    },
+    "annotation_quality": {
+      "independent_gesture_event_labels": 0,
+      "snap_tap": "Thresholded isolated finger motion + stage filter. Contact, snap sound and command intent were not measured.",
+      "median_proxy_run_ms": {
+        "point": 192.0,
+        "peace": 256.0,
+        "grip": 384.0,
+        "spread": 192.0,
+        "one": 192.0,
+        "two": 128.0,
+        "three": 128.0,
+        "little-tap": 64.0,
+        "ring-tap": 64.0,
+        "middle-snap": 64.0,
+        "wiggle": 256.0,
+        "curl-flow": 128.0,
+        "extend-flow": 128.0
+      },
+      "verification_source": null,
+      "scope": "Counts describe scripted stage-filtered proxies, including ambiguous stage windows treated as negative. Neither command intent nor physical finger contact or acoustic snap onset is available.",
+      "stage_gate_filtered_frames": {
+        "little-tap": 468,
+        "ring-tap": 343,
+        "middle-snap": 602,
+        "wiggle": 12170
+      }
+    },
+    "leakage": [
+      "Pilot uses historically inspected subjects/recordings, not a pristine final holdout.",
+      "A and deterministic oracle use input-derived targets.",
+      "Metadata session keys may identify one continuous acquisition across stages.",
+      "TinyMyo's public default pretraining datamodule randomly splits each source independently into training and validation, including the official EMG2Pose test HDF5. Cross-encoder comparisons with TinyMyo can be optimistic."
+    ]
+  },
+  "models": [
+    {
+      "architecture": "strided temporal depthwise separable encoder, 64-dimensional latent, two-layer recurrent 512-wide hybrid position/velocity decoder",
+      "checkpoint": null,
+      "sha256": null,
+      "revision": null,
+      "license": "CC-BY-NC-SA-4.0",
+      "sample_rate_hz": 2000,
+      "input_channels": 16,
+      "normalization": "BDF physical amplitude decoded and used directly; no per-window z-scoring. Evaluation discards odd electrodes and interpolates back to 16.",
+      "original_verification": {
+        "official_archive_member": "emg2pose_model_checkpoints/regression_vemg2pose.ckpt",
+        "official_sha256": null,
+        "safetensors_sha256": null,
+        "official_source": "https://fb-ctrl-oss.s3.amazonaws.com/emg2pose/emg2pose_model_checkpoints.tar.gz",
+        "official_tensor_count": 68,
+        "safetensors_tensor_count": 68,
+        "byte_identical_tensors": 68,
+        "all_converted_tensors_match": true
+      }
+    },
+    {
+      "architecture": "2D convolutional encoder, five residual groups, temporal and electrode upsampling decoder, 20-dimensional linear readout",
+      "checkpoint": null,
+      "license": "CC-BY-NC-SA-4.0",
+      "sample_rate_hz": 2000,
+      "input_channels": 16,
+      "normalization": "Same BDF physical inputs and electrode mapping as vemg2pose.",
+      "original_verification": {
+        "official_archive_member": "emg2pose_model_checkpoints/regression_neuropose.ckpt",
+        "official_sha256": null,
+        "safetensors_sha256": null,
+        "official_source": "https://fb-ctrl-oss.s3.amazonaws.com/emg2pose/emg2pose_model_checkpoints.tar.gz",
+        "official_tensor_count": 149,
+        "safetensors_tensor_count": 149,
+        "byte_identical_tensors": 149,
+        "all_converted_tensors_match": true
+      },
+      "sha256": null,
+      "revision": null,
+      "parameters": 6354903
+    },
+    {
+      "architecture": "8-layer bidirectional masked-reconstruction transformer, 3 attention heads, 192-wide latent, 20 samples per patch",
+      "checkpoint": null,
+      "license": "Checkpoint CC-BY-ND-4.0; BioFoundation source Apache-2.0.",
+      "sample_rate_hz": 2000,
+      "input_channels": 16,
+      "window_samples": 1000,
+      "normalization": "Per-channel min-max, 20\u2013450 Hz bandpass and 50 Hz notch. This pilot uses forward-only filtering and the even-channel remap. Public pretraining preprocessing uses forward-backward filtering.",
+      "sha256": null,
+      "checkpoint_sha256": null,
+      "revision": null,
+      "parameters": 3570452,
+      "upstream_git": null,
+      "forward": "Original eval architecture with equivalent eval-only timm MLP replacement."
+    }
+  ],
+  "experiments": [
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 10213,
+      "input_representation": "20 motion-capture angles + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 12,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 622,
+            "FP": 254,
+            "FN": 286,
+            "precision": 0.7100456621004566,
+            "recall": 0.6850220264317181,
+            "F1": 0.6973094170403588,
+            "tie_grouped_mAP": 0.6379155452611369
+          },
+          "dynamic": {
+            "TP": 81,
+            "FP": 1080,
+            "FN": 349,
+            "precision": 0.06976744186046512,
+            "recall": 0.1883720930232558,
+            "F1": 0.10182275298554368,
+            "tie_grouped_mAP": 0.4011583513284381
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.5286429942152759,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 703,
+        "FP": 1334,
+        "FN": 635,
+        "precision": 0.34511536573392243,
+        "recall": 0.5254110612855007,
+        "F1": 0.41659259259259257,
+        "mAP": 0.5286398461538461,
+        "false_activations_per_hour": 2546.579108124618,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 192.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.713503,
+          "recall_at_0.5_percent_false_positive_rate": 0.655556,
+          "hit": 371,
+          "positive": 540,
+          "false": 172,
+          "threshold": 0.7624620413780221,
+          "TP": 10,
+          "FP": 16,
+          "FN": 14,
+          "precision": 0.38461538461538464,
+          "recall": 0.4166666666666667,
+          "F1": 0.4
+        },
+        "peace": {
+          "average_precision": 0.795787,
+          "recall_at_0.5_percent_false_positive_rate": 0.615491,
+          "hit": 471,
+          "positive": 723,
+          "false": 159,
+          "threshold": 0.7341763488149661,
+          "TP": 12,
+          "FP": 9,
+          "FN": 17,
+          "precision": 0.5714285714285714,
+          "recall": 0.41379310344827586,
+          "F1": 0.48
+        },
+        "grip": {
+          "average_precision": 0.972239,
+          "recall_at_0.5_percent_false_positive_rate": 0.662395,
+          "hit": 7146,
+          "positive": 8661,
+          "false": 404,
+          "threshold": 0.7763692527770993,
+          "TP": 324,
+          "FP": 48,
+          "FN": 97,
+          "precision": 0.8709677419354839,
+          "recall": 0.7695961995249406,
+          "F1": 0.8171500630517023
+        },
+        "spread": {
+          "average_precision": 0.828421,
+          "recall_at_0.5_percent_false_positive_rate": 0.310928,
+          "hit": 2516,
+          "positive": 4136,
+          "false": 549,
+          "threshold": 0.8603790343666077,
+          "TP": 224,
+          "FP": 98,
+          "FN": 107,
+          "precision": 0.6956521739130435,
+          "recall": 0.676737160120846,
+          "F1": 0.6860643185298622
+        },
+        "one": {
+          "average_precision": 0.552432,
+          "recall_at_0.5_percent_false_positive_rate": 0.289144,
+          "hit": 510,
+          "positive": 958,
+          "false": 321,
+          "threshold": 0.7489589245224071,
+          "TP": 44,
+          "FP": 19,
+          "FN": 40,
+          "precision": 0.6984126984126984,
+          "recall": 0.5238095238095238,
+          "F1": 0.5986394557823129
+        },
+        "two": {
+          "average_precision": 0.331029,
+          "recall_at_0.5_percent_false_positive_rate": 0.455696,
+          "hit": 48,
+          "positive": 79,
+          "false": 429,
+          "threshold": 0.3596994804859133,
+          "TP": 3,
+          "FP": 43,
+          "FN": 5,
+          "precision": 0.06521739130434782,
+          "recall": 0.375,
+          "F1": 0.1111111111111111
+        },
+        "three": {
+          "average_precision": 0.271957,
+          "recall_at_0.5_percent_false_positive_rate": 0.388889,
+          "hit": 56,
+          "positive": 144,
+          "false": 152,
+          "threshold": 0.5801772253799422,
+          "TP": 5,
+          "FP": 21,
+          "FN": 6,
+          "precision": 0.19230769230769232,
+          "recall": 0.45454545454545453,
+          "F1": 0.2702702702702703
+        },
+        "little-tap": {
+          "average_precision": 0.00204,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 6,
+          "positive": 14,
+          "false": 3283,
+          "threshold": 0.0071397485099732915,
+          "TP": 4,
+          "FP": 856,
+          "FN": 8,
+          "precision": 0.004651162790697674,
+          "recall": 0.3333333333333333,
+          "F1": 0.009174311926605505
+        },
+        "ring-tap": {
+          "average_precision": 0.206271,
+          "recall_at_0.5_percent_false_positive_rate": 0.403509,
+          "hit": 23,
+          "positive": 57,
+          "false": 167,
+          "threshold": 0.2735370738792398,
+          "TP": 20,
+          "FP": 85,
+          "FN": 22,
+          "precision": 0.19047619047619047,
+          "recall": 0.47619047619047616,
+          "F1": 0.272108843537415
+        },
+        "middle-snap": {
+          "average_precision": 0.071793,
+          "recall_at_0.5_percent_false_positive_rate": 0.158879,
+          "hit": 14,
+          "positive": 107,
+          "false": 118,
+          "threshold": 0.3760487812161446,
+          "TP": 15,
+          "FP": 61,
+          "FN": 49,
+          "precision": 0.19736842105263158,
+          "recall": 0.234375,
+          "F1": 0.21428571428571427
+        },
+        "wiggle": {
+          "average_precision": 0.252688,
+          "recall_at_0.5_percent_false_positive_rate": 0.044164,
+          "hit": 422,
+          "positive": 1268,
+          "false": 937,
+          "threshold": 0.7508533739519118,
+          "TP": 24,
+          "FP": 75,
+          "FN": 156,
+          "precision": 0.24242424242424243,
+          "recall": 0.13333333333333333,
+          "F1": 0.17204301075268819
+        },
+        "curl-flow": {
+          "average_precision": 0.94999,
+          "recall_at_0.5_percent_false_positive_rate": 0.847469,
+          "hit": 1079,
+          "positive": 1462,
+          "false": 55,
+          "threshold": 0.9509612152814865,
+          "TP": 11,
+          "FP": 0,
+          "FN": 67,
+          "precision": 1.0,
+          "recall": 0.14102564102564102,
+          "F1": 0.24719101123595505
+        },
+        "extend-flow": {
+          "average_precision": 0.924168,
+          "recall_at_0.5_percent_false_positive_rate": 0.771802,
+          "hit": 991,
+          "positive": 1376,
+          "false": 101,
+          "threshold": 0.8670181623458862,
+          "TP": 7,
+          "FP": 3,
+          "FN": 47,
+          "precision": 0.7,
+          "recall": 0.12962962962962962,
+          "F1": 0.21875
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          324,
+          0,
+          0,
+          0,
+          0,
+          17,
+          0,
+          6,
+          0,
+          0,
+          0,
+          74
+        ],
+        [
+          0,
+          0,
+          0,
+          224,
+          0,
+          0,
+          0,
+          13,
+          2,
+          0,
+          5,
+          0,
+          0,
+          87
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          44,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          34
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          20,
+          0,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          15,
+          0,
+          0,
+          0,
+          29
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          24,
+          0,
+          1,
+          136
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          7,
+          11,
+          0,
+          49
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          7,
+          44
+        ],
+        [
+          16,
+          9,
+          41,
+          94,
+          19,
+          43,
+          20,
+          777,
+          78,
+          55,
+          61,
+          0,
+          2,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.49195674320610805,
+          0.6283271960671248
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 11.636132300001918
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency.",
+        "Circular oracle: labels were constructed from input angles."
+      ],
+      "run": "experiments",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 10213,
+      "input_representation": "20 prefix-only vemg2pose angles + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 10,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 307,
+            "FP": 586,
+            "FN": 601,
+            "precision": 0.3437849944008959,
+            "recall": 0.3381057268722467,
+            "F1": 0.34092171016102163,
+            "tie_grouped_mAP": 0.2544198450758741
+          },
+          "dynamic": {
+            "TP": 60,
+            "FP": 782,
+            "FN": 370,
+            "precision": 0.07125890736342043,
+            "recall": 0.13953488372093023,
+            "F1": 0.09433962264150944,
+            "tie_grouped_mAP": 0.23533600676704414
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.245611919702568,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 367,
+        "FP": 1368,
+        "FN": 971,
+        "precision": 0.21152737752161382,
+        "recall": 0.2742899850523169,
+        "F1": 0.23885453953791083,
+        "mAP": 0.24561199999999997,
+        "false_activations_per_hour": 2611.4844227244957,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 320.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.232911,
+          "recall_at_0.5_percent_false_positive_rate": 0.151852,
+          "hit": 252,
+          "positive": 540,
+          "false": 700,
+          "threshold": 0.6332095801019682,
+          "TP": 9,
+          "FP": 48,
+          "FN": 15,
+          "precision": 0.15789473684210525,
+          "recall": 0.375,
+          "F1": 0.2222222222222222
+        },
+        "peace": {
+          "average_precision": 0.217187,
+          "recall_at_0.5_percent_false_positive_rate": 0.136929,
+          "hit": 68,
+          "positive": 723,
+          "false": 92,
+          "threshold": 0.7884010649299621,
+          "TP": 2,
+          "FP": 5,
+          "FN": 27,
+          "precision": 0.2857142857142857,
+          "recall": 0.06896551724137931,
+          "F1": 0.1111111111111111
+        },
+        "grip": {
+          "average_precision": 0.690066,
+          "recall_at_0.5_percent_false_positive_rate": 0.154486,
+          "hit": 4122,
+          "positive": 8661,
+          "false": 1831,
+          "threshold": 0.7867723306941987,
+          "TP": 180,
+          "FP": 98,
+          "FN": 241,
+          "precision": 0.6474820143884892,
+          "recall": 0.42755344418052255,
+          "F1": 0.5150214592274678
+        },
+        "spread": {
+          "average_precision": 0.522995,
+          "recall_at_0.5_percent_false_positive_rate": 0.115087,
+          "hit": 1100,
+          "positive": 4136,
+          "false": 473,
+          "threshold": 0.6788877224922181,
+          "TP": 107,
+          "FP": 79,
+          "FN": 224,
+          "precision": 0.5752688172043011,
+          "recall": 0.32326283987915405,
+          "F1": 0.41392649903288203
+        },
+        "one": {
+          "average_precision": 0.106437,
+          "recall_at_0.5_percent_false_positive_rate": 0.064718,
+          "hit": 86,
+          "positive": 958,
+          "false": 213,
+          "threshold": 0.7760740362262728,
+          "TP": 7,
+          "FP": 21,
+          "FN": 77,
+          "precision": 0.25,
+          "recall": 0.08333333333333333,
+          "F1": 0.125
+        },
+        "two": {
+          "average_precision": 0.005681,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 18,
+          "positive": 79,
+          "false": 3316,
+          "threshold": 0.08880889028251172,
+          "TP": 2,
+          "FP": 246,
+          "FN": 6,
+          "precision": 0.008064516129032258,
+          "recall": 0.25,
+          "F1": 0.015625
+        },
+        "three": {
+          "average_precision": 0.005663,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 6,
+          "positive": 144,
+          "false": 895,
+          "threshold": 0.19157415597081207,
+          "TP": 0,
+          "FP": 89,
+          "FN": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "little-tap": {
+          "average_precision": 0.001112,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 2,
+          "positive": 14,
+          "false": 3165,
+          "threshold": 0.00828078123897314,
+          "TP": 2,
+          "FP": 501,
+          "FN": 10,
+          "precision": 0.003976143141153081,
+          "recall": 0.16666666666666666,
+          "F1": 0.007766990291262136
+        },
+        "ring-tap": {
+          "average_precision": 0.025955,
+          "recall_at_0.5_percent_false_positive_rate": 0.122807,
+          "hit": 18,
+          "positive": 57,
+          "false": 732,
+          "threshold": 0.12362723566055286,
+          "TP": 20,
+          "FP": 166,
+          "FN": 22,
+          "precision": 0.10752688172043011,
+          "recall": 0.47619047619047616,
+          "F1": 0.17543859649122806
+        },
+        "middle-snap": {
+          "average_precision": 0.036883,
+          "recall_at_0.5_percent_false_positive_rate": 0.121495,
+          "hit": 13,
+          "positive": 107,
+          "false": 155,
+          "threshold": 0.3768278523683548,
+          "TP": 15,
+          "FP": 66,
+          "FN": 49,
+          "precision": 0.18518518518518517,
+          "recall": 0.234375,
+          "F1": 0.20689655172413793
+        },
+        "wiggle": {
+          "average_precision": 0.245214,
+          "recall_at_0.5_percent_false_positive_rate": 0.082019,
+          "hit": 280,
+          "positive": 1268,
+          "false": 503,
+          "threshold": 0.67994795211792,
+          "TP": 12,
+          "FP": 43,
+          "FN": 168,
+          "precision": 0.21818181818181817,
+          "recall": 0.06666666666666667,
+          "F1": 0.10212765957446808
+        },
+        "curl-flow": {
+          "average_precision": 0.606108,
+          "recall_at_0.5_percent_false_positive_rate": 0.354309,
+          "hit": 644,
+          "positive": 1462,
+          "false": 263,
+          "threshold": 0.8340574894952779,
+          "TP": 4,
+          "FP": 1,
+          "FN": 74,
+          "precision": 0.8,
+          "recall": 0.05128205128205128,
+          "F1": 0.0963855421686747
+        },
+        "extend-flow": {
+          "average_precision": 0.496744,
+          "recall_at_0.5_percent_false_positive_rate": 0.255087,
+          "hit": 537,
+          "positive": 1376,
+          "false": 416,
+          "threshold": 0.8134552092742918,
+          "TP": 7,
+          "FP": 5,
+          "FN": 47,
+          "precision": 0.5833333333333334,
+          "recall": 0.12962962962962962,
+          "F1": 0.21212121212121213
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          10,
+          0,
+          180,
+          0,
+          4,
+          24,
+          8,
+          33,
+          3,
+          7,
+          3,
+          0,
+          0,
+          149
+        ],
+        [
+          0,
+          1,
+          1,
+          107,
+          0,
+          6,
+          2,
+          21,
+          2,
+          0,
+          2,
+          0,
+          1,
+          188
+        ],
+        [
+          1,
+          0,
+          6,
+          0,
+          7,
+          8,
+          0,
+          8,
+          1,
+          1,
+          0,
+          0,
+          0,
+          52
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          20,
+          0,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          1,
+          6,
+          0,
+          8,
+          1,
+          15,
+          0,
+          0,
+          0,
+          28
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          4,
+          0,
+          9,
+          0,
+          0,
+          12,
+          0,
+          0,
+          150
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          3,
+          0,
+          0,
+          0,
+          4,
+          0,
+          67
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          7,
+          42
+        ],
+        [
+          35,
+          4,
+          84,
+          70,
+          16,
+          190,
+          77,
+          409,
+          159,
+          57,
+          38,
+          1,
+          4,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.21866630656347333,
+          0.3194441393788391
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 5.924548299997696
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency."
+      ],
+      "run": "experiments",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "deterministic kinematic rules",
+      "parameter_count": 0,
+      "input_representation": "motion capture + recording stage",
+      "training_configuration": {},
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 908,
+            "FP": 0,
+            "FN": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "F1": 1.0,
+            "tie_grouped_mAP": 1.0
+          },
+          "dynamic": {
+            "TP": 430,
+            "FP": 0,
+            "FN": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "F1": 1.0,
+            "tie_grouped_mAP": 1.0
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 1.0,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 1338,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0,
+        "mAP": 1.0,
+        "false_activations_per_hour": 0.0,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 0.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 540,
+          "positive": 540,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 24,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "peace": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 723,
+          "positive": 723,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 29,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "grip": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 8661,
+          "positive": 8661,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 421,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "spread": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 4136,
+          "positive": 4136,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 331,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "one": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 958,
+          "positive": 958,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 84,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "two": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 79,
+          "positive": 79,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 8,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "three": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 144,
+          "positive": 144,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 11,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "little-tap": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 14,
+          "positive": 14,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 12,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "ring-tap": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 57,
+          "positive": 57,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 42,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "middle-snap": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 107,
+          "positive": 107,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 64,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "wiggle": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 1268,
+          "positive": 1268,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 180,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "curl-flow": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 1462,
+          "positive": 1462,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 78,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "extend-flow": {
+          "average_precision": 1.0,
+          "recall_at_0.5_percent_false_positive_rate": 1.0,
+          "hit": 1376,
+          "positive": 1376,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 54,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          29,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          421,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          331,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          42,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          64,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          180,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          54,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          1.0,
+          1.0
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 0.13665479999690433
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency.",
+        "Circular oracle: labels were constructed from input angles."
+      ],
+      "run": "experiments",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "deterministic kinematic rules",
+      "parameter_count": 0,
+      "input_representation": "vemg2pose angles + recording stage",
+      "training_configuration": {},
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 410,
+            "FP": 519,
+            "FN": 498,
+            "precision": 0.4413347685683531,
+            "recall": 0.45154185022026433,
+            "F1": 0.4463799673380512,
+            "tie_grouped_mAP": 0.15783897183583592
+          },
+          "dynamic": {
+            "TP": 160,
+            "FP": 221,
+            "FN": 270,
+            "precision": 0.4199475065616798,
+            "recall": 0.37209302325581395,
+            "F1": 0.39457459926017263,
+            "tie_grouped_mAP": 0.16052670867359994
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.15907946576095774,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 570,
+        "FP": 740,
+        "FN": 768,
+        "precision": 0.4351145038167939,
+        "recall": 0.4260089686098655,
+        "F1": 0.43051359516616317,
+        "mAP": 0.17924053846153848,
+        "false_activations_per_hour": 1412.6450824679291,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 320.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.098295,
+          "recall_at_0.5_percent_false_positive_rate": 0.164815,
+          "hit": 134,
+          "positive": 540,
+          "false": 439,
+          "threshold": 0.5,
+          "TP": 3,
+          "FP": 25,
+          "FN": 21,
+          "precision": 0.10714285714285714,
+          "recall": 0.125,
+          "F1": 0.11538461538461539
+        },
+        "peace": {
+          "average_precision": 0.080815,
+          "recall_at_0.5_percent_false_positive_rate": 0.165975,
+          "hit": 123,
+          "positive": 723,
+          "false": 216,
+          "threshold": 0.5,
+          "TP": 4,
+          "FP": 6,
+          "FN": 25,
+          "precision": 0.4,
+          "recall": 0.13793103448275862,
+          "F1": 0.20512820512820512
+        },
+        "grip": {
+          "average_precision": 0.551923,
+          "recall_at_0.5_percent_false_positive_rate": 0.048609,
+          "hit": 6091,
+          "positive": 8661,
+          "false": 3651,
+          "threshold": 0.5,
+          "TP": 219,
+          "FP": 210,
+          "FN": 202,
+          "precision": 0.5104895104895105,
+          "recall": 0.5201900237529691,
+          "F1": 0.5152941176470588
+        },
+        "spread": {
+          "average_precision": 0.465703,
+          "recall_at_0.5_percent_false_positive_rate": 0.13999,
+          "hit": 2593,
+          "positive": 4136,
+          "false": 2866,
+          "threshold": 0.5,
+          "TP": 173,
+          "FP": 242,
+          "FN": 158,
+          "precision": 0.41686746987951806,
+          "recall": 0.5226586102719033,
+          "F1": 0.46380697050938335
+        },
+        "one": {
+          "average_precision": 0.072798,
+          "recall_at_0.5_percent_false_positive_rate": 0.069937,
+          "hit": 114,
+          "positive": 958,
+          "false": 246,
+          "threshold": 0.5,
+          "TP": 11,
+          "FP": 28,
+          "FN": 73,
+          "precision": 0.28205128205128205,
+          "recall": 0.13095238095238096,
+          "F1": 0.17886178861788618
+        },
+        "two": {
+          "average_precision": 0.002337,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 79,
+          "false": 60,
+          "threshold": 0.5,
+          "TP": 0,
+          "FP": 5,
+          "FN": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "three": {
+          "average_precision": 0.003233,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 144,
+          "false": 47,
+          "threshold": 0.5,
+          "TP": 0,
+          "FP": 3,
+          "FN": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "little-tap": {
+          "average_precision": 0.002849,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 14,
+          "false": 0,
+          "threshold": 0.5,
+          "TP": 0,
+          "FP": 0,
+          "FN": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ring-tap": {
+          "average_precision": 0.003845,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 57,
+          "false": 7,
+          "threshold": 0.5,
+          "TP": 1,
+          "FP": 6,
+          "FN": 41,
+          "precision": 0.14285714285714285,
+          "recall": 0.023809523809523808,
+          "F1": 0.04081632653061224
+        },
+        "middle-snap": {
+          "average_precision": 0.022444,
+          "recall_at_0.5_percent_false_positive_rate": 0.028037,
+          "hit": 3,
+          "positive": 107,
+          "false": 8,
+          "threshold": 0.5,
+          "TP": 6,
+          "FP": 3,
+          "FN": 58,
+          "precision": 0.6666666666666666,
+          "recall": 0.09375,
+          "F1": 0.1643835616438356
+        },
+        "wiggle": {
+          "average_precision": 0.321004,
+          "recall_at_0.5_percent_false_positive_rate": 0.125394,
+          "hit": 757,
+          "positive": 1268,
+          "false": 821,
+          "threshold": 0.5,
+          "TP": 110,
+          "FP": 118,
+          "FN": 70,
+          "precision": 0.4824561403508772,
+          "recall": 0.6111111111111112,
+          "F1": 0.5392156862745098
+        },
+        "curl-flow": {
+          "average_precision": 0.407025,
+          "recall_at_0.5_percent_false_positive_rate": 0.162107,
+          "hit": 886,
+          "positive": 1462,
+          "false": 601,
+          "threshold": 0.5,
+          "TP": 31,
+          "FP": 40,
+          "FN": 47,
+          "precision": 0.43661971830985913,
+          "recall": 0.3974358974358974,
+          "F1": 0.4161073825503356
+        },
+        "extend-flow": {
+          "average_precision": 0.297856,
+          "recall_at_0.5_percent_false_positive_rate": 0.130087,
+          "hit": 695,
+          "positive": 1376,
+          "false": 755,
+          "threshold": 0.5,
+          "TP": 12,
+          "FP": 54,
+          "FN": 42,
+          "precision": 0.18181818181818182,
+          "recall": 0.2222222222222222,
+          "F1": 0.2
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          4,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          22
+        ],
+        [
+          1,
+          0,
+          219,
+          11,
+          6,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          6,
+          172
+        ],
+        [
+          0,
+          1,
+          3,
+          173,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          3,
+          141
+        ],
+        [
+          0,
+          0,
+          7,
+          2,
+          11,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          63
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          41
+        ],
+        [
+          1,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          46
+        ],
+        [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          110,
+          1,
+          0,
+          63
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          31,
+          0,
+          43
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          37
+        ],
+        [
+          23,
+          5,
+          175,
+          216,
+          21,
+          2,
+          3,
+          0,
+          5,
+          2,
+          107,
+          37,
+          45,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.1394961312876383,
+          0.20823602508677874
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 0.1352110999978322
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency."
+      ],
+      "run": "experiments",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 25573,
+      "input_representation": "20 motion-capture angles + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 12,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 615,
+            "FP": 229,
+            "FN": 293,
+            "precision": 0.7286729857819905,
+            "recall": 0.6773127753303965,
+            "F1": 0.702054794520548,
+            "tie_grouped_mAP": 0.6108484554626161
+          },
+          "dynamic": {
+            "TP": 74,
+            "FP": 592,
+            "FN": 356,
+            "precision": 0.1111111111111111,
+            "recall": 0.17209302325581396,
+            "F1": 0.13503649635036497,
+            "tie_grouped_mAP": 0.41644887124669167
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.5211255704398817,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 689,
+        "FP": 821,
+        "FN": 649,
+        "precision": 0.4562913907284768,
+        "recall": 0.5149476831091181,
+        "F1": 0.48384831460674155,
+        "mAP": 0.5211210769230769,
+        "false_activations_per_hour": 1567.272449602932,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 192.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.749671,
+          "recall_at_0.5_percent_false_positive_rate": 0.681481,
+          "hit": 392,
+          "positive": 540,
+          "false": 181,
+          "threshold": 0.7780306108093261,
+          "TP": 16,
+          "FP": 14,
+          "FN": 8,
+          "precision": 0.5333333333333333,
+          "recall": 0.6666666666666666,
+          "F1": 0.5925925925925926
+        },
+        "peace": {
+          "average_precision": 0.769835,
+          "recall_at_0.5_percent_false_positive_rate": 0.632089,
+          "hit": 566,
+          "positive": 723,
+          "false": 234,
+          "threshold": 0.5714535031318667,
+          "TP": 16,
+          "FP": 12,
+          "FN": 13,
+          "precision": 0.5714285714285714,
+          "recall": 0.5517241379310345,
+          "F1": 0.5614035087719298
+        },
+        "grip": {
+          "average_precision": 0.973081,
+          "recall_at_0.5_percent_false_positive_rate": 0.703268,
+          "hit": 6994,
+          "positive": 8661,
+          "false": 322,
+          "threshold": 0.8140682430505755,
+          "TP": 324,
+          "FP": 38,
+          "FN": 97,
+          "precision": 0.8950276243093923,
+          "recall": 0.7695961995249406,
+          "F1": 0.8275862068965517
+        },
+        "spread": {
+          "average_precision": 0.826737,
+          "recall_at_0.5_percent_false_positive_rate": 0.312379,
+          "hit": 2427,
+          "positive": 4136,
+          "false": 513,
+          "threshold": 0.779254945526123,
+          "TP": 202,
+          "FP": 93,
+          "FN": 129,
+          "precision": 0.6847457627118644,
+          "recall": 0.6102719033232629,
+          "F1": 0.645367412140575
+        },
+        "one": {
+          "average_precision": 0.637922,
+          "recall_at_0.5_percent_false_positive_rate": 0.365344,
+          "hit": 610,
+          "positive": 958,
+          "false": 399,
+          "threshold": 0.681340229506493,
+          "TP": 50,
+          "FP": 26,
+          "FN": 34,
+          "precision": 0.6578947368421053,
+          "recall": 0.5952380952380952,
+          "F1": 0.625
+        },
+        "two": {
+          "average_precision": 0.162898,
+          "recall_at_0.5_percent_false_positive_rate": 0.341772,
+          "hit": 32,
+          "positive": 79,
+          "false": 171,
+          "threshold": 0.6544255769252778,
+          "TP": 3,
+          "FP": 19,
+          "FN": 5,
+          "precision": 0.13636363636363635,
+          "recall": 0.375,
+          "F1": 0.2
+        },
+        "three": {
+          "average_precision": 0.155737,
+          "recall_at_0.5_percent_false_positive_rate": 0.319444,
+          "hit": 53,
+          "positive": 144,
+          "false": 198,
+          "threshold": 0.6096355439949029,
+          "TP": 4,
+          "FP": 27,
+          "FN": 7,
+          "precision": 0.12903225806451613,
+          "recall": 0.36363636363636365,
+          "F1": 0.19047619047619047
+        },
+        "little-tap": {
+          "average_precision": 0.002128,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 3,
+          "positive": 14,
+          "false": 1446,
+          "threshold": 0.012818608736246821,
+          "TP": 2,
+          "FP": 434,
+          "FN": 10,
+          "precision": 0.0045871559633027525,
+          "recall": 0.16666666666666666,
+          "F1": 0.008928571428571428
+        },
+        "ring-tap": {
+          "average_precision": 0.158886,
+          "recall_at_0.5_percent_false_positive_rate": 0.280702,
+          "hit": 14,
+          "positive": 57,
+          "false": 91,
+          "threshold": 0.2649003112912179,
+          "TP": 12,
+          "FP": 55,
+          "FN": 30,
+          "precision": 0.1791044776119403,
+          "recall": 0.2857142857142857,
+          "F1": 0.22018348623853212
+        },
+        "middle-snap": {
+          "average_precision": 0.178804,
+          "recall_at_0.5_percent_false_positive_rate": 0.373832,
+          "hit": 31,
+          "positive": 107,
+          "false": 80,
+          "threshold": 0.48502505928278017,
+          "TP": 27,
+          "FP": 46,
+          "FN": 37,
+          "precision": 0.3698630136986301,
+          "recall": 0.421875,
+          "F1": 0.39416058394160586
+        },
+        "wiggle": {
+          "average_precision": 0.275143,
+          "recall_at_0.5_percent_false_positive_rate": 0.041009,
+          "hit": 419,
+          "positive": 1268,
+          "false": 758,
+          "threshold": 0.6685230215930936,
+          "TP": 19,
+          "FP": 56,
+          "FN": 161,
+          "precision": 0.25333333333333335,
+          "recall": 0.10555555555555556,
+          "F1": 0.14901960784313725
+        },
+        "curl-flow": {
+          "average_precision": 0.952824,
+          "recall_at_0.5_percent_false_positive_rate": 0.862517,
+          "hit": 1082,
+          "positive": 1462,
+          "false": 52,
+          "threshold": 0.9170233248233796,
+          "TP": 9,
+          "FP": 0,
+          "FN": 69,
+          "precision": 1.0,
+          "recall": 0.11538461538461539,
+          "F1": 0.20689655172413793
+        },
+        "extend-flow": {
+          "average_precision": 0.930908,
+          "recall_at_0.5_percent_false_positive_rate": 0.790698,
+          "hit": 964,
+          "positive": 1376,
+          "false": 62,
+          "threshold": 0.8965746191120149,
+          "TP": 5,
+          "FP": 1,
+          "FN": 49,
+          "precision": 0.8333333333333334,
+          "recall": 0.09259259259259259,
+          "F1": 0.16666666666666666
+        }
+      },
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          324,
+          0,
+          0,
+          0,
+          0,
+          19,
+          0,
+          9,
+          1,
+          0,
+          0,
+          68
+        ],
+        [
+          0,
+          0,
+          0,
+          202,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          3,
+          0,
+          0,
+          120
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          50,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          33
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          30
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          15,
+          0,
+          27,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          10,
+          0,
+          0,
+          19,
+          0,
+          0,
+          145
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          1,
+          9,
+          0,
+          62
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          5,
+          48
+        ],
+        [
+          13,
+          12,
+          37,
+          88,
+          23,
+          18,
+          27,
+          378,
+          54,
+          37,
+          50,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.4936158415459357,
+          0.6126334271939784
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 69.82231119999778
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency.",
+        "Circular oracle: labels were constructed from input angles."
+      ],
+      "run": "matched-pose",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 25573,
+      "input_representation": "20 prefix-only vemg2pose angles + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 11,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 306,
+            "FP": 603,
+            "FN": 602,
+            "precision": 0.33663366336633666,
+            "recall": 0.3370044052863436,
+            "F1": 0.3368189323059989,
+            "tie_grouped_mAP": 0.2572516891190931
+          },
+          "dynamic": {
+            "TP": 70,
+            "FP": 778,
+            "FN": 360,
+            "precision": 0.08254716981132075,
+            "recall": 0.16279069767441862,
+            "F1": 0.10954616588419405,
+            "tie_grouped_mAP": 0.24521290869170784
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.2516953289218384,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 376,
+        "FP": 1381,
+        "FN": 962,
+        "precision": 0.21400113830392714,
+        "recall": 0.28101644245142005,
+        "F1": 0.2429725363489499,
+        "mAP": 0.2516950769230769,
+        "false_activations_per_hour": 2636.3011606597433,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 384.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.265013,
+          "recall_at_0.5_percent_false_positive_rate": 0.187037,
+          "hit": 247,
+          "positive": 540,
+          "false": 652,
+          "threshold": 0.649469645414354,
+          "TP": 10,
+          "FP": 41,
+          "FN": 14,
+          "precision": 0.19607843137254902,
+          "recall": 0.4166666666666667,
+          "F1": 0.26666666666666666
+        },
+        "peace": {
+          "average_precision": 0.209082,
+          "recall_at_0.5_percent_false_positive_rate": 0.125864,
+          "hit": 69,
+          "positive": 723,
+          "false": 82,
+          "threshold": 0.7627537240028365,
+          "TP": 3,
+          "FP": 3,
+          "FN": 26,
+          "precision": 0.5,
+          "recall": 0.10344827586206896,
+          "F1": 0.17142857142857143
+        },
+        "grip": {
+          "average_precision": 0.691947,
+          "recall_at_0.5_percent_false_positive_rate": 0.159566,
+          "hit": 3904,
+          "positive": 8661,
+          "false": 1615,
+          "threshold": 0.7874227379322052,
+          "TP": 168,
+          "FP": 89,
+          "FN": 253,
+          "precision": 0.6536964980544747,
+          "recall": 0.3990498812351544,
+          "F1": 0.49557522123893805
+        },
+        "spread": {
+          "average_precision": 0.52138,
+          "recall_at_0.5_percent_false_positive_rate": 0.106383,
+          "hit": 1528,
+          "positive": 4136,
+          "false": 949,
+          "threshold": 0.6224221308422073,
+          "TP": 118,
+          "FP": 111,
+          "FN": 213,
+          "precision": 0.5152838427947598,
+          "recall": 0.3564954682779456,
+          "F1": 0.42142857142857143
+        },
+        "one": {
+          "average_precision": 0.101118,
+          "recall_at_0.5_percent_false_positive_rate": 0.058455,
+          "hit": 70,
+          "positive": 958,
+          "false": 213,
+          "threshold": 0.8306285928297045,
+          "TP": 5,
+          "FP": 21,
+          "FN": 79,
+          "precision": 0.19230769230769232,
+          "recall": 0.05952380952380952,
+          "F1": 0.09090909090909091
+        },
+        "two": {
+          "average_precision": 0.007011,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 23,
+          "positive": 79,
+          "false": 3633,
+          "threshold": 0.10750994246542452,
+          "TP": 2,
+          "FP": 266,
+          "FN": 6,
+          "precision": 0.007462686567164179,
+          "recall": 0.25,
+          "F1": 0.014492753623188406
+        },
+        "three": {
+          "average_precision": 0.005209,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 4,
+          "positive": 144,
+          "false": 582,
+          "threshold": 0.29210057520151167,
+          "TP": 0,
+          "FP": 72,
+          "FN": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "little-tap": {
+          "average_precision": 0.000833,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 1,
+          "positive": 14,
+          "false": 3181,
+          "threshold": 0.005163170304670929,
+          "TP": 1,
+          "FP": 577,
+          "FN": 11,
+          "precision": 0.0017301038062283738,
+          "recall": 0.08333333333333333,
+          "F1": 0.003389830508474576
+        },
+        "ring-tap": {
+          "average_precision": 0.060318,
+          "recall_at_0.5_percent_false_positive_rate": 0.140351,
+          "hit": 11,
+          "positive": 57,
+          "false": 181,
+          "threshold": 0.21370655261993396,
+          "TP": 12,
+          "FP": 64,
+          "FN": 30,
+          "precision": 0.15789473684210525,
+          "recall": 0.2857142857142857,
+          "F1": 0.2033898305084746
+        },
+        "middle-snap": {
+          "average_precision": 0.067389,
+          "recall_at_0.5_percent_false_positive_rate": 0.130841,
+          "hit": 10,
+          "positive": 107,
+          "false": 95,
+          "threshold": 0.3651089876890183,
+          "TP": 14,
+          "FP": 37,
+          "FN": 50,
+          "precision": 0.27450980392156865,
+          "recall": 0.21875,
+          "F1": 0.24347826086956523
+        },
+        "wiggle": {
+          "average_precision": 0.250019,
+          "recall_at_0.5_percent_false_positive_rate": 0.087539,
+          "hit": 382,
+          "positive": 1268,
+          "false": 721,
+          "threshold": 0.6545525753211977,
+          "TP": 23,
+          "FP": 79,
+          "FN": 157,
+          "precision": 0.22549019607843138,
+          "recall": 0.12777777777777777,
+          "F1": 0.16312056737588654
+        },
+        "curl-flow": {
+          "average_precision": 0.610124,
+          "recall_at_0.5_percent_false_positive_rate": 0.344049,
+          "hit": 745,
+          "positive": 1462,
+          "false": 362,
+          "threshold": 0.8017728540897359,
+          "TP": 16,
+          "FP": 12,
+          "FN": 62,
+          "precision": 0.5714285714285714,
+          "recall": 0.20512820512820512,
+          "F1": 0.3018867924528302
+        },
+        "extend-flow": {
+          "average_precision": 0.482593,
+          "recall_at_0.5_percent_false_positive_rate": 0.24782,
+          "hit": 526,
+          "positive": 1376,
+          "false": 402,
+          "threshold": 0.7895439039230346,
+          "TP": 4,
+          "FP": 9,
+          "FN": 50,
+          "precision": 0.3076923076923077,
+          "recall": 0.07407407407407407,
+          "F1": 0.11940298507462686
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          3,
+          1,
+          0,
+          0,
+          2,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          11,
+          0,
+          168,
+          2,
+          6,
+          23,
+          4,
+          36,
+          4,
+          7,
+          3,
+          0,
+          0,
+          157
+        ],
+        [
+          0,
+          1,
+          2,
+          118,
+          1,
+          8,
+          3,
+          26,
+          0,
+          0,
+          7,
+          0,
+          1,
+          164
+        ],
+        [
+          1,
+          0,
+          7,
+          0,
+          5,
+          14,
+          1,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          50
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          12,
+          0,
+          0,
+          0,
+          0,
+          27
+        ],
+        [
+          2,
+          0,
+          5,
+          0,
+          0,
+          7,
+          1,
+          3,
+          0,
+          14,
+          0,
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0,
+          18,
+          0,
+          0,
+          23,
+          4,
+          2,
+          123
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          3,
+          0,
+          0,
+          0,
+          16,
+          0,
+          55
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          4,
+          44
+        ],
+        [
+          27,
+          2,
+          71,
+          98,
+          14,
+          199,
+          62,
+          473,
+          60,
+          30,
+          69,
+          8,
+          6,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {
+        "MAE_rad": [
+          0.17553912103176117,
+          0.18680430948734283,
+          0.21565672755241394,
+          0.37115782499313354,
+          0.11750971525907516,
+          0.27362823486328125,
+          0.35081925988197327,
+          0.2574959695339203,
+          0.0960136353969574,
+          0.28323036432266235,
+          0.3430289030075073,
+          0.2663867771625519,
+          0.0972961038351059,
+          0.28407448530197144,
+          0.34818947315216064,
+          0.2565884292125702,
+          0.16460873186588287,
+          0.36922070384025574,
+          0.35454514622688293,
+          0.3132036328315735
+        ],
+        "RMSE_rad": [
+          0.2247110903263092,
+          0.24255134165287018,
+          0.27548009157180786,
+          0.4637208580970764,
+          0.15008829534053802,
+          0.3553946316242218,
+          0.5010928511619568,
+          0.3721359968185425,
+          0.12950865924358368,
+          0.37224647402763367,
+          0.4879764914512634,
+          0.36933648586273193,
+          0.13027141988277435,
+          0.37640589475631714,
+          0.48639124631881714,
+          0.355550616979599,
+          0.2144407331943512,
+          0.48025667667388916,
+          0.4882262051105499,
+          0.43085554242134094
+        ]
+      },
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.22391748749354473,
+          0.3292078481647337
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 33.739280800000415
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency."
+      ],
+      "run": "matched-pose",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 25573,
+      "input_representation": "vemg2pose angles + aligned frozen TDS encoder features + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 7,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 327,
+            "FP": 499,
+            "FN": 581,
+            "precision": 0.39588377723970947,
+            "recall": 0.3601321585903084,
+            "F1": 0.3771626297577855,
+            "tie_grouped_mAP": 0.27909195470304504
+          },
+          "dynamic": {
+            "TP": 107,
+            "FP": 1578,
+            "FN": 323,
+            "precision": 0.06350148367952523,
+            "recall": 0.24883720930232558,
+            "F1": 0.10118203309692671,
+            "tie_grouped_mAP": 0.2557700283486933
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.26832798869334423,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 434,
+        "FP": 2077,
+        "FN": 904,
+        "precision": 0.1728395061728395,
+        "recall": 0.3243647234678625,
+        "F1": 0.22551312029098466,
+        "mAP": 0.2683281538461538,
+        "false_activations_per_hour": 3964.951130116066,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 406.3999999999978,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.28697,
+          "recall_at_0.5_percent_false_positive_rate": 0.185185,
+          "hit": 157,
+          "positive": 540,
+          "false": 255,
+          "threshold": 0.8161560872840866,
+          "TP": 3,
+          "FP": 15,
+          "FN": 21,
+          "precision": 0.16666666666666666,
+          "recall": 0.125,
+          "F1": 0.14285714285714285
+        },
+        "peace": {
+          "average_precision": 0.234311,
+          "recall_at_0.5_percent_false_positive_rate": 0.153527,
+          "hit": 102,
+          "positive": 723,
+          "false": 116,
+          "threshold": 0.7640370927429178,
+          "TP": 3,
+          "FP": 4,
+          "FN": 26,
+          "precision": 0.42857142857142855,
+          "recall": 0.10344827586206896,
+          "F1": 0.16666666666666666
+        },
+        "grip": {
+          "average_precision": 0.708047,
+          "recall_at_0.5_percent_false_positive_rate": 0.151715,
+          "hit": 4645,
+          "positive": 8661,
+          "false": 2063,
+          "threshold": 0.8210295552635193,
+          "TP": 178,
+          "FP": 145,
+          "FN": 243,
+          "precision": 0.5510835913312694,
+          "recall": 0.42280285035629456,
+          "F1": 0.478494623655914
+        },
+        "spread": {
+          "average_precision": 0.563203,
+          "recall_at_0.5_percent_false_positive_rate": 0.124516,
+          "hit": 1529,
+          "positive": 4136,
+          "false": 870,
+          "threshold": 0.6209397647476199,
+          "TP": 126,
+          "FP": 115,
+          "FN": 205,
+          "precision": 0.5228215767634855,
+          "recall": 0.3806646525679758,
+          "F1": 0.4405594405594406
+        },
+        "one": {
+          "average_precision": 0.131166,
+          "recall_at_0.5_percent_false_positive_rate": 0.057411,
+          "hit": 103,
+          "positive": 958,
+          "false": 292,
+          "threshold": 0.7414025237655648,
+          "TP": 13,
+          "FP": 23,
+          "FN": 71,
+          "precision": 0.3611111111111111,
+          "recall": 0.15476190476190477,
+          "F1": 0.21666666666666667
+        },
+        "two": {
+          "average_precision": 0.021428,
+          "recall_at_0.5_percent_false_positive_rate": 0.050633,
+          "hit": 26,
+          "positive": 79,
+          "false": 637,
+          "threshold": 0.22840860748529596,
+          "TP": 3,
+          "FP": 55,
+          "FN": 5,
+          "precision": 0.05172413793103448,
+          "recall": 0.375,
+          "F1": 0.09090909090909091
+        },
+        "three": {
+          "average_precision": 0.008519,
+          "recall_at_0.5_percent_false_positive_rate": 0.013889,
+          "hit": 20,
+          "positive": 144,
+          "false": 1753,
+          "threshold": 0.1531520528304581,
+          "TP": 1,
+          "FP": 142,
+          "FN": 10,
+          "precision": 0.006993006993006993,
+          "recall": 0.09090909090909091,
+          "F1": 0.012987012987012988
+        },
+        "little-tap": {
+          "average_precision": 0.002236,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 4,
+          "positive": 14,
+          "false": 2870,
+          "threshold": 0.005109904456324873,
+          "TP": 5,
+          "FP": 912,
+          "FN": 7,
+          "precision": 0.0054525627044711015,
+          "recall": 0.4166666666666667,
+          "F1": 0.010764262648008612
+        },
+        "ring-tap": {
+          "average_precision": 0.033046,
+          "recall_at_0.5_percent_false_positive_rate": 0.105263,
+          "hit": 36,
+          "positive": 57,
+          "false": 1190,
+          "threshold": 0.09903961746096603,
+          "TP": 32,
+          "FP": 489,
+          "FN": 10,
+          "precision": 0.061420345489443376,
+          "recall": 0.7619047619047619,
+          "F1": 0.11367673179396093
+        },
+        "middle-snap": {
+          "average_precision": 0.103315,
+          "recall_at_0.5_percent_false_positive_rate": 0.205607,
+          "hit": 22,
+          "positive": 107,
+          "false": 175,
+          "threshold": 0.3878003741502762,
+          "TP": 22,
+          "FP": 73,
+          "FN": 42,
+          "precision": 0.23157894736842105,
+          "recall": 0.34375,
+          "F1": 0.27672955974842767
+        },
+        "wiggle": {
+          "average_precision": 0.259687,
+          "recall_at_0.5_percent_false_positive_rate": 0.070978,
+          "hit": 323,
+          "positive": 1268,
+          "false": 547,
+          "threshold": 0.7263243222236632,
+          "TP": 28,
+          "FP": 52,
+          "FN": 152,
+          "precision": 0.35,
+          "recall": 0.15555555555555556,
+          "F1": 0.2153846153846154
+        },
+        "curl-flow": {
+          "average_precision": 0.596431,
+          "recall_at_0.5_percent_false_positive_rate": 0.336525,
+          "hit": 678,
+          "positive": 1462,
+          "false": 295,
+          "threshold": 0.8548146039104463,
+          "TP": 8,
+          "FP": 14,
+          "FN": 70,
+          "precision": 0.36363636363636365,
+          "recall": 0.10256410256410256,
+          "F1": 0.16
+        },
+        "extend-flow": {
+          "average_precision": 0.539907,
+          "recall_at_0.5_percent_false_positive_rate": 0.292151,
+          "hit": 611,
+          "positive": 1376,
+          "false": 405,
+          "threshold": 0.7580707960844035,
+          "TP": 12,
+          "FP": 38,
+          "FN": 42,
+          "precision": 0.24,
+          "recall": 0.2222222222222222,
+          "F1": 0.23076923076923078
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14
+        ],
+        [
+          4,
+          0,
+          178,
+          3,
+          4,
+          5,
+          1,
+          44,
+          4,
+          3,
+          2,
+          0,
+          4,
+          169
+        ],
+        [
+          0,
+          0,
+          0,
+          126,
+          1,
+          0,
+          4,
+          46,
+          4,
+          0,
+          3,
+          0,
+          2,
+          145
+        ],
+        [
+          0,
+          0,
+          9,
+          2,
+          13,
+          3,
+          1,
+          10,
+          6,
+          1,
+          0,
+          0,
+          0,
+          39
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          2,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          32,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          1,
+          0,
+          9,
+          6,
+          22,
+          0,
+          0,
+          0,
+          21
+        ],
+        [
+          0,
+          1,
+          0,
+          6,
+          0,
+          1,
+          2,
+          17,
+          1,
+          0,
+          28,
+          3,
+          5,
+          116
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          8,
+          0,
+          64
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          12,
+          37
+        ],
+        [
+          11,
+          3,
+          126,
+          101,
+          18,
+          44,
+          133,
+          765,
+          464,
+          69,
+          47,
+          11,
+          27,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.23940015051702185,
+          0.3561208706495704
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 39.622670599997946
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency."
+      ],
+      "run": "matched-pose",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 25573,
+      "input_representation": "20 offline NeuroPose angles + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 12,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 29466,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 249,
+            "FP": 1153,
+            "FN": 659,
+            "precision": 0.17760342368045648,
+            "recall": 0.27422907488986786,
+            "F1": 0.21558441558441557,
+            "tie_grouped_mAP": 0.17473893217312927
+          },
+          "dynamic": {
+            "TP": 72,
+            "FP": 1347,
+            "FN": 358,
+            "precision": 0.0507399577167019,
+            "recall": 0.16744186046511628,
+            "F1": 0.07787993510005409,
+            "tie_grouped_mAP": 0.18762253736689014
+          }
+        },
+        "test_subjects": 17,
+        "test_proxy_hours": 0.52384,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.1806852114933266,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings."
+      },
+      "metrics": {
+        "TP": 321,
+        "FP": 2500,
+        "FN": 1017,
+        "precision": 0.11378943637008153,
+        "recall": 0.2399103139013453,
+        "F1": 0.15436402981485933,
+        "mAP": 0.18068523076923076,
+        "false_activations_per_hour": 4772.449602932193,
+        "latency_p50_ms": 0.0,
+        "latency_p95_ms": 448.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.087238,
+          "recall_at_0.5_percent_false_positive_rate": 0.087037,
+          "hit": 57,
+          "positive": 540,
+          "false": 279,
+          "threshold": 0.4565846552610407,
+          "TP": 1,
+          "FP": 8,
+          "FN": 23,
+          "precision": 0.1111111111111111,
+          "recall": 0.041666666666666664,
+          "F1": 0.06060606060606061
+        },
+        "peace": {
+          "average_precision": 0.034068,
+          "recall_at_0.5_percent_false_positive_rate": 0.020747,
+          "hit": 86,
+          "positive": 723,
+          "false": 2527,
+          "threshold": 0.2492249249029161,
+          "TP": 2,
+          "FP": 84,
+          "FN": 27,
+          "precision": 0.023255813953488372,
+          "recall": 0.06896551724137931,
+          "F1": 0.034782608695652174
+        },
+        "grip": {
+          "average_precision": 0.61551,
+          "recall_at_0.5_percent_false_positive_rate": 0.093523,
+          "hit": 3184,
+          "positive": 8661,
+          "false": 1603,
+          "threshold": 0.7667405208492278,
+          "TP": 117,
+          "FP": 85,
+          "FN": 304,
+          "precision": 0.5792079207920792,
+          "recall": 0.27790973871733965,
+          "F1": 0.3756019261637239
+        },
+        "spread": {
+          "average_precision": 0.429926,
+          "recall_at_0.5_percent_false_positive_rate": 0.080029,
+          "hit": 922,
+          "positive": 4136,
+          "false": 774,
+          "threshold": 0.5645262375259398,
+          "TP": 109,
+          "FP": 93,
+          "FN": 222,
+          "precision": 0.5396039603960396,
+          "recall": 0.3293051359516616,
+          "F1": 0.4090056285178236
+        },
+        "one": {
+          "average_precision": 0.045781,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 353,
+          "positive": 958,
+          "false": 6574,
+          "threshold": 0.18196728505492207,
+          "TP": 18,
+          "FP": 413,
+          "FN": 66,
+          "precision": 0.04176334106728538,
+          "recall": 0.21428571428571427,
+          "F1": 0.06990291262135923
+        },
+        "two": {
+          "average_precision": 0.002857,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 17,
+          "positive": 79,
+          "false": 5017,
+          "threshold": 0.08422249136209488,
+          "TP": 1,
+          "FP": 379,
+          "FN": 7,
+          "precision": 0.002631578947368421,
+          "recall": 0.125,
+          "F1": 0.005154639175257732
+        },
+        "three": {
+          "average_precision": 0.007793,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 5,
+          "positive": 144,
+          "false": 1179,
+          "threshold": 0.20252814326286322,
+          "TP": 1,
+          "FP": 91,
+          "FN": 10,
+          "precision": 0.010869565217391304,
+          "recall": 0.09090909090909091,
+          "F1": 0.019417475728155338
+        },
+        "little-tap": {
+          "average_precision": 0.000957,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 2,
+          "positive": 14,
+          "false": 5125,
+          "threshold": 0.007125497654266646,
+          "TP": 1,
+          "FP": 689,
+          "FN": 11,
+          "precision": 0.0014492753623188406,
+          "recall": 0.08333333333333333,
+          "F1": 0.002849002849002849
+        },
+        "ring-tap": {
+          "average_precision": 0.018781,
+          "recall_at_0.5_percent_false_positive_rate": 0.052632,
+          "hit": 29,
+          "positive": 57,
+          "false": 1654,
+          "threshold": 0.15198582846403125,
+          "TP": 19,
+          "FP": 379,
+          "FN": 23,
+          "precision": 0.04773869346733668,
+          "recall": 0.4523809523809524,
+          "F1": 0.08636363636363636
+        },
+        "middle-snap": {
+          "average_precision": 0.009699,
+          "recall_at_0.5_percent_false_positive_rate": 0.028037,
+          "hit": 14,
+          "positive": 107,
+          "false": 1111,
+          "threshold": 0.17185556986808775,
+          "TP": 13,
+          "FP": 215,
+          "FN": 51,
+          "precision": 0.05701754385964912,
+          "recall": 0.203125,
+          "F1": 0.08904109589041095
+        },
+        "wiggle": {
+          "average_precision": 0.170266,
+          "recall_at_0.5_percent_false_positive_rate": 0.064669,
+          "hit": 238,
+          "positive": 1268,
+          "false": 561,
+          "threshold": 0.595882035598755,
+          "TP": 7,
+          "FP": 30,
+          "FN": 173,
+          "precision": 0.1891891891891892,
+          "recall": 0.03888888888888889,
+          "F1": 0.06451612903225806
+        },
+        "curl-flow": {
+          "average_precision": 0.499518,
+          "recall_at_0.5_percent_false_positive_rate": 0.257866,
+          "hit": 579,
+          "positive": 1462,
+          "false": 375,
+          "threshold": 0.7788068502616882,
+          "TP": 28,
+          "FP": 19,
+          "FN": 50,
+          "precision": 0.5957446808510638,
+          "recall": 0.358974358974359,
+          "F1": 0.448
+        },
+        "extend-flow": {
+          "average_precision": 0.426514,
+          "recall_at_0.5_percent_false_positive_rate": 0.202762,
+          "hit": 438,
+          "positive": 1376,
+          "false": 338,
+          "threshold": 0.7561586692857744,
+          "TP": 4,
+          "FP": 15,
+          "FN": 50,
+          "precision": 0.21052631578947367,
+          "recall": 0.07407407407407407,
+          "F1": 0.1095890410958904
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          1,
+          0,
+          7,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          5,
+          0,
+          2,
+          0,
+          0,
+          0,
+          16
+        ],
+        [
+          1,
+          7,
+          117,
+          2,
+          63,
+          14,
+          5,
+          17,
+          3,
+          14,
+          1,
+          0,
+          2,
+          175
+        ],
+        [
+          0,
+          4,
+          1,
+          109,
+          31,
+          11,
+          6,
+          19,
+          8,
+          5,
+          4,
+          1,
+          1,
+          131
+        ],
+        [
+          0,
+          3,
+          4,
+          0,
+          18,
+          1,
+          0,
+          6,
+          3,
+          2,
+          0,
+          0,
+          0,
+          47
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          3,
+          19,
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          6,
+          7,
+          0,
+          2,
+          0,
+          13,
+          0,
+          0,
+          0,
+          34
+        ],
+        [
+          0,
+          0,
+          2,
+          8,
+          3,
+          2,
+          2,
+          15,
+          2,
+          3,
+          7,
+          5,
+          3,
+          128
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          28,
+          0,
+          43
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          4,
+          42
+        ],
+        [
+          7,
+          69,
+          75,
+          78,
+          297,
+          336,
+          74,
+          616,
+          361,
+          189,
+          24,
+          13,
+          9,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {
+        "MAE_rad": [
+          0.18695786595344543,
+          0.22973711788654327,
+          0.20984375476837158,
+          0.4038335084915161,
+          0.1321292370557785,
+          0.3310089409351349,
+          0.4685508608818054,
+          0.2814096510410309,
+          0.09179367870092392,
+          0.3661695122718811,
+          0.4521689713001251,
+          0.29399344325065613,
+          0.09536916017532349,
+          0.38624608516693115,
+          0.46633973717689514,
+          0.29667234420776367,
+          0.17169557511806488,
+          0.4992305040359497,
+          0.415258526802063,
+          0.3383218050003052
+        ],
+        "RMSE_rad": [
+          0.24188658595085144,
+          0.2903294265270233,
+          0.2734411060810089,
+          0.483462393283844,
+          0.16669058799743652,
+          0.41692879796028137,
+          0.6431940197944641,
+          0.39673903584480286,
+          0.12575560808181763,
+          0.4770556092262268,
+          0.6310001015663147,
+          0.39931342005729675,
+          0.12913930416107178,
+          0.520379900932312,
+          0.6475186347961426,
+          0.39677366614341736,
+          0.21998557448387146,
+          0.647529125213623,
+          0.5643635988235474,
+          0.4611496329307556
+        ]
+      },
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.15309478098827753,
+          0.24340077815676717
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 54.98458709999977
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency.",
+        "NeuroPose uses symmetric convolutions and full 4.8-second chunks with future context."
+      ],
+      "run": "matched-pose",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 56293,
+      "input_representation": "20 motion-capture angles + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 7,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 640,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 11,
+            "FP": 14,
+            "FN": 16,
+            "precision": 0.44,
+            "recall": 0.4074074074074074,
+            "F1": 0.4230769230769231,
+            "tie_grouped_mAP": 0.2789314506189135
+          },
+          "dynamic": {
+            "TP": 0,
+            "FP": 15,
+            "FN": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "F1": 0.0,
+            "tie_grouped_mAP": 0.11142234888417364
+          }
+        },
+        "test_subjects": 7,
+        "test_proxy_hours": 0.011377777777777778,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.19517689975154362,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings. One recording per stage/fold and its middle 64 valid windows."
+      },
+      "metrics": {
+        "TP": 11,
+        "FP": 29,
+        "FN": 27,
+        "precision": 0.275,
+        "recall": 0.2894736842105263,
+        "F1": 0.28205128205128205,
+        "mAP": 0.19517683333333333,
+        "false_activations_per_hour": 2548.828125,
+        "latency_p50_ms": 64.0,
+        "latency_p95_ms": 160.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.079026,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 5,
+          "positive": 22,
+          "false": 57,
+          "threshold": 0.4861666385173798,
+          "TP": 0,
+          "FP": 3,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "peace": {
+          "average_precision": 0.057221,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 15,
+          "positive": 16,
+          "false": 182,
+          "threshold": 0.4911199155807495,
+          "TP": 0,
+          "FP": 7,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "grip": {
+          "average_precision": 0.893355,
+          "recall_at_0.5_percent_false_positive_rate": 0.409302,
+          "hit": 164,
+          "positive": 215,
+          "false": 34,
+          "threshold": 0.5208187763357163,
+          "TP": 10,
+          "FP": 4,
+          "FN": 2,
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "F1": 0.7692307692307693
+        },
+        "spread": {
+          "average_precision": 0.545638,
+          "recall_at_0.5_percent_false_positive_rate": 0.086022,
+          "hit": 8,
+          "positive": 93,
+          "false": 2,
+          "threshold": 0.5344187413692474,
+          "TP": 1,
+          "FP": 0,
+          "FN": 9,
+          "precision": 1.0,
+          "recall": 0.1,
+          "F1": 0.18181818181818182
+        },
+        "one": {
+          "average_precision": 0.042975,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 15,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "two": {
+          "average_precision": 0.055373,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 3,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "three": {
+          "average_precision": null,
+          "recall_at_0.5_percent_false_positive_rate": null,
+          "hit": 0,
+          "positive": 0,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "little-tap": {
+          "average_precision": 0.003778,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 2,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ring-tap": {
+          "average_precision": 0.001724,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 1,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "middle-snap": {
+          "average_precision": 0.004414,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 4,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "wiggle": {
+          "average_precision": 0.051135,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 1,
+          "positive": 26,
+          "false": 56,
+          "threshold": 0.5254616271781921,
+          "TP": 0,
+          "FP": 6,
+          "FN": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "curl-flow": {
+          "average_precision": 0.521454,
+          "recall_at_0.5_percent_false_positive_rate": 0.098039,
+          "hit": 8,
+          "positive": 51,
+          "false": 4,
+          "threshold": 0.5070716409540177,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "extend-flow": {
+          "average_precision": 0.086029,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 9,
+          "positive": 41,
+          "false": 94,
+          "threshold": 0.4772200034189224,
+          "TP": 0,
+          "FP": 9,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          6,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          9,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.18481686509474182,
+          0.31823720880069195
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 0.6186033000012685
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency.",
+        "Circular oracle: labels were constructed from input angles."
+      ],
+      "run": "matched-tiny",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 56293,
+      "input_representation": "20 prefix-only vemg2pose angles + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 3,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 640,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 8,
+            "FP": 25,
+            "FN": 19,
+            "precision": 0.24242424242424243,
+            "recall": 0.2962962962962963,
+            "F1": 0.26666666666666666,
+            "tie_grouped_mAP": 0.2110516437575626
+          },
+          "dynamic": {
+            "TP": 0,
+            "FP": 22,
+            "FN": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "F1": 0.0,
+            "tie_grouped_mAP": 0.06879451845425388
+          }
+        },
+        "test_subjects": 7,
+        "test_proxy_hours": 0.011377777777777778,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.1399230811059083,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings. One recording per stage/fold and its middle 64 valid windows."
+      },
+      "metrics": {
+        "TP": 8,
+        "FP": 47,
+        "FN": 30,
+        "precision": 0.14545454545454545,
+        "recall": 0.21052631578947367,
+        "F1": 0.17204301075268819,
+        "mAP": 0.13992316666666668,
+        "false_activations_per_hour": 4130.859375,
+        "latency_p50_ms": 32.0,
+        "latency_p95_ms": 105.59999999999997,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.091959,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 22,
+          "false": 2,
+          "threshold": 0.4890398378133774,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "peace": {
+          "average_precision": 0.094829,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 16,
+          "positive": 16,
+          "false": 206,
+          "threshold": 0.49119042389392853,
+          "TP": 1,
+          "FP": 6,
+          "FN": 0,
+          "precision": 0.14285714285714285,
+          "recall": 1.0,
+          "F1": 0.25
+        },
+        "grip": {
+          "average_precision": 0.715491,
+          "recall_at_0.5_percent_false_positive_rate": 0.213953,
+          "hit": 51,
+          "positive": 215,
+          "false": 4,
+          "threshold": 0.5177452333641053,
+          "TP": 3,
+          "FP": 0,
+          "FN": 9,
+          "precision": 1.0,
+          "recall": 0.25,
+          "F1": 0.4
+        },
+        "spread": {
+          "average_precision": 0.335607,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 60,
+          "positive": 93,
+          "false": 81,
+          "threshold": 0.503945361881256,
+          "TP": 4,
+          "FP": 4,
+          "FN": 6,
+          "precision": 0.5,
+          "recall": 0.4,
+          "F1": 0.4444444444444444
+        },
+        "one": {
+          "average_precision": 0.022147,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 2,
+          "positive": 15,
+          "false": 219,
+          "threshold": 0.49631922578811644,
+          "TP": 0,
+          "FP": 15,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "two": {
+          "average_precision": 0.006277,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 3,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "three": {
+          "average_precision": null,
+          "recall_at_0.5_percent_false_positive_rate": null,
+          "hit": 0,
+          "positive": 0,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "little-tap": {
+          "average_precision": 0.00283,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 2,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ring-tap": {
+          "average_precision": 0.001842,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 1,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "middle-snap": {
+          "average_precision": 0.004618,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 4,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "wiggle": {
+          "average_precision": 0.047206,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 7,
+          "positive": 26,
+          "false": 155,
+          "threshold": 0.5229376203918457,
+          "TP": 0,
+          "FP": 9,
+          "FN": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "curl-flow": {
+          "average_precision": 0.274551,
+          "recall_at_0.5_percent_false_positive_rate": 0.098039,
+          "hit": 4,
+          "positive": 51,
+          "false": 2,
+          "threshold": 0.4993285385417938,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "extend-flow": {
+          "average_precision": 0.081721,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 17,
+          "positive": 41,
+          "false": 208,
+          "threshold": 0.46713529426574707,
+          "TP": 0,
+          "FP": 13,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          5,
+          0,
+          4,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          7,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.1344426819460691,
+          0.2114977771011085
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 0.6668807999994897
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency."
+      ],
+      "run": "matched-tiny",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 56293,
+      "input_representation": "TinyMyo pooled encoder features + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 3,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 640,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 1,
+            "FP": 12,
+            "FN": 26,
+            "precision": 0.07692307692307693,
+            "recall": 0.037037037037037035,
+            "F1": 0.05,
+            "tie_grouped_mAP": 0.10511914111438454
+          },
+          "dynamic": {
+            "TP": 0,
+            "FP": 12,
+            "FN": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "F1": 0.0,
+            "tie_grouped_mAP": 0.03494880035513532
+          }
+        },
+        "test_subjects": 7,
+        "test_proxy_hours": 0.011377777777777778,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.07003397073475993,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings. One recording per stage/fold and its middle 64 valid windows."
+      },
+      "metrics": {
+        "TP": 1,
+        "FP": 24,
+        "FN": 37,
+        "precision": 0.04,
+        "recall": 0.02631578947368421,
+        "F1": 0.031746031746031744,
+        "mAP": 0.07003383333333334,
+        "false_activations_per_hour": 2109.375,
+        "latency_p50_ms": -128.0,
+        "latency_p95_ms": -128.0,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.044846,
+          "recall_at_0.5_percent_false_positive_rate": 0.045455,
+          "hit": 5,
+          "positive": 22,
+          "false": 160,
+          "threshold": 0.46409119416236877,
+          "TP": 0,
+          "FP": 3,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "peace": {
+          "average_precision": 0.019981,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 1,
+          "positive": 16,
+          "false": 185,
+          "threshold": 0.4772494085907936,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "grip": {
+          "average_precision": 0.380518,
+          "recall_at_0.5_percent_false_positive_rate": 0.018605,
+          "hit": 66,
+          "positive": 215,
+          "false": 111,
+          "threshold": 0.5108006477355957,
+          "TP": 0,
+          "FP": 0,
+          "FN": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "spread": {
+          "average_precision": 0.099995,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 7,
+          "positive": 93,
+          "false": 124,
+          "threshold": 0.512092844247818,
+          "TP": 0,
+          "FP": 5,
+          "FN": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "one": {
+          "average_precision": 0.049842,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 5,
+          "positive": 15,
+          "false": 88,
+          "threshold": 0.4818371871829033,
+          "TP": 1,
+          "FP": 4,
+          "FN": 1,
+          "precision": 0.2,
+          "recall": 0.5,
+          "F1": 0.2857142857142857
+        },
+        "two": {
+          "average_precision": 0.035532,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 3,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "three": {
+          "average_precision": null,
+          "recall_at_0.5_percent_false_positive_rate": null,
+          "hit": 0,
+          "positive": 0,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "little-tap": {
+          "average_precision": 0.002399,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 2,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ring-tap": {
+          "average_precision": 0.020408,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 1,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "middle-snap": {
+          "average_precision": 0.004611,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 4,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "wiggle": {
+          "average_precision": 0.036455,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 1,
+          "positive": 26,
+          "false": 30,
+          "threshold": 0.5480689785337448,
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "curl-flow": {
+          "average_precision": 0.089371,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 2,
+          "positive": 51,
+          "false": 54,
+          "threshold": 0.5189396862030029,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "extend-flow": {
+          "average_precision": 0.056448,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 14,
+          "positive": 41,
+          "false": 236,
+          "threshold": 0.47546003698349,
+          "TP": 0,
+          "FP": 12,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.06900322031448458,
+          0.12069573243364809
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 0.6383196999995562
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency.",
+        "Published TinyMyo pretraining configuration includes official EMG2Pose test files; the checkpoint's exact recorded exposures are not public."
+      ],
+      "run": "matched-tiny",
+      "prediction_path": null,
+      "event_path": null
+    },
+    {
+      "architecture": "matched causal TCN",
+      "parameter_count": 56293,
+      "input_representation": "vemg2pose angles + TinyMyo pooled encoder features + derivatives",
+      "training_configuration": {
+        "budget_epochs": 12,
+        "selected_epoch": 6,
+        "seed": 733,
+        "batch_size": 1024,
+        "learning_rate": 0.001
+      },
+      "evaluation_protocol": {
+        "test_windows": 640,
+        "event_matching_tolerance_ms": 128,
+        "static_dynamic": {
+          "static": {
+            "TP": 0,
+            "FP": 10,
+            "FN": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "F1": 0.0,
+            "tie_grouped_mAP": 0.14370177114848018
+          },
+          "dynamic": {
+            "TP": 0,
+            "FP": 4,
+            "FN": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "F1": 0.0,
+            "tie_grouped_mAP": 0.0449856602401587
+          }
+        },
+        "test_subjects": 7,
+        "test_proxy_hours": 0.011377777777777778,
+        "mAP_method": "Legacy frame AP, stable score-sort ties; classes without positives excluded.",
+        "mAP_tie_grouped": 0.09434371569431943,
+        "confusion_matrix_order": [
+          "point",
+          "peace",
+          "grip",
+          "spread",
+          "one",
+          "two",
+          "three",
+          "little-tap",
+          "ring-tap",
+          "middle-snap",
+          "wiggle",
+          "curl-flow",
+          "extend-flow",
+          "background"
+        ],
+        "confusion_matrix_method": "Greedy one-to-one global event pairs. Same-class pairs prioritized, then nearest onset. Background captures unmatched events. Diagnostic pairing differs from historical event matcher.",
+        "selection": "Stage-balanced hash-order records, at least one labeled proxy across each parent recording; evaluation includes both all-negative and positive windows within selected recordings. One recording per stage/fold and its middle 64 valid windows."
+      },
+      "metrics": {
+        "TP": 0,
+        "FP": 14,
+        "FN": 38,
+        "precision": 0.0,
+        "recall": 0.0,
+        "F1": 0.0,
+        "mAP": 0.09434358333333336,
+        "false_activations_per_hour": 1230.46875,
+        "latency_p50_ms": null,
+        "latency_p95_ms": null,
+        "live_end_to_end_latency_p50_ms": null,
+        "live_end_to_end_latency_p95_ms": null,
+        "independently_annotated_false_activations_per_hour": null
+      },
+      "per_class": {
+        "point": {
+          "average_precision": 0.097042,
+          "recall_at_0.5_percent_false_positive_rate": 0.045455,
+          "hit": 5,
+          "positive": 22,
+          "false": 109,
+          "threshold": 0.43533704793453215,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "peace": {
+          "average_precision": 0.020782,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 1,
+          "positive": 16,
+          "false": 136,
+          "threshold": 0.47008150940179827,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "grip": {
+          "average_precision": 0.432775,
+          "recall_at_0.5_percent_false_positive_rate": 0.009302,
+          "hit": 67,
+          "positive": 215,
+          "false": 82,
+          "threshold": 0.5051237434959411,
+          "TP": 0,
+          "FP": 0,
+          "FN": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "spread": {
+          "average_precision": 0.145078,
+          "recall_at_0.5_percent_false_positive_rate": 0.010753,
+          "hit": 5,
+          "positive": 93,
+          "false": 27,
+          "threshold": 0.5430048680925369,
+          "TP": 0,
+          "FP": 0,
+          "FN": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "one": {
+          "average_precision": 0.153519,
+          "recall_at_0.5_percent_false_positive_rate": 0.133333,
+          "hit": 6,
+          "positive": 15,
+          "false": 128,
+          "threshold": 0.39851770442724227,
+          "TP": 0,
+          "FP": 10,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "two": {
+          "average_precision": 0.013014,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 3,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "three": {
+          "average_precision": null,
+          "recall_at_0.5_percent_false_positive_rate": null,
+          "hit": 0,
+          "positive": 0,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "little-tap": {
+          "average_precision": 0.004252,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 2,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ring-tap": {
+          "average_precision": 0.001745,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 1,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "middle-snap": {
+          "average_precision": 0.005318,
+          "recall_at_0.5_percent_false_positive_rate": 0.0,
+          "hit": 0,
+          "positive": 4,
+          "false": 0,
+          "threshold": 1.01,
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "wiggle": {
+          "average_precision": 0.038656,
+          "recall_at_0.5_percent_false_positive_rate": 0.038462,
+          "hit": 2,
+          "positive": 26,
+          "false": 156,
+          "threshold": 0.4985233181333542,
+          "TP": 0,
+          "FP": 3,
+          "FN": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "curl-flow": {
+          "average_precision": 0.115386,
+          "recall_at_0.5_percent_false_positive_rate": 0.019608,
+          "hit": 4,
+          "positive": 51,
+          "false": 32,
+          "threshold": 0.5375481815528869,
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "extend-flow": {
+          "average_precision": 0.104556,
+          "recall_at_0.5_percent_false_positive_rate": 0.02439,
+          "hit": 5,
+          "positive": 41,
+          "false": 49,
+          "threshold": 0.5463772830009461,
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pose_error_per_joint": {},
+      "confidence_intervals": {
+        "mAP_tie_grouped_subject_bootstrap_95pct": [
+          0.0909457713865558,
+          0.16635768854132685
+        ]
+      },
+      "runtime": {
+        "wall_seconds": 0.5395639999987907
+      },
+      "limitations": [
+        "Gesture labels are kinematic proxies.",
+        "Timing is signed proxy onset offset, not hardware latency.",
+        "Published TinyMyo pretraining configuration includes official EMG2Pose test files; the checkpoint's exact recorded exposures are not public."
+      ],
+      "run": "matched-tiny",
+      "prediction_path": null,
+      "event_path": null
+    }
+  ],
+  "embedding_evaluation": {
+    "method": "EMBridge-inspired supervised contrastive motion probe on frozen predicted pose clips. Three held-out gestures were excluded from head training, including their labeled context frames.",
+    "known_prototypes": {
+      "standardized_angles": {
+        "accuracy": 0.49328859060402686,
+        "macro_F1": 0.2874992217959836,
+        "n": 894,
+        "per_class": {
+          "point": {
+            "n": 24,
+            "F1": 0.37142857142857144
+          },
+          "grip": {
+            "n": 383,
+            "F1": 0.6624605678233438
+          },
+          "spread": {
+            "n": 314,
+            "F1": 0.6640776699029126
+          },
+          "one": {
+            "n": 83,
+            "F1": 0.22727272727272727
+          },
+          "two": {
+            "n": 8,
+            "F1": 0.0
+          },
+          "three": {
+            "n": 11,
+            "F1": 0.023809523809523808
+          },
+          "little-tap": {
+            "n": 11,
+            "F1": 0.10526315789473684
+          },
+          "wiggle": {
+            "n": 38,
+            "F1": 0.21739130434782608
+          },
+          "extend-flow": {
+            "n": 22,
+            "F1": 0.3157894736842105
+          }
+        }
+      },
+      "supervised_contrastive": {
+        "accuracy": 0.6387024608501118,
+        "macro_F1": 0.3727800155082583,
+        "n": 894,
+        "per_class": {
+          "point": {
+            "n": 24,
+            "F1": 0.41025641025641024
+          },
+          "grip": {
+            "n": 383,
+            "F1": 0.7263017356475301
+          },
+          "spread": {
+            "n": 314,
+            "F1": 0.7479406919275123
+          },
+          "one": {
+            "n": 83,
+            "F1": 0.31213872832369943
+          },
+          "two": {
+            "n": 8,
+            "F1": 0.23529411764705882
+          },
+          "three": {
+            "n": 11,
+            "F1": 0.1
+          },
+          "little-tap": {
+            "n": 11,
+            "F1": 0.0
+          },
+          "wiggle": {
+            "n": 38,
+            "F1": 0.3448275862068966
+          },
+          "extend-flow": {
+            "n": 22,
+            "F1": 0.4782608695652174
+          }
+        }
+      }
+    },
+    "source": "https://machinelearning.apple.com/research/embridge",
+    "event_examples_use_single_labels": true,
+    "unknown_scope": "Held-out labeled proxy events only. Rejection of everyday activity or unprompted rest was not measured.",
+    "few_shot_scope": "K=10 covers only classes with at least 10 support events. K=20 is unavailable. Repeated support draws do not constitute independent test sets.",
+    "evidence_path": null
+  },
+  "few_shot_results": {
+    "standardized_angles": {
+      "1": {
+        "mean_macro_F1": 0.3700103087433059,
+        "mean_accuracy": 0.24608695652173912,
+        "eligible_classes": [
+          "peace",
+          "ring-tap",
+          "middle-snap"
+        ],
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        },
+        "trials": [
+          {
+            "accuracy": 0.13043478260869565,
+            "macro_F1": 0.20465341308937368,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.1875
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.08163265306122448
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3448275862068966
+              }
+            }
+          },
+          {
+            "accuracy": 0.22608695652173913,
+            "macro_F1": 0.35067750677506776,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.5853658536585366
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.4666666666666667
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.0
+              }
+            }
+          },
+          {
+            "accuracy": 0.21739130434782608,
+            "macro_F1": 0.3520017993702204,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.5128205128205128
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.19230769230769232
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3508771929824561
+              }
+            }
+          },
+          {
+            "accuracy": 0.3130434782608696,
+            "macro_F1": 0.47632063759061233,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.5853658536585366
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.4642857142857143
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3793103448275862
+              }
+            }
+          },
+          {
+            "accuracy": 0.22608695652173913,
+            "macro_F1": 0.36363533919314855,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.55
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.19607843137254902
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3448275862068966
+              }
+            }
+          },
+          {
+            "accuracy": 0.26956521739130435,
+            "macro_F1": 0.39359698681732586,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.3333333333333333
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.4406779661016949
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.4067796610169492
+              }
+            }
+          },
+          {
+            "accuracy": 0.4,
+            "macro_F1": 0.5327805417357656,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.3888888888888889
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7761194029850746
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.43333333333333335
+              }
+            }
+          },
+          {
+            "accuracy": 0.25217391304347825,
+            "macro_F1": 0.3738095238095238,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.55
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.5714285714285714
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.0
+              }
+            }
+          },
+          {
+            "accuracy": 0.13043478260869565,
+            "macro_F1": 0.2111890838206628,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.2777777777777778
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.04
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3157894736842105
+              }
+            }
+          },
+          {
+            "accuracy": 0.2956521739130435,
+            "macro_F1": 0.44143825523135866,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.5128205128205128
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.4666666666666667
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3448275862068966
+              }
+            }
+          }
+        ]
+      },
+      "5": {
+        "mean_macro_F1": 0.543419809395095,
+        "mean_accuracy": 0.42869565217391303,
+        "eligible_classes": [
+          "peace",
+          "ring-tap",
+          "middle-snap"
+        ],
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        },
+        "trials": [
+          {
+            "accuracy": 0.22608695652173913,
+            "macro_F1": 0.3504633125951499,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.5128205128205128
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.08695652173913043
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.45161290322580644
+              }
+            }
+          },
+          {
+            "accuracy": 0.5043478260869565,
+            "macro_F1": 0.5988449988449989,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.43243243243243246
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8717948717948718
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.49230769230769234
+              }
+            }
+          },
+          {
+            "accuracy": 0.45217391304347826,
+            "macro_F1": 0.5314900153609831,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.34285714285714286
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.45161290322580644
+              }
+            }
+          },
+          {
+            "accuracy": 0.5130434782608696,
+            "macro_F1": 0.6216346153846154,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.55
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8461538461538461
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.46875
+              }
+            }
+          },
+          {
+            "accuracy": 0.4260869565217391,
+            "macro_F1": 0.5636712749615976,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.55
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.6571428571428571
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.4838709677419355
+              }
+            }
+          },
+          {
+            "accuracy": 0.4608695652173913,
+            "macro_F1": 0.5937734670129036,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.5128205128205128
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7605633802816901
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          },
+          {
+            "accuracy": 0.3826086956521739,
+            "macro_F1": 0.505717938087341,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.3888888888888889
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.5970149253731343
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.53125
+              }
+            }
+          },
+          {
+            "accuracy": 0.40869565217391307,
+            "macro_F1": 0.514290822314981,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.43243243243243246
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.6842105263157895
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.4262295081967213
+              }
+            }
+          },
+          {
+            "accuracy": 0.4260869565217391,
+            "macro_F1": 0.5563694760467456,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.55
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7123287671232876
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.4067796610169492
+              }
+            }
+          },
+          {
+            "accuracy": 0.48695652173913045,
+            "macro_F1": 0.5979421733416338,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.55
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7848101265822784
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.45901639344262296
+              }
+            }
+          }
+        ]
+      },
+      "10": {
+        "mean_macro_F1": 0.6563593895035271,
+        "mean_accuracy": 0.5313953488372094,
+        "eligible_classes": [
+          "ring-tap",
+          "middle-snap"
+        ],
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        },
+        "trials": [
+          {
+            "accuracy": 0.5465116279069767,
+            "macro_F1": 0.6673015873015873,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8266666666666667
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          },
+          {
+            "accuracy": 0.5232558139534884,
+            "macro_F1": 0.6545138888888888,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7777777777777778
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.53125
+              }
+            }
+          },
+          {
+            "accuracy": 0.5232558139534884,
+            "macro_F1": 0.6406349206349207,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7733333333333333
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          },
+          {
+            "accuracy": 0.5232558139534884,
+            "macro_F1": 0.6473408892763732,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8108108108108109
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.4838709677419355
+              }
+            }
+          },
+          {
+            "accuracy": 0.5,
+            "macro_F1": 0.6452726017943409,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.782608695652174
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          },
+          {
+            "accuracy": 0.5465116279069767,
+            "macro_F1": 0.6710304054054055,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8108108108108109
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.53125
+              }
+            }
+          },
+          {
+            "accuracy": 0.5581395348837209,
+            "macro_F1": 0.6789583333333333,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8266666666666667
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.53125
+              }
+            }
+          },
+          {
+            "accuracy": 0.5,
+            "macro_F1": 0.634249944109099,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7605633802816901
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          },
+          {
+            "accuracy": 0.5465116279069767,
+            "macro_F1": 0.6514041514041513,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.7948717948717948
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          },
+          {
+            "accuracy": 0.5465116279069767,
+            "macro_F1": 0.6728871728871728,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.8378378378378378
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          }
+        ]
+      },
+      "20": {
+        "mean_macro_F1": null,
+        "mean_accuracy": null,
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        }
+      }
+    },
+    "supervised_contrastive": {
+      "1": {
+        "mean_macro_F1": 0.1653532515666137,
+        "mean_accuracy": 0.10434782608695652,
+        "eligible_classes": [
+          "peace",
+          "ring-tap",
+          "middle-snap"
+        ],
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        },
+        "trials": [
+          {
+            "accuracy": 0.11304347826086956,
+            "macro_F1": 0.1551256613756614,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.09523809523809523
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.08888888888888889
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.28125
+              }
+            }
+          },
+          {
+            "accuracy": 0.12173913043478261,
+            "macro_F1": 0.19061728395061728,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.06666666666666667
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.32
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.18518518518518517
+              }
+            }
+          },
+          {
+            "accuracy": 0.06086956521739131,
+            "macro_F1": 0.11188271604938271,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.1875
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.0
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.14814814814814814
+              }
+            }
+          },
+          {
+            "accuracy": 0.08695652173913043,
+            "macro_F1": 0.1401624215577704,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.06666666666666667
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.13953488372093023
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.21428571428571427
+              }
+            }
+          },
+          {
+            "accuracy": 0.08695652173913043,
+            "macro_F1": 0.11746031746031745,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.06666666666666667
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.0
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.2857142857142857
+              }
+            }
+          },
+          {
+            "accuracy": 0.11304347826086956,
+            "macro_F1": 0.1877277735401305,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.2222222222222222
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.13043478260869565
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.21052631578947367
+              }
+            }
+          },
+          {
+            "accuracy": 0.16521739130434782,
+            "macro_F1": 0.25390095978331273,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.10810810810810811
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.43137254901960786
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.2222222222222222
+              }
+            }
+          },
+          {
+            "accuracy": 0.0782608695652174,
+            "macro_F1": 0.13973227103072064,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.1875
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.046511627906976744
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.18518518518518517
+              }
+            }
+          },
+          {
+            "accuracy": 0.06086956521739131,
+            "macro_F1": 0.11493018259935552,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.2631578947368421
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.0
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.08163265306122448
+              }
+            }
+          },
+          {
+            "accuracy": 0.1565217391304348,
+            "macro_F1": 0.24199292831886854,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.17647058823529413
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.32
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.22950819672131148
+              }
+            }
+          }
+        ]
+      },
+      "5": {
+        "mean_macro_F1": 0.2400156364008313,
+        "mean_accuracy": 0.15391304347826087,
+        "eligible_classes": [
+          "peace",
+          "ring-tap",
+          "middle-snap"
+        ],
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        },
+        "trials": [
+          {
+            "accuracy": 0.13043478260869565,
+            "macro_F1": 0.19185364541296746,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.19047619047619047
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.08
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3050847457627119
+              }
+            }
+          },
+          {
+            "accuracy": 0.1391304347826087,
+            "macro_F1": 0.20864805692391897,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.13333333333333333
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.2857142857142857
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.20689655172413793
+              }
+            }
+          },
+          {
+            "accuracy": 0.13043478260869565,
+            "macro_F1": 0.19168480403077925,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.13953488372093023
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.13043478260869565
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3050847457627119
+              }
+            }
+          },
+          {
+            "accuracy": 0.1826086956521739,
+            "macro_F1": 0.2930929967194409,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.3902439024390244
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.20833333333333334
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.2807017543859649
+              }
+            }
+          },
+          {
+            "accuracy": 0.1826086956521739,
+            "macro_F1": 0.2917478882391163,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.3684210526315789
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.2962962962962963
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.21052631578947367
+              }
+            }
+          },
+          {
+            "accuracy": 0.1565217391304348,
+            "macro_F1": 0.2540228567060352,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.2631578947368421
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.3137254901960784
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.18518518518518517
+              }
+            }
+          },
+          {
+            "accuracy": 0.10434782608695652,
+            "macro_F1": 0.15873015873015872,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.05714285714285714
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.13333333333333333
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.2857142857142857
+              }
+            }
+          },
+          {
+            "accuracy": 0.1391304347826087,
+            "macro_F1": 0.22092198581560285,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.2
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.2127659574468085
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.25
+              }
+            }
+          },
+          {
+            "accuracy": 0.1565217391304348,
+            "macro_F1": 0.2538667598416026,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.35
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.22641509433962265
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.18518518518518517
+              }
+            }
+          },
+          {
+            "accuracy": 0.21739130434782608,
+            "macro_F1": 0.3355872115886907,
+            "n": 115,
+            "per_class": {
+              "peace": {
+                "n": 29,
+                "F1": 0.3684210526315789
+              },
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.24489795918367346
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.39344262295081966
+              }
+            }
+          }
+        ]
+      },
+      "10": {
+        "mean_macro_F1": 0.35415106982252104,
+        "mean_accuracy": 0.22209302325581395,
+        "eligible_classes": [
+          "ring-tap",
+          "middle-snap"
+        ],
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        },
+        "trials": [
+          {
+            "accuracy": 0.2441860465116279,
+            "macro_F1": 0.3833333333333333,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.3333333333333333
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.43333333333333335
+              }
+            }
+          },
+          {
+            "accuracy": 0.2441860465116279,
+            "macro_F1": 0.3833898305084746,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.36
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.4067796610169492
+              }
+            }
+          },
+          {
+            "accuracy": 0.2441860465116279,
+            "macro_F1": 0.391124871001032,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.43137254901960786
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3508771929824561
+              }
+            }
+          },
+          {
+            "accuracy": 0.19767441860465115,
+            "macro_F1": 0.32298850574712645,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.26666666666666666
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3793103448275862
+              }
+            }
+          },
+          {
+            "accuracy": 0.19767441860465115,
+            "macro_F1": 0.3173147468818782,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.2553191489361702
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3793103448275862
+              }
+            }
+          },
+          {
+            "accuracy": 0.1744186046511628,
+            "macro_F1": 0.2943907156673114,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.2978723404255319
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.2909090909090909
+              }
+            }
+          },
+          {
+            "accuracy": 0.26744186046511625,
+            "macro_F1": 0.4029044241810199,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.2978723404255319
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.5079365079365079
+              }
+            }
+          },
+          {
+            "accuracy": 0.20930232558139536,
+            "macro_F1": 0.33859134262655904,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.2978723404255319
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3793103448275862
+              }
+            }
+          },
+          {
+            "accuracy": 0.22093023255813954,
+            "macro_F1": 0.3519091847265222,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.35294117647058826
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.3508771929824561
+              }
+            }
+          },
+          {
+            "accuracy": 0.22093023255813954,
+            "macro_F1": 0.35556374355195286,
+            "n": 86,
+            "per_class": {
+              "ring-tap": {
+                "n": 39,
+                "F1": 0.30434782608695654
+              },
+              "middle-snap": {
+                "n": 47,
+                "F1": 0.4067796610169492
+              }
+            }
+          }
+        ]
+      },
+      "20": {
+        "mean_macro_F1": null,
+        "mean_accuracy": null,
+        "support_available_by_class": {
+          "peace": 8,
+          "ring-tap": 16,
+          "middle-snap": 11
+        }
+      }
+    }
+  },
+  "unknown_rejection_results": {
+    "standardized_angles": {
+      "AUROC": 0.7205816554809843,
+      "threshold_cosine": 0.24574966728687286,
+      "unknown_rejection_rate": 0.06086956521739131,
+      "known_rejection_rate": 0.02237136465324385,
+      "known_events": 894,
+      "unknown_events": 115
+    },
+    "supervised_contrastive": {
+      "AUROC": 0.5688065363291509,
+      "threshold_cosine": 0.6709868907928467,
+      "unknown_rejection_rate": 0.06086956521739131,
+      "known_rejection_rate": 0.05704697986577181,
+      "known_events": 894,
+      "unknown_events": 115
+    }
+  },
+  "bottleneck_evidence": {
+    "historical_baseline": {
+      "mAP": 0.3098826153846153,
+      "TP": 809,
+      "FP": 1201,
+      "FN": 1693,
+      "evidence_path": null,
+      "protocol": "Previously inspected benchmark; different sample selection."
+    },
+    "measured_proxy_effects": {
+      "oracle_minus_pose_only_mAP": 0.26942599999999994,
+      "C3_minus_B1_mAP": 0.016633076923076917,
+      "C3_minus_B1_event_F1": -0.01745941605796525,
+      "B2_minus_B1_mAP": -0.07100984615384615,
+      "C1_minus_B1_micro_pilot_mAP": -0.06988933333333334,
+      "C2_minus_B1_micro_pilot_mAP": -0.045579583333333326
+    },
+    "paired_subject_bootstrap": {
+      "matched-pose:A-B1": {
+        "mAP_delta": 0.26943024151804335,
+        "paired_subject_95pct": [
+          0.2346397236641551,
+          0.34340356589551635
+        ],
+        "resamples": 150
+      },
+      "matched-pose:B2-B1": {
+        "mAP_delta": -0.0710101174285118,
+        "paired_subject_95pct": [
+          -0.09274807232193556,
+          -0.049923868007177116
+        ],
+        "resamples": 150
+      },
+      "matched-pose:C3-B1": {
+        "mAP_delta": 0.016632659771505853,
+        "paired_subject_95pct": [
+          0.004846062371884777,
+          0.03345857765873639
+        ],
+        "resamples": 150
+      },
+      "matched-tiny:C1-B1": {
+        "mAP_delta": -0.06988911037114835,
+        "paired_subject_95pct": [
+          -0.11985953177486681,
+          -0.039886495955372595
+        ],
+        "resamples": 150
+      },
+      "matched-tiny:C2-B1": {
+        "mAP_delta": -0.04557936541158886,
+        "paired_subject_95pct": [
+          -0.0944507417843852,
+          0.006826605916209625
+        ],
+        "resamples": 150
+      }
+    },
+    "oracle_is_circular": true,
+    "independent_physical_event_truth_count": 0,
+    "conclusion": "Kinematic proxy supervision is the limiting evidence for physical 13-class recognition. On those proxies, estimated angles lose information relative to target-generating mocap angles; the optimum physical representation is undetermined.",
+    "data_evidence_path": null,
+    "experimental_evidence_path": null
+  },
+  "recommended_next_experiment": {
+    "protocol": "Capture synchronized event annotations with a real Nelloz band on new subjects. Use independent video labels, synchronized contact/audio for tap/snap, and complete negative activity periods. Preregister a held-out participant/session set. Compare B1 angles alone, uncompressed C3 fusion, and a raw EMG temporal branch at matched false-activation rates. Record physical onset-to-decision latency.",
+    "deploy": false
+  },
+  "blockers": [
+    "No independent gesture intent, finger-contact, snap-audio annotations or aligned physical-band examples covering the 13 target classes.",
+    "The official test-subject recordings were previously inspected. Novel testing subjects with independent physical annotations and documented absence from all encoders' pretraining were unavailable.",
+    "TinyMyo's public default pretraining program can use official EMG2Pose test files, and exact checkpoint training-window provenance is unavailable.",
+    "All classification windows were derived from the simulated band electrode layout. Live recognition latency and physical false activations remain unmeasured.",
+    "NeuroPose uses offline future context and was not benchmarked as a strict prefix-only encoder."
+  ],
+  "production_files_modified": false
+}

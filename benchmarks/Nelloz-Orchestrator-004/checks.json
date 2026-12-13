@@ -1,0 +1,15 @@
+{
+  "subject_overlap": 0,
+  "repeated_filenames": 0,
+  "prefix_checks": 72,
+  "heads_checked": [
+    "S",
+    "M",
+    "L"
+  ],
+  "max_prefix_score_difference": 2.086162567138672e-07,
+  "ap_tie_tests": 50,
+  "event_parity_recordings": 40,
+  "reference_hashes_unchanged": true,
+  "caveats": "Checks on cached trailing features. They do not certify packet timing, tracking-gap selection or continuous raw-sensor availability."
+}

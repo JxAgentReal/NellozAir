@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nelloz Pocket</title>
+  <link rel="stylesheet" href="/pocket.css">
+  <script defer src="/shared.js"></script>
+  <script defer src="/pocket.js"></script>
+</head>
+<body>
+<main class="pocket">
+  <header class="mast">
+    <a class="brand" href="/pocket" aria-label="Nelloz Pocket">Nelloz<span> / </span>Pocket</a>
+    <nav aria-label="Andere Studios"><a href="/morse">Morse</a><a href="/flow">Wischen</a></nav>
+    <div class="connection"><span id="band-state" role="status">Signal prüfen</span>
+      <button type="button" class="small" id="band-connect">Band verbinden</button></div>
+  </header>
+
+  <div class="intro">
+    <h1>Handsprache üben</h1>
+    <p>Berühre den Daumen kurz mit einem der vier Finger. Die Reihenfolge ergibt Wörter und kurze Ausdrücke.</p>
+  </div>
+  <div class="fingerboard" id="fingerboard" aria-label="Fingerfolge und Übungstasten">
+    <button type="button" data-mark="0"><kbd>F</kbd><b>Zeige</b></button>
+    <button type="button" data-mark="1"><kbd>G</kbd><b>Mitte</b></button>
+    <button type="button" data-mark="2"><kbd>H</kbd><b>Ring</b></button>
+    <button type="button" data-mark="3"><kbd>J</kbd><b>Klein</b></button>
+  </div>
+  <div class="choices experiment" id="model-controls" hidden>
+    <label id="band-model-choice">Bandmodell <select id="band-model"><option value="base">Historische Aufnahmen</option>
+      <option value="candidate">Angepasstes Pocket-Modell</option></select></label>
+    <label id="detector-choice">Sprint-Erkennung <select id="band-detector">
+      <option value="release">Kontakt und Loslassen</option><option value="peak">Kurze Spitzen · Test</option>
+      <option value="meta_peak" id="meta-detector" hidden>Kurze Spitzen mit Meta-Training · Test</option>
+      <option value="direct" id="direct-detector" hidden>Direkter Kontaktbeginn · Test</option>
+      <option value="direct_meta" id="direct-meta-detector" hidden>Direkter Kontaktbeginn mit Meta-Training · Test</option>
+      <option value="direct_meta_125ms" id="fast-meta-detector" hidden>Meta-Training · kürzere Sperre</option>
+      <option value="direct_meta_personal_125ms" id="personal-meta-detector" hidden>Persönlich kalibriert · kürzere Sperre</option>
+      <option value="direct_meta_personal_switch" id="switch-meta-detector" hidden>Persönlich kalibriert · schnelle Fingerwechsel</option>
+      <option value="direct_meta_transition_125ms" id="transition-meta-detector" hidden>Mit Mischrunden trainiert · kurze Sperre</option>
+    </select></label>
+  </div>
+
+  <nav class="tabs" aria-label="Pocket-Modus">
+    <button type="button" data-page="learn" aria-pressed="true">Lernen</button>
+    <button type="button" data-page="write" aria-pressed="false">Frei schreiben</button>
+    <button type="button" data-page="rhythm" aria-pressed="false">Rhythmustest</button>
+    <button type="button" data-page="record" aria-pressed="false">Aufnehmen</button>
+  </nav>
+  <p class="feedback" role="status" id="notice"></p>
+
+  <section id="learn" aria-label="Handsprache lernen" class="surface">
+    <div class="choices">
+      <label>Sprache <select id="language"><option value="de">Deutsch</option><option value="en">English</option></select></label>
+      <label>Übung <select id="material"><option value="codes">Einzelwörter</option>
+        <option value="sprint" selected>Sprint · 32 Kurzphrasen · zwei Finger</option><option value="sentences">Sätze mit Kürzeln</option>
+        <option value="sprint-own">Eigenes Wort · zwei Finger</option><option value="sprint-open">Freie Sätze · zwei Finger</option>
+        <option value="open">Freie Sätze · vier Finger</option></select></label>
+      <label id="custom-word-row" hidden>Dein Wort <input id="custom-word" maxlength="60" placeholder="z. B. Eichhörnchen"></label>
+      <label>Eingabe <select id="learn-input"><option value="keys">Tasten</option><option value="band">sEMG-Band</option></select></label>
+      <button type="button" class="primary" id="start-learn">Übung starten</button>
+    </div>
+    <div class="checks">
+      <label><input id="audio" type="checkbox"> Aufgabe vorlesen</label>
+      <label><input id="hide-code" type="checkbox"> Ohne Codeanzeige</label>
+    </div>
+    <div class="exercise" id="exercise" hidden>
+      <p class="prompt" id="prompt"></p>
+      <p class="chunk" id="chunk"></p>
+      <div class="signals" id="signals" aria-label="Fingerfolge"></div>
+      <p class="feedback" id="exercise-state" role="status"></p>
+    </div>
+    <dl class="metrics" id="metrics" hidden>
+      <div><dt>Textwörter/min</dt><dd id="metric-wpm">–</dd></div>
+      <div><dt>WPM · fünf Zeichen</dt><dd id="metric-standard-wpm">–</dd></div>
+      <div><dt>Kontakte richtig</dt><dd id="metric-accuracy">–</dd></div>
+      <div><dt>Eingabe</dt><dd id="metric-source">–</dd></div>
+    </dl>
+    <details class="reference">
+      <summary>Häufige Wörter und Kürzel</summary>
+      <label for="filter">Wort oder Kürzel suchen</label>
+      <input id="filter" type="search" placeholder="z. B. ich">
+      <ul class="entries" id="entries"></ul>
+    </details>
+  </section>
+
+  <section id="write" aria-label="Frei schreiben" class="surface" hidden>
+    <div class="choices">
+      <label>Eingabe <select id="write-input"><option value="keys">Tasten</option><option value="band">sEMG-Band</option></select></label>
+      <label>Wortschatz <select id="write-book"><option value="full">Wörter und Buchstabieren</option>
+        <option value="sprint" selected>Sprint · Kurzphrasen und Buchstabieren</option></select></label>
+      <button type="button" class="primary" id="start-write">Schreiben starten</button>
+    </div>
+    <div class="checks"><label><input id="write-audio" type="checkbox"> Ausgeschriebene Wörter vorlesen</label></div>
+    <div class="choices test-controls">
+      <label>Testtext <select id="test-material"><option value="sprint-open">Freie Sätze</option>
+        <option value="sprint">Gelernte Kurzphrasen</option></select></label>
+      <label>Hand beim Tempotest <select id="test-posture"><option value="frei">Frei</option>
+        <option value="tasche-sitzend">Hosentasche · sitzend</option><option value="tasche-stehend">Hosentasche · stehend</option>
+        <option value="tasche-gehend">Hosentasche · gehend</option></select></label>
+      <label>Länge <select id="test-length"><option value="short">Kurzer Test</option><option value="long">100 Textwörter</option></select></label>
+      <button type="button" id="start-test">Tempotest starten</button>
+      <button type="button" id="finish-test" hidden>Test auswerten</button>
+    </div>
+    <p class="prompt" id="test-prompt" hidden></p>
+    <p class="feedback" id="test-progress" hidden></p>
+    <p class="feedback" id="test-result" role="status"></p>
+    <p class="feedback" id="write-state" role="status"></p>
+    <div class="signals" id="write-code" aria-label="Erfasste Folge"></div>
+    <label class="sr" for="transcript">Geschriebener Text</label>
+    <textarea id="transcript" rows="4" readonly placeholder="Dein Text"></textarea>
+    <p class="feedback" id="write-help"></p>
+    <details class="reference" id="write-reference">
+      <summary>Buchstabiertabelle</summary>
+      <ul class="entries" id="write-letters"></ul>
+    </details>
+  </section>
+
+  <section id="rhythm" aria-label="Rhythmustest mit Band" class="surface" hidden>
+    <div class="choices">
+      <label>Muster <select id="rhythm-pattern">
+        <option value="index">Nur Zeigefinger</option><option value="middle">Nur Mittelfinger</option>
+        <option value="pairs">Zeige Zeige · Mitte Mitte</option><option value="alternating">Zeige · Mitte im Wechsel</option>
+        <option value="transitions">Mischrunde · Modell trainieren</option>
+        <option value="transitions-check">Mischrunde · Modell prüfen</option>
+        <option value="clocked">Vierertakt · Zeige, Mitte und Pausen</option>
+        <option value="phrases">Vierertakt · Phrasen üben</option>
+        <option value="one-phrases">Ein Finger · Phrasen im Siebentakt</option>
+        <option value="one-text">Siebentakt · 50 Wörter messen</option>
+        <option value="clocked-text-short">Vierertakt · 50 Wörter messen</option>
+        <option value="clocked-text">Vierertakt · 100 Wörter messen</option>
+        <option value="quiet">Fehlauslösungen ohne Tippen · 20 s</option>
+      </select></label>
+      <label id="rhythm-interval-row">Taktschläge pro Sekunde <select id="rhythm-interval">
+        <option value="600">1,7</option><option value="500">2,0</option><option value="400" selected>2,5</option>
+        <option value="333">3,0</option><option value="300">3,3</option>
+      </select></label>
+      <label>Handhaltung <select id="rhythm-posture">
+        <option value="frei">Hand frei</option><option value="tasche-sitzend">Hosentasche · sitzend</option>
+        <option value="tasche-stehend">Hosentasche · stehend</option><option value="tasche-gehend">Hosentasche · gehend</option>
+      </select></label>
+      <button type="button" class="primary" id="start-rhythm" disabled>Rhythmus messen</button>
+    </div>
+    <div id="rhythm-phrase-controls" hidden>
+      <div class="choices">
+        <label>Sprache <select id="rhythm-language"><option value="de">Deutsch</option><option value="en">English</option></select></label>
+        <label id="rhythm-single-phrase">Phrase <select id="rhythm-phrase"></select></label>
+        <label id="rhythm-pair-row">Fingerpaar <select id="rhythm-pair"><option value="middle">Zeige und Mitte</option>
+          <option value="ring">Zeige und Ring · Test</option></select></label>
+        <button type="button" id="preview-rhythm" disabled>Ohne Band üben</button>
+      </div>
+      <div class="signals" id="rhythm-preview" aria-label="Taktschläge für die ausgewählte Phrase"></div>
+      <div class="checks" id="rhythm-guide-row" hidden>
+        <label><input id="rhythm-guide" type="checkbox"> Fingerfolge anzeigen</label>
+      </div>
+    </div>
+    <p class="feedback" id="rhythm-instructions">Nach zwei tiefen Tönen kommt der Rhythmus. Berühre den Daumen auf jedem hellen Ton einmal kurz.</p>
+    <p class="feedback" id="rhythm-model-state" role="status"></p>
+    <div class="exercise" id="rhythm-run" hidden>
+      <p class="prompt" id="rhythm-phrase-text" hidden></p>
+      <p class="chunk" id="rhythm-cue"></p>
+      <p class="feedback" id="rhythm-next-phrase" hidden></p>
+      <div class="signals" id="rhythm-codes" aria-label="Vorgegebene Fingerfolge"></div>
+      <p class="feedback" id="rhythm-state" role="status"></p>
+      <div id="rhythm-results"></div>
+    </div>
+  </section>
+
+  <section id="record" aria-label="Rohdaten aufnehmen" class="surface" hidden>
+    <div class="choices">
+      <label>Handhaltung <select id="posture">
+        <option value="frei">Hand frei</option><option value="tasche-sitzend">Hosentasche · sitzend</option>
+        <option value="tasche-stehend">Hosentasche · stehend</option><option value="tasche-gehend">Hosentasche · gehend</option>
+      </select></label>
+      <label>Runde <select id="role"><option value="train">Training</option><option value="test">Unabhängiger Test</option></select></label>
+      <label>Umfang <select id="record-scope"><option value="short">Sprint · 12 Signale</option>
+        <option value="full">Alle Finger · 40 Signale</option></select></label>
+      <label>Bandposition <input id="donning" value="Sitz 1" maxlength="60"></label>
+      <button type="button" class="primary" id="start-record">Aufnahme starten</button>
+    </div>
+    <p class="feedback">Lass die Hand zwischen den Signalen locker. Die Sprint-Trainingsrunde passt das Modell automatisch an. Leg das Band für einen unabhängigen Test neu an und verwende eine neue Bezeichnung.</p>
+    <div class="exercise" id="recording" hidden>
+      <p class="chunk" id="record-cue">Bereit</p>
+      <p class="feedback" role="status" id="record-state"></p>
+      <button type="button" id="record-retry" hidden>Kontakt wiederholen</button>
+    </div>
+    <p class="feedback" id="record-count"></p>
+    <div class="choices test-controls">
+      <button type="button" id="fit-pocket" disabled>Pocket-Modell trainieren</button>
+      <span class="feedback" id="fit-state" role="status"></span>
+    </div>
+  </section>
+  <button type="button" id="stop" hidden>Stopp</button>
+</main>
+</body>
+</html>
